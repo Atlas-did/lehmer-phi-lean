@@ -1,0 +1,1537 @@
+{
+  "total": 332,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "Erdos723.erdos_723.variants.leq_11",
+      "title": "Erdős Problem 723: The prime power conjecture. — leq 11",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 21,
+      "prize": null,
+      "excerpt": "This conjecture has been proved for n ≤ 11.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos23.erdos_23.variants.n5",
+      "title": "Erdős Problem 23 — n5",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 22,
+      "prize": null,
+      "excerpt": "Every triangle-free graph on 25 vertices can be made bipartite by removing at most 25 edges. This is the n = 5 case of Erdős Problem 23. It follows from the high-density range of Balogh-Clemen-Lidicky",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos743.erdos_743.variants.almost_linear_degree",
+      "title": "Erdős Problem 743 — almost linear degree",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 22,
+      "prize": null,
+      "excerpt": "Allen, Böttcher, Clemens, Hladký, Piguet, and Taraz [ABCHPT21] proved that this conjecture holds when all the trees have maximum degree ≤ c(n)/(log n) for some constant c>0. That is, there is c > 0 su",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos743.erdos_743.variants.bounded_degree",
+      "title": "Erdős Problem 743 — bounded degree",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 22,
+      "prize": null,
+      "excerpt": "Joos, Kim, Kühn, and Osthus [JKKO19] proved that this conjecture holds when the trees have bounded maximum degree. That is, for every d there is N such that for all n ≥ N the following holds. If Tₖ is",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green65.green_65.variants.prime_minus_one",
+      "title": "Ben Green's Open Problem 65 — prime minus one",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "difficulty": 30,
+      "prize": null,
+      "excerpt": "Green asks the analogous question with a nonzero square replaced by p - 1 for a prime p. Green [Gr22, Theorem 1.1] solved this positively.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "KaplanskyUInvariant.u_invariant_values.variants.nine",
+      "title": "Izhboldin's theorem",
+      "source": "Papers",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "Number Theory"
+      ],
+      "difficulty": 30,
+      "prize": null,
+      "excerpt": "Izhboldin's theorem [Izhboldin2001]: there is a field of u-invariant 9, the first example of an odd u-invariant greater than 1.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Arxiv.math.0608009.dixmier_conjecture.variants.poisson_implication",
+      "title": "The Dixmier Conjecture — poisson implication",
+      "source": "arXiv papers",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Associative Rings",
+        "Nonassociative Rings"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "If the Poisson conjecture in dimension n holds over every field of characteristic zero, then so does the Dixmier conjecture in dimension n. This is CPC(n, 0) Longrightarrow CDC(n, 0) in [AvdE07], Theo",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero",
+      "title": "Bugeaud Collection of Conjectures and Open Questions: p-adic Littlewood Conjecture — exceptional set dimH zero",
+      "source": "Books",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "The exceptional set for Problem 10.8 has Hausdorff dimension zero (Einsiedler and Kleinbock [EK07].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "CramerConjecture.cramer_conjecture.variants.baker_harman_pintz",
+      "title": "Baker–Harman–Pintz Bound",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Baker–Harman–Pintz Bound [BHP01]: pₙ₊₁ - pₙ = O(pₙ^(0.525)) as n → ∞.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le",
+      "title": "Goldfeld's conjecture — two le",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Goldfeld's conjecture ([Goldfeld1979], Conjecture B), in the form stated in the introduction of [Smith2025], in the case 2 ≤ r: a density 0 of the quadratic twists E^d of an elliptic curve E over ℚ ha",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos10.erdos_10.variants.gallagher",
+      "title": "Erdős Problem 10 — gallagher",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Gallagher [Ga75] has shown that for any ϵ > 0 there exists k(ϵ) such that the set of integers which are the sum of a prime and at most k(ϵ) many powers of 2 has lower density at least 1 - ϵ. Ref: Gall",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1057.erdos_1057.variants.agp_infinite",
+      "title": "Erdős Problem 1057 — agp infinite",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Alford, Granville, and Pomerance [AGP94] proved that C(x)→ ∞.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1057.erdos_1057.variants.agp_lower_bound",
+      "title": "Erdős Problem 1057 — agp lower bound",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Alford, Granville, and Pomerance [AGP94] proved that C(x)>x^(2/7) for large x.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1057.erdos_1057.variants.harman_lower_bound",
+      "title": "Erdős Problem 1057 — harman lower bound",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "The lower bound C(x)> x^(0.33336704) was proved by Harman [Ha08].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1057.erdos_1057.variants.lichtman_lower_bound",
+      "title": "Erdős Problem 1057 — lichtman lower bound",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "This exponent was improved to 0.3389 by Lichtman [Li22].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1081.erdos_1081.variants.blomer_granville",
+      "title": "Erdős Problem 1081 — blomer granville",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Blomer and Granville [BlGr06] proved A(x)= (loglog x)^(O(1))(x)/((log x)^(α)) where α=1-2^(-1/3)≈ 0.206299: for some C and all large x, A(x) lies between (loglog x)^(-C) and (loglog x)^C times x/(log ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1107.erdos_1107.variants.two",
+      "title": "Erdős Problem 1107 — two",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Heath-Brown [He88] proved every large integer the sum of at most three 2-powerful numbers.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey",
+      "title": "Erdős Problem 1162 — roney dougal tracey",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Roney-Dougal and Tracey [RoTr25] have proved that log f(n)=(1/16+o(1))n². Here log is the logarithm to base 2, as in [RoTr25].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1162.erdos_1162.variants.roney_dougal_tracey_bounds",
+      "title": "Erdős Problem 1162 — roney dougal tracey bounds",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Roney-Dougal and Tracey [RoTr25, Theorem 1] proved that there are absolute constants α>0 and β such that for all integers n>1 2^(n²/16+α nlog n)≤ f(n)≤ 2^(n²/16+β n^(3/2)), where log is the logarithm ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos210.erdos_210.variants.green_tao",
+      "title": "Erdős Problem 210 — green tao",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Geometry"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Green and Tao [GrTa13] proved f(n)≥ n/2 for sufficiently large n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos210.erdos_210.variants.green_tao_odd",
+      "title": "Erdős Problem 210 — green tao odd",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Geometry"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Green and Tao [GrTa13] proved f(n)≥3⌊ n/4⌋ for sufficiently large odd n [GrTa13, Theorem 2.2].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos325.erdos_325.variants.wooley",
+      "title": "Erdős Problem 325 — wooley",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "For k = 3, the best known is due to Wooley [Wo15], who proved f_(3, 3)(x) ≫ x^(0.91709477). [Wo15] Wooley, Trevor D., Sums of three cubes, II. Acta Arith. (2015), 73-100.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos456.erdos_456.variants.linniks_theorem",
+      "title": "Erdős Problem 456 — linniks theorem",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Linnik's theorem implies that pₙ≤ n^(O(1)).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard",
+      "title": "Erdős Problem 5 — banks freiberg maynard",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Banks, Freiberg, and Maynard [BFM16] showed that at least 12.5% of [0,∞) belongs to S. This is [BFM16, Theorem 1.1]: for any nine nonnegative reals β₁≤β₂≤…≤β₉, at least one of the differences βⱼ-βᵢ wi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.banks_freiberg_maynard_measure",
+      "title": "Erdős Problem 5 — banks freiberg maynard measure",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "The 12.5% claim itself, as deduced in [BFM16, Corollary 1.2]: λ([0,T]∩ S)≥ (1-o(1))T/8 as T→∞. Note that the constant 1/8 is only attained asymptotically and ineffectively; the bound [BFM16] obtain fo",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.hildebrand_maier_measure",
+      "title": "Erdős Problem 5 — hildebrand maier measure",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "[HiMa88] in fact prove the stronger statement that there is a constant c>0 with λ([0,T]∩ S)≥ cT for all sufficiently large T.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.merikoski",
+      "title": "Erdős Problem 5 — merikoski",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Merikoski [Me20] showed that at least 1/3 of [0,∞) belongs to S. This is [Me20, Theorem 1]: for any reals β₁≤β₂≤β₃≤β₄, at least one of the differences βⱼ-βᵢ with i<j belongs to S. Note that, in contra",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.merikoski_bounded_gaps",
+      "title": "Erdős Problem 5 — merikoski bounded gaps",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Merikoski [Me20] showed that S has bounded gaps. This is [Me20, Corollary 3]: there is a (ineffective) constant C≥ 0 such that S∩[T,T+C]≠∅ for all T≥ 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.merikoski_measure",
+      "title": "Erdős Problem 5 — merikoski measure",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "The 1/3 claim itself [Me20, Corollary 2]: λ([0,T]∩ S)≥ T/3 for all T>0. Unlike the 1/8 of [BFM16], this bound holds uniformly in T with no error term.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos5.erdos_5.variants.pintz",
+      "title": "Erdős Problem 5 — pintz",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Pintz [Pi16] showed that there exists some small constant c>0 such that [0,c]⊂ S.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos504.erdos_504.variants.sendov",
+      "title": "Sendov (1995).",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Sendov (1995). The complete determination: for n ≥ 3, α_N = π(1 - 1/n) whenever 2ⁿ⁻¹ + 2ⁿ⁻³ < N ≤ 2ⁿ, and α_N = π(1 - (2)/(2n - 1)) whenever 2ⁿ⁻¹ < N ≤ 2ⁿ⁻¹ + 2ⁿ⁻³. This is the statement of [Se95] (as",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos507.erdos_507.variants.upper_cpz24",
+      "title": "Erdős Problem 507 — upper cpz24",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Current best upper bound [CPZ24]: α(n) ≪ n^(-7/6 + o(1)).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos587.erdos_587.variants.nguyen_vu",
+      "title": "Erdős Problem 587 — nguyen vu",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Nguyen and Vu proved that |A| ≪ N^(1/3) (log N)^(O(1)).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos597.erdos_597.variants.baumgartner",
+      "title": "Erdős Problem 597 — baumgartner",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Logic & Foundations"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdős originally asked Problem 597 with just the assumption that G is K₄-free, but Baumgartner proved that ω₁² not → (ω₁ ω, K_(ℵ₀,ℵ₀))².",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos60.erdos_60.variants.two_copies",
+      "title": "Erdős Problem 60 — two copies",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdős and Simonovits conjectured that at least 2 copies of C₄ are guaranteed.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos697.erdos_697.variants.delta_lt",
+      "title": "Erdős Problem 697 — delta lt",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "δ < (m ^ α + 1)/(m). This shows that lim_(m→∞) δ (m, α) = 0 for α < 1. At m = 0, both sides are 0, so the strict bound requires m > 0. #TODO: prove this theorem.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos813.erdos_813.variants.erdos_hajnal",
+      "title": "Erdős Problem 813 — erdos hajnal",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdős and Hajnal proved (see [Er91]) that n^(1/3) ≪ h(n) ≪ n^(1/2).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos820.erdos_820.variants.erdos_lower",
+      "title": "Erdős Problem 820 — erdos lower",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdős [Er74b] proved that there exists a constant c > 0 such that H(n) > exp(n^(c/(loglog n)²)) for infinitely many n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos821.erdos_821.variants.lichtman",
+      "title": "Erdős Problem 821 — lichtman",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "The best known bound is that there are infinitely many n such that g(n) > n^(0.71568…), obtained by Lichtman [Li22] as a consequence of proving that there are ≥ (x)/((log x)^(O(1))) many primes p≤ x s",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos824.erdos_824.variants.pollack_pomerance",
+      "title": "Erdős Problem 824 — pollack pomerance",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Pollack and Pomerance [PoPo16, Section 6] proved that h(x)/x → ∞, answering a question of Erdős [Er59c].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos827.erdos_827.variants.n_five_le",
+      "title": "Erdős Problem 827 — n five le",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Martínez and Roldán-Pensado [MaRo15, Theorem 1.2] show that n₅ ≤ 37.",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos961.erdos_961.variants.erdos_upper_bound",
+      "title": "Erdős Problem 961 — erdos upper bound",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdos [Er55d] proved f(k) < 3 (k)/(log k) for sufficiently large k.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos961.erdos_961.variants.jutila_ramachandra_shorey_upper_bound",
+      "title": "Erdős Problem 961 — jutila ramachandra shorey upper bound",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Jutila [Ju74], and Ramachandra--Shorey [RaSh73] proved a stronger upper bound f(k) ≪ (log log log k)/(log log k) (k)/(log k).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos968.erdos_968.variants.infinite_increasingTriples",
+      "title": "Erdős Problem 968 — infinite increasingTriples",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Erdős asked whether there are infinitely many solutions to uₙ < uₙ₊₁ < uₙ₊₂. The answer is yes. Since uₙ < uₙ₊₁ is equivalent to pₙ₊₁ - pₙ > pₙ / n, it suffices to have infinitely many n with two cons",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos977.erdos_977.variants.stewart",
+      "title": "Erdős Problem 977 — stewart",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Stewart [St13] proved that P(2ⁿ-1)≫ n^(1+(1)/(104loglog n)) for all large n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green17.green_17.variants.bklm",
+      "title": "Bhangale, Khot, Liu and Minzer.",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Bhangale, Khot, Liu and Minzer. There are constants c, C > 0 such that every set A ⊆ 𝔽₃ⁿ of density at least C (log log log n)^(-c) contains a 3-term progression with nonzero common difference in {0,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green5.green_5.variants.kedlaya",
+      "title": "Ben Green's Open Problem 5 — kedlaya",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Kedlaya [Ke97] observed, refining some work of Babai and Sós [BaSo85], that it follows from the classification of finite simple groups that every finite group G of order n has a product-free subset of",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green59.green_59.variants.balog",
+      "title": "Balog's theorem.",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Balog's theorem. For every ε > 0, every sufficiently large integer N is n₁ + n₂ with positive integers n₁, n₂ whose prime factors are all at most N^(4/(9√e) + ε), where 4/(9√e) ≈ 0.2695. This is due t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green91.green_91.variants.all_friendly",
+      "title": "Ben Green's Open Problem 91 — all friendly",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Probability"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Is there almost surely a bipartition of G(n, 1/2) into two sets of n/2 vertices with the property that all vertices have more neighbours on their own side than on the other? [Gr24] reports that the au",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green93.green_93.variants.bskk_large",
+      "title": "Ben Green's Open Problem 93 — bskk large",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "Number Theory",
+        "Probability"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Bary-Soroker, Koukoulopoulos and Kozma [BSKK23, Theorem 1(a)] proved that a random monic polynomial of degree n whose coefficients are uniform on N ≥ 35 consecutive integers in [-H, H], with nonzero c",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green93.green_93.variants.bskk_small",
+      "title": "Ben Green's Open Problem 93 — bskk small",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "Number Theory",
+        "Probability"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Bary-Soroker, Koukoulopoulos and Kozma [BSKK23, Theorem 1(b)] proved that a random monic polynomial of degree n whose coefficients are uniform on N consecutive integers in [-H, H] with 2 ≤ N ≤ 34, and",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green97.green_97.variants.bowtell_keevash",
+      "title": "Bowtell and Keevash.",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Bowtell and Keevash. For n ≡ 1, 5 pmod 6 the number of toroidal n-queens configurations satisfies T(n) = ((1+o(1)) n e⁻³)ⁿ [BoKe21, Theorem 1.2]. The filter toroidalDegrees restricts to these n, becau",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green97.green_97.variants.eberhard_manners_mrazovic",
+      "title": "Eberhard, Manners and Mrazović.",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Eberhard, Manners and Mrazović. For odd n, the number sₙ of pairs (π₁, π₂) of bijections {1, …, n} → ℤ/nℤ with π₁ + π₂ also a bijection is sₙ = (e^(-1/2) + o(1)) ((n!)³)/(nⁿ⁻¹) [EMM19, Theorem 1.2]. [",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Green97.green_97.variants.simkin",
+      "title": "Simkin's theorem.",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Simkin's theorem. There is a constant 1.94 < α < 1.9449 such that lim_(n → ∞) (Q(n)^(1/n))/(n) = e^(-α), that is, Q(n) = ((1+o(1)) n e^(-α))ⁿ [Si23, Theorem 1.1]. The constant α is defined in [Si23] a",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "KaplanskyUInvariant.u_invariant_values.variants.karpenko",
+      "title": "Karpenko's theorem",
+      "source": "Papers",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Karpenko's theorem [Karpenko2026, Theorem 1.1]: if neither n + 1 nor n + 3 is a power of 2, then there is a field of u-invariant n. This covers every positive integer except 1, 3, 5, 7 and the integer",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one",
+      "title": "Vishik's theorem",
+      "source": "Papers",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "Number Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Vishik's theorem [Vishik2009, Corollary 5.2]: for every r ≥ 3 there is a field of u-invariant 2^r + 1.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Kourovka.1.74.kourovka_1_74.variants.tarski_monster",
+      "title": "Conjecture 1.74 (Minimal topological groups) — tarski monster",
+      "source": "Kourovka Notebook",
+      "kind": "known",
+      "fields": [
+        "Group Theory",
+        "Topological Groups"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "There exists a Tarski monster group that admits a non-discrete Hausdorff group topology. This follows from Theorem 1.4 of Klyachko, Olshanskii and Osin, which gives a topologizable Tarski monster of e",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt",
+      "title": "The symbol length of K^Mₙ(ℂ(x₁, …, xₘ))/p — zero mem of lt",
+      "source": "Other",
+      "kind": "known",
+      "fields": [
+        "Field Theory",
+        "K-Theory"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "K^Mₙ(ℂ(x₁, …, xₘ))/p = 0 for n > m: the field has cohomological dimension m [Serre1997, Ch. II, §4.2], so Hⁿ(ℂ(x₁, …, xₘ), μₚ^(⊗ n)) = 0, and K^Mₙ/p ≅ Hⁿ(-, μₚ^(⊗ n)) by the norm residue isomorphism t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed",
+      "title": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C.",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 31,
+      "prize": null,
+      "excerpt": "Molloy–Reed (1998): χ''(G) ≤ Δ(G) + C for an absolute constant C. There is a constant C (Molloy and Reed obtain C = 10²⁶) such that every graph satisfies χ''(G) ≤ Δ(G) + C. Reference: [MR98].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "AlspachConjecture.alspach_conjecture.variants.even",
+      "title": "The even case (Bryant–Horsley–Pettersson 2014).",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "The even case (Bryant–Horsley–Pettersson 2014). For even n, the complete graph minus a perfect matching, Kₙ - I, decomposes into cycles of lengths m₁, …, mₜ whenever 3 ≤ mᵢ ≤ n and ∑ mᵢ = C(n, 2) - n/",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "BollobasEldridgeCatlinConjecture.bollobas_eldridge_catlin_conjecture.variants.maxDegree_three_large_n",
+      "title": "Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003).",
+      "source": "Papers",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Maximum degree three, for large n (Csaba–Shokoufandeh–Szemerédi 2003). There is an n₀ such that the conjecture holds for all graphs on n ≥ n₀ vertices when one of them has maximum degree at most 3. Re",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point",
+      "title": "Shift-Averaged Two-Point Chowla Theorem",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Shift-Averaged Two-Point Chowla Theorem [MRT15, Theorem 1.1, eq. (1-3)]: the average over shifts 1 ≤ h ≤ H of |1/N ∑_(n=1)^N λ(n)λ(n + h)| becomes arbitrarily small for sufficiently large H and N. Bec",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point",
+      "title": "Logarithmically Averaged Two-Point Chowla Theorem",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Logarithmically Averaged Two-Point Chowla Theorem [Ta16]: for every shift a ≥ 1, (1)/(log N) ∑_(n=1)^N (λ(n)λ(n + a))/(n) → 0 as N → ∞.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1095.erdos_1095.variants.lower_solved",
+      "title": "Erdős Problem 1095 — lower solved",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "The current record is g(k) ≫ exp(c(log k)²) for some c>0, due to Konyagin [Ko99b]. -",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1165.erdos_1165.variants.hao_li_okada_zheng",
+      "title": "Erdős Problem 1165 — hao li okada zheng",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Probability"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Hao, Li, Okada and Zheng [HLOZ24, Theorem 1.1] proved that, for the simple random walk on ℤ², almost surely limsup_(n→∞) #K^((2))(n) = 3, where K^((2))(n) is the set of favourite sites at time n. The ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1182.erdos_1182.variants.small_values",
+      "title": "Erdős Problem 1182 — small values",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "The first few values of F(n) and f(n) (beginning with n=2) are 1,2,5,7,8 and 1,2,5,8,12 respectively, as reported in [BEFRS80, Table I]. Brandt, Brinkmann and Harmuth [BBH98, Table 2] extended these (",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos402.erdos_402.variants.equality",
+      "title": "Erdős Problem 402 — equality",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "A conjecture of Graham [Gr70], who also conjectured that (assuming A itself has no common divisor) the only cases where equality is achieved are when A = {1, …, n} or A = {L/1, …, L/n} (where L = lcm(",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos416.erdos_416.variants.Ford",
+      "title": "Erdős Problem 416 — Ford",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Let V(x) count the number of n≤x such that ϕ(m)=n is solvable. V(x) ≍ x/log xe^(C₁(log log log x − log log log log x)²+C₂ log log log x − C₃ log log log log x) Ref: Ford, Kevin, _The distribution of t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos416.erdos_416.variants.Maier_Pomerance",
+      "title": "Erdős Problem 416 — Maier Pomerance",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Let V(x) count the number of n≤x such that ϕ(m)=n is solvable. V(x)=x/logx e^((C+o(1))(log log log x)²), for some explicit constant C>0. Ref:Maier, Helmut and Pomerance, Carl, _On the number of distin",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos559.erdos_559.variants.draganic_petrova",
+      "title": "Erdős Problem 559 — draganic petrova",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "The best known upper bound for graphs of maximum degree 3 is hat R(G)≤ n^(3/2+o(1)), due to Draganić and Petrova [DrPe22].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos704.erdos_704.variants.davies_lower",
+      "title": "Erdős Problem 704 — davies lower",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Davies [Da26, Theorem 1.4] proved χ(Gₙ) ≥ (2 + o(1))ⁿ, improving the bound of Raigorodskii (see Erdos704.erdos₇04.variants.raigorodskii): for every 0 < c < 2 we have χ(Gₙ) ≥ cⁿ for all large n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos940.erdos_940.variants.three_powerful",
+      "title": "Erdős Problem 940 — three powerful",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Heath-Brown [He88] has proved that all large numbers are the sum of at most three 2-powerful numbers. This is the case r = 2 of Erdos1107.erdos₁107, which asks the same question with r + 1 summands, a",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos950.erdos_950.variants.debruijn_erdos_turan",
+      "title": "Erdős Problem 950 — debruijn erdos turan",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "This function was considered by de Bruijn, Erdős, and Turán, who showed that ∑_(n<x)f(n)∼ ∑_(n<x)f(n)²∼ x. They gave no proofs, but a proof of the (harder) second claim is given by Gorodetsky here [ma",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos985.erdos_985.variants.two_three_five_primitive_root",
+      "title": "Erdős Problem 985 — two three five primitive root",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Heath-Brown proved that at least one of 2, 3, or 5 is a primitive root for infinitely many primes p.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "FermatCatalanConjecture.fermat_catalan.variants.darmon_granville",
+      "title": "Fermat-Catalan conjecture — darmon granville",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "By the Darmon-Granville theorem, for any fixed choice of positive integers m, n and k satisfying 1/m + 1/n + 1/k < 1, only finitely many coprime triples (a, b, c) solving a^m + bⁿ = cᵏ exist.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "LovaszConjecture.lovasz_conjecture.variants.dense",
+      "title": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case.",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Christofides–Hladký–Máthé (2014): Hamiltonian-path corollary of the dense case. For every ε > 0 there is n₀ such that every connected vertex-transitive graph on n ≥ n₀ vertices with minimum degree at ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "SumnerUniversalTournamentConjecture.sumner_conjecture.variants.large_n",
+      "title": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n.",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 32,
+      "prize": null,
+      "excerpt": "Kühn–Mycroft–Osthus (2011): the conjecture holds for all sufficiently large n. Reference: [KMO11].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.averaged_two_point_uniform",
+      "title": "Uniform Shift-Averaged Two-Point Chowla Theorem",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 33,
+      "prize": null,
+      "excerpt": "Uniform Shift-Averaged Two-Point Chowla Theorem [MRT15, Theorem 1.1, eq. (1-3)]: for any shift scale H: ℕ → ℕ with H(N) → ∞ and H(N) ≤ N eventually, the average over 1 ≤ h ≤ H(N) of |1/N ∑_(n=1)^N λ(n",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos11.erdos_11.variants.finite_bound2",
+      "title": "Erdős Problem 11 — finite bound2",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 33,
+      "prize": null,
+      "excerpt": "Every odd 1 < n < 2⁵0 is the sum of a squarefree number and a power of 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "ErdosUlamProblem.erdos_ulam_problem.variants.solymosi_de_zeeuw",
+      "title": "The Erdős–Ulam problem — solymosi de zeeuw",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry",
+        "Geometry"
+      ],
+      "difficulty": 33,
+      "prize": null,
+      "excerpt": "If a plane set with pairwise rational distances has infinitely many points on a line or circle, all but finitely many of its points are contained in a line or circle. This is the finite-exception coro",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos233.erdos_233.variants.upper_bound_unconditional",
+      "title": "Erdős Problem 233 — upper bound unconditional",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 34,
+      "prize": null,
+      "excerpt": "Cramér's upper bound of O(N(log N)⁴) is unconditional, since the Riemann hypothesis is proved [Al26].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21",
+      "title": "Erdős Problem 470 — odd weird 10 pow 21",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": "$10",
+      "excerpt": "Fang [Fa22](https://arxiv.org/abs/2207.12906) has shown there are no odd weird numbers below 10²¹.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a003185",
+      "title": "A003185: a(n) = (4n+1)(4n+5).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "From R. J. Mathar, Apr 04 2008: O.g.f.: (-5-30x+3x²)/(-1+x)³. a(3n) = A001513(2n). Conjecture: a(n+1)-a(n) = A063164(n+2).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a033212",
+      "title": "A033212: Primes congruent to 1 or 19 (mod 30).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Three further theorems (these were originally stated as conjectures, but are now known to be theorems, thanks to the work of J. B. Tunnell - see link):",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a063535",
+      "title": "A063535: Primes prime(k) such that prime(k+1)² < prime(k)prime(k+2).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Conjecture: these are the primes such that prime(k+2) - 2prime(k+1) + prime(k) > 0. If so, this sequence with A122535 and A147812 partition the primes. · The conjecture above is true because, for posi",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a103885",
+      "title": "A103885: a(n) = [x^(2n)] ((1 + x)/(1 - x))ⁿ.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "From Peter Bala, Mar 01 2020: The recurrence given below can be rewritten in the form (2n+1)(2n+2)P(2,n)a(n+1) - (2n-1)(2n-2)P(2,-n)a(n-1) = Q(2,n²)a(n), where the polynomial Q(2,n) = 4(55n² - 34n + 3",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a276788",
+      "title": "A276788: First differences of A003144.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "This relation between A003144 and A140101 is a conjecture - Michel Dekking, Mar 18 2019 [It has been a theorem since Mar 22 2019. - N. J. A. Sloane, Jun 25 2019. (See the Dekking et al. paper)]",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a276798",
+      "title": "A276798: Partial sums of A276791.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Conjecture: 3n - A140101(n) = a(n-1). - N. J. A. Sloane, Oct 26 2016 (added Mar 21 2019). This is true - see the Dekking et al. paper.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a378311",
+      "title": "A378311: Number of cyclic edge cuts in the n-prism graph.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "a(n) = A378312(n) + 1 (conjectured). · From Andrew Howroyd, May 28 2025: The above conjecture is true. G.f.: x³(1 - 39x + 710x² - 6948x³ + 40016x⁴ - 143472x⁵ + 317984x⁶ - 423936x⁷ + 338048x⁸ - 157440x",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a380962",
+      "title": "A380962: Number of ways to place eight distinct positive integers on a square, four on the corners and four on the sides such that the sum",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Conjecture: a(n)= -2a(n-1) -3a(n-2) -2a(n-3) +3a(n-5) +6a(n-6) +8a(n-7) +9a(n-8) +7a(n-9) +3a(n-10) -4a(n-11) -10a(n-12) -15a(n-13) -16a(n-14) -14a(n-15) -8a(n-16) +8a(n-18) +14a(n-19) +16a(n-20) +15a",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a384149",
+      "title": "A384149: Irregular triangle T(n, k) in which row n gives the 2-densely-aggregated composition of sigma(n).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "From empirical evidence of the first 1000 rows, reinforced by some known related properties, it looks readily credible that if we take the average of row n and its reversal we get A237270 row n, a pal",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a389614",
+      "title": "A389614: a(n) = 2n² + 1 - (mn - 3m(m+1)/2) where m = floor(n/3).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "From N. J. A. Sloane, Dec 19 2025 Let Tbar denote a planar graph consisting of a distinguished point C (the center), an infinite line L through C, and a semi-infinite line through C perpendicular to L",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a396354",
+      "title": "A396354: Number of unsatisfiable 3-SAT formulas with n variables and 4 clauses in the multiset clause model.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) = n(16n⁶ + 48n⁵ + 340n⁴ + 180n³ + 2818n² - 10011n + 6789)/18. · From Alper Ferudun, Jul 22 2026: The conjectured formula is true. a(n) = 10binomial(n,1) + 811binomial(n,2) + 7178binom",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a399934",
+      "title": "A399934: Six times the maximum area of the convex hull of a polyhex with n cells, where each hexagonal cell has area 1.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "S. Kurz conjectured in 2008 that the maximum area is at most floor(n² + 14n/3 + 1)/6. The formula below proves this conjecture and shows that the bound is attained exactly when n is not divisible by 3",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos19.erdos_19.variants.large_n",
+      "title": "Erdős Problem 19 — large n",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 38,
+      "prize": "$500",
+      "excerpt": "Kang, Kelly, Kühn, Methuku and Osthus [KKKMO21] proved the Erdős–Faber–Lovász conjecture for all sufficiently large n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "BusyBeaver.BB_5",
+      "title": "Busy Beaver — BB 5",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Logic & Foundations"
+      ],
+      "difficulty": 42,
+      "prize": null,
+      "excerpt": "The value of the Busy Beaver function for 5 states is 47176870.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Constant14.c14_ge_5",
+      "title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 ge 5",
+      "source": "Optimization Constants",
+      "kind": "known",
+      "fields": [
+        "Computer Science",
+        "Logic & Foundations"
+      ],
+      "difficulty": 42,
+      "prize": null,
+      "excerpt": "An intermediate lower bound, proved by Brady in [B1983] by explicitly computing BB(4) = 107.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Constant14.c14_le_432",
+      "title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 432",
+      "source": "Optimization Constants",
+      "kind": "known",
+      "fields": [
+        "Computer Science",
+        "Logic & Foundations"
+      ],
+      "difficulty": 42,
+      "prize": null,
+      "excerpt": "An intermediate upper bound, proved by Wade in [W2025]. It refines the proof-enumerating machine construction from [O2016].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Constant14.c14_le_748",
+      "title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 748",
+      "source": "Optimization Constants",
+      "kind": "known",
+      "fields": [
+        "Computer Science",
+        "Logic & Foundations"
+      ],
+      "difficulty": 42,
+      "prize": null,
+      "excerpt": "An intermediate upper bound, proved by O'Rear in [O2016]. It uses a Turing machine that enumerates proofs in ZF.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Constant14.c14_le_7910",
+      "title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 le 7910",
+      "source": "Optimization Constants",
+      "kind": "known",
+      "fields": [
+        "Computer Science",
+        "Logic & Foundations"
+      ],
+      "difficulty": 42,
+      "prize": null,
+      "excerpt": "The first known upper bound, proved by Yedidia and Aaronson in [YS2016]. Their construction reduces the independence problem to a graph-theoretic setting.",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

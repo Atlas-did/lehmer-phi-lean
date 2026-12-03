@@ -1,0 +1,1533 @@
+{
+  "total": 332,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "Green23.green_23",
+      "title": "Green's Open Problem 23",
+      "source": "Green's 100 Open Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "difficulty": 44,
+      "prize": null,
+      "excerpt": "Suppose that ℕ is finitely coloured. Are there x,y of the same colour such that x² + y² is a square? Solved in [FrKlMo25].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "LocalUniformization.local_uniformization_after_finite_extension",
+      "title": "Local uniformization after a finite extension.",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Commutative Algebra",
+        "Field Theory"
+      ],
+      "difficulty": 44,
+      "prize": null,
+      "excerpt": "Local uniformization after a finite extension. Every valuation ring of a finitely generated field extension F | k that contains k admits local uniformization over k after a finite extension E of F, in",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PartitionParity.ono_swaminathan.odd_bound",
+      "title": "Parities of partition numbers — odd bound",
+      "source": "Papers",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 44,
+      "prize": null,
+      "excerpt": "The odd half of Theorem 1 of Ono–Swaminathan, with its effective bound: for square-free D > 1 with D ≡ 23 (mod 24) there is an m coprime to 6 with m ≤ 12 h(-D) + 2 such that p((D m² + 1) / 24) is odd,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "SatoTateConjecture.satoTate_conjecture",
+      "title": "The Sato–Tate conjecture",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 44,
+      "prize": null,
+      "excerpt": "The Sato–Tate conjecture: for a non-CM elliptic curve E over ℚ and -1 ≤ a ≤ b ≤ 1, the proportion of primes p < N whose normalized coefficient belongs to [a,b] tends to (2)/(π)∫_a^b √(1-x²) dx as N → ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a030063",
+      "title": "A030063: Fermat's Diophantine m-tuple: 1 + the product of any two distinct terms is a square.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that there do not exist five strictly positive integers with the property that 1 + the product of any two distinct terms is a square. (See Dujella's links.)",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a054860",
+      "title": "A054860: Number of ways of writing 2n+1 as p + q + r where p, q, r are primes with p <= q <= r.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Every sufficiently large odd number is the sum of three primes (th. by Vinogradov, 1937). Goldbach's conjecture requires three ODD primes and then a(n) > 0 for n > 2 is weaker.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a066919",
+      "title": "A066919: a(n) = least number of applications of f to n to reach 1, where f is defined by f(n) = phi(n) if n is even; = sigma(n) if n is odd",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "a(n) is in [0,19] for n < 10⁵. Conjecture: a(n) exists for all n, i.e., repeated application of f to n eventually yields 1, for any n. The only way this could fail is if n, f(n), f(f(n)),... are all o",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087482",
+      "title": "A087482: Number of binary polynomials of degree n irreducible over the integers.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Kogler proves that a(n) ~ 2^(n-1); this was the Odlyzko-Poonen conjecture.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a135064",
+      "title": "A135064: Numbers n such that the quintic polynomial x⁵ - 10nx² - 24n has Galois group A₅ over rationals.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "If this agreement is provable then of course it provides recurrences, generating functions, etc., for this sequence. - N. J. A. Sloane, Nov 24 2007 However, at present this is only a conjecture, and s",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a160720",
+      "title": "A160720: Number of \"ON\" cells at n-th stage in 2-dimensional cellular automaton (see Comments for precise definition).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) = 1 + 4(A266532(n) - 1)/3, n >= 1. - Omar E. Pol, Jan 19 2016. This formula is correct!",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a164734",
+      "title": "A164734: Number of n-digit cycles of length 2 under the Kaprekar map A151949.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectures from Chai Wah Wu, Apr 13 2024: a(n) = a(n-7) + a(n-9) + a(n-14) - a(n-16) - a(n-21) - a(n-23) + a(n-30) for n > 41. G.f.: x(-x⁴0 - x³8 - x³6 + x³3 - x³2 + 2x³1 - x³0 + 2x²9 - x²8 + x²7 + x",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a195825",
+      "title": "A195825: Square array T(n,k) read by antidiagonals, n>=0, k>=1, which arises from a generalization of Euler's Pentagonal Number Theorem.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: if k is odd then column k contains (k+1)/2 plateaus whose levels are the first (k+1)/2 terms of A210843 and whose lengths are k+1, k-1, k-3, k-5,... 2. Otherwise, if k is even then column ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a215041",
+      "title": "A215041: a(n) = n^degree(C(n,x))/discriminant(C(n,x)) for the minimal polynomials C(n,x) of 2cos(Pi/n), given in A187360.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "a(1) = 1. Conjectures for a(n), n>=2: i) a(2ᵏ) = 2, k>=1; · For the conjectures: i) a(4) = 2; ii) a^(3²) = a(9) = 3^((3+1)/2) = 9; iii) a(30) = a(235) = 3^(delta(30)/2)5^(delta(30)/4) = 3⁴5² = 2025;",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a223541",
+      "title": "A223541: Array T(m,n) = nim-product(2^m,2ⁿ) (m>=0, n>=0) read by antidiagonals.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Piesk's conjecture above is true: the antidiagonal m + n = N contains exactly A002487(N+1) distinct values, and each of them occurs 2ᵏ times, where k is the number of 1's in the binary expansion of m ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a226135",
+      "title": "A226135: Let abcd... be the decimal expansion of n. Number of iterations of the map n -> f(n) needed to reach a number < 10, where f(n) = a",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Inspired by the sequence A133501 (Number of steps for \"powertrain\" operation to converge when started at n). It is conjectured that the trajectory for each number converges to a single number < 10. · ",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a240568",
+      "title": "A240568: Difference between n times the n-th prime and twice the sum of the first n primes.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Rosser & Schoenfeld prove Robert Mandl's conjecture that a(n) > 0 for n > 8.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a243901",
+      "title": "A243901: Positive integers n such that pn+i is a quadratic residue modulo pn+j for any distinct i and j among 0, 1,..., 6.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: For any integer m > 0, there are infinitely many positive integers n such that pn+i is a quadratic residue modulo pn+j for any distinct i and j among 0, 1,..., m.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a245595",
+      "title": "A245595: Unique integer r with -prime(n)/2 < r <= prime(n)/2 such that S(n) == r (mod prime(n)), where S(n) is the large Schroeder number A",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) For any integer n > 2, the term a(n) is nonzero, i.e., prime(n) does not divide the large Schroeder number S(n). · Conjecture (i) fails for the first time for n=20239789. In particular",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a260554",
+      "title": "A260554: Primes p such that p = q² + 4r² where q and r are also primes.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Green and Sawhney prove that this sequence is infinite, verifying a conjecture of Friedlander and Iwaniec.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a261986",
+      "title": "A261986: Numbers k such that A003313(k) = A003313(4k).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Terms are counterexamples to the conjecture that no shortest addition chains exist such that A003313(m)=A003313(m2ᵏ) for k>1, with a(1)=30958077 provided in 2008 by Neill M. Clift.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a275885",
+      "title": "A275885: Lengths of runs of successive terms in A199134.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Weak conjecture: all terms are 1, 2 or 3. The first 3 appears at n = 1390. There is no 4 in the first 14000 terms. Does a 4 ever appear? · The weak conjecture is true: all terms are 1, 2 or 3, so a 4 ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a281312",
+      "title": "A281312: Numbers n such that sigma(4(n-1)) is prime.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: the next terms are: 288230376151711745, 77371252455336267181195265, 20282409603651670423947251286017, 21267647932558653966460912964485513217. · Conjecture: prime terms are in A258429: 2, 5",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a296625",
+      "title": "A296625: a(n) is the total multiplicity of all products of Schur functions s(lambda)s(lambda) with lambda a partition of n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) is the number of domino tilings of diagrams of integer partitions of 2n. · The above conjecture is not true, see A304662.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a327035",
+      "title": "A327035: An unbounded sequence consisting solely of Fibonacci numbers with the property that for any four consecutive terms the maximum ter",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "This sequence was constructed to show that there are many sequences, besides those merging with multiples of the Padovan sequence A000931, with the property that for any four consecutive terms the max",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a327297",
+      "title": "A327297: Terms in A003656 that are not prime powers (A246655).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: if D is a term of this sequence, then D = uv, where u, v are 4, 8 or primes congruent to 3 modulo 4. For example, a(1) = 12 = 34, a(2) = 21 = 37, a(3) = 24 = 38, a(4) = 28 = 47, a(5) = 33 ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a331905",
+      "title": "A331905: Number of spanning trees in the multigraph cube of an n-cycle.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "I conjecture that a(n) = gcd(n,2) n (A005822(n))². [This is correct - see the Formula section. - N. J. A. Sloane, Feb 06 2020]",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a354568",
+      "title": "A354568: Irregular triangle read by rows: T(n,k) is the number of Hamiltonian cycles in the Kneser graph K(n,k), 1 <= k < n/2.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It has been conjectured that T(n,k) > 0 (i.e., that K(n,k) is Hamiltonian) for all 1 <= k < n/2, with the exception (n,k) = (5,2) (the Petersen graph). See Lovász 1970 for a more general conjecture.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a355150",
+      "title": "A355150: The Hamming weight of A354169, a(n) = A000120(A354169(n)).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "All the following conjectures are now known to be true. See De Vlieger et al. (2022). · Conjecture: It appears that this sequence may be computed by a fast algorithm: · This conjecture was verified fo",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a361190",
+      "title": "A361190: Number of 4n-step lattice paths starting and ending at (0,0) that do not go above the diagonal x=y or below the x-axis using steps",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "From Vaclav Kotesovec, Feb 17 2026: a(n) ~ c 2^(6n) / n^alpha, where alpha = 4.28853554307... and c = 0.1818192... Conjecture: alpha = 1 + Pi/arctan(sqrt(2)) = 1 + Pi/A195696.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a362527",
+      "title": "A362527: a(1) = 2 and a(n+1) is the largest prime <= a(n) + n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n+1) > a(n). · The conjecture holds for the first 2³2.5 =~ 6074001000 terms as all prime gaps up to 2⁶4 are known. · The conjecture is true since prime(n+1)<=prime(n)+n. See for example ",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a366417",
+      "title": "A366417: a(n) = A006571(A005117(n)).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) = A366450(A005117(n)), verified up to n = 98.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a373487",
+      "title": "A373487: Numbers k such that A276085(k) is a multiple of A003415(k), where A003415 is the arithmetic derivative and A276085 is fully additi",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Sequence A276086(A380527(.)) when sorted into ascending order gives the intersection of this sequence with A048103. As A380527 is a subsequence of A381035, this intersection is by the given correspond",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a380274",
+      "title": "A380274: Sum of cubes of coefficients of q in the q-factorials.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) ~ 6sqrt(3) n!³ / (Pi n³). · a(n) = 6sqrt(3)/Pi n!³/n³ (1 - 93/(50n) + 657703/(122500n²) - 18214629/(1225000n³) + o(n^(-3))), which proves above conjecture. See Wang link.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a401365",
+      "title": "A401365: Partial sums of A401407: a(n) = Sumk=1..n lambda(k)chi-4(k), where lambda is Liouville's function A008836 and chi₋₄ = A101",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "-a(n) is the sum S-4(n) = Sumk=1..n (-1)^(k-Omega(k))kronecker(-4,k) of Sun's Conjecture 1.3, which asserts S₋₄(n) < 0 for all n >= 1; this fails by the preprint result above (Gallego 2026, Corollary ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos67.erdos_67.variants.complex",
+      "title": "The Erdős discrepancy problem (complex variant)",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 47,
+      "prize": "$500",
+      "excerpt": "The Erdős discrepancy problem (complex variant) If f: ℕ → S¹ ⊆ ℂ then is it true that for every C>0 there exist d, m ≥ 1 such that | ∑_(1≤ k≤ m)f(kd)| > C? This is true, and was proved by Tao [Ta16]",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1.erdos_1.variants.least_N_9",
+      "title": "Erdős Problem 1 — least N 9",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Number Theory"
+      ],
+      "difficulty": 48,
+      "prize": "$500",
+      "excerpt": "The minimal value of N such that there exists a sum-distinct set with nine elements is 161. https://oeis.org/A276661",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos138.erdos_138.variants.upper",
+      "title": "Erdős Problem 138 — upper",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 48,
+      "prize": "$500",
+      "excerpt": "Gowers [Go01] has proved W(k) ≤ 2^2^(2^(2^(2ᵏ⁺⁹))).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos92.erdos_92.variants.weak",
+      "title": "Erdős Problem 92 — weak",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 48,
+      "prize": "$500",
+      "excerpt": "Is it true that f(n)≤ n^(o(1))? The source records this as disproved: \"This is a stronger form of the unit distance conjecture (see [90]). As such the recent disproof of [90] also disproves this.\" Tha",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos687.erdos_687.variants.fgkmt",
+      "title": "Erdős Problem 687 — fgkmt",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 49,
+      "prize": "$1,000",
+      "excerpt": "Ford, Green, Konyagin, Maynard and Tao [FGKMT18] proved Y(x) ≫ (x log x logloglog x)/(loglog x).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Hilbert5.hilbert_smith_conjecture.variants.dimension_three",
+      "title": "Pardon's theorem",
+      "source": "Hilbert's Problems",
+      "kind": "known",
+      "fields": [
+        "Global Analysis",
+        "Manifolds",
+        "Topological Groups"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Pardon's theorem (2013): the Hilbert–Smith conjecture holds for connected 3-manifolds, see [Pardon 2013].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3040258",
+      "title": "Is there any two variable function which has no representation of the form ∑limits _(n=1)^(∞) fₙ(x)gₙ(y)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Real Functions"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Is there any functionf:Bbb R²→Bbb R which has no representation of the form below? f(x,y)=∑_(n=1)^(∞) gₙ(x)hₙ(y) (x,y∈ Bbb R).Editor's note: A possible source of motivation for this question lies in a",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos90.erdos_90.variants.sawin_explicit",
+      "title": "Sawin's explicit exponent.",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 51,
+      "prize": "$500",
+      "excerpt": "Sawin's explicit exponent. The constructive disproof can be realised with c ≥ 0.014114 (absorbing the implicit constant C of Sawin's Theorem 1 into a slightly smaller exponent for all large enough n).",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Hilbert5.hilbert_smith_conjecture.variants.riemannian",
+      "title": "Hilbert's Fifth Problem and the Hilbert–Smith Conjecture — riemannian",
+      "source": "Hilbert's Problems",
+      "kind": "known",
+      "fields": [
+        "Differential Geometry",
+        "Global Analysis",
+        "Manifolds",
+        "Topological Groups"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "The Hilbert–Smith conjecture holds for actions by isometries of a connected smooth Riemannian manifold X: the isometry group of X is a Lie group by the Myers–Steenrod theorem, so G has no small subgro",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos633.erdos_633",
+      "title": "Erdős Problem 633 — erdos 633",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Geometry"
+      ],
+      "difficulty": 52,
+      "prize": "$25",
+      "excerpt": "Which triangles can only be decomposed into a square number of congruent triangles? Beeson, Laczkovich, and Zhang [BLZ26] classify the triangles that can be tiled only into a square number of congruen",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA212496.conjecture_1",
+      "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 1",
+      "source": "OEIS",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "\"On May 16 2012, Zhi-Wei Sun conjectured that a(n) is positive for each n > 4.\" - _Zhi-Wei Sun_, May 19 2012",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA212496.conjecture_2",
+      "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 2",
+      "source": "OEIS",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "\"Moreover, he guessed that a(n) > √n for any n > 324.\" - _Zhi-Wei Sun_, May 19 2012",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA212496.conjecture_4",
+      "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 4",
+      "source": "OEIS",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "\"Sun also conjectured that b(n) = ∑_(k=1)ⁿ (-1)^(k-Ω(k))/k < 0 for all n=1,2,3,…\" - _Zhi-Wei Sun_, May 19 2012",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA212496.conjecture_5",
+      "title": "Partial sums of (-1)^(k - Ω(k)) — conjecture 5",
+      "source": "OEIS",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "\"Moreover, he guessed that b(n) < -1/√n for all n > 1.\" - _Zhi-Wei Sun_, May 19 2012",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos3.erdos_3.variants.gowers",
+      "title": "Erdős Problem 3 — gowers",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": "$5,000",
+      "excerpt": "For every k ≥ 3 there is cₖ > 0 such that rₖ(N) ≪ₖ N (log log N)^(-cₖ). Proved by Gowers [Go01].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos3.erdos_3.variants.green_tao",
+      "title": "Erdős Problem 3 — green tao",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": "$5,000",
+      "excerpt": "There is c > 0 such that r₄(N) ≪ N (log N)^(-c). Proved by Green and Tao [GrTa17].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos3.erdos_3.variants.leng_sah_sawhney",
+      "title": "Erdős Problem 3 — leng sah sawhney",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": "$5,000",
+      "excerpt": "For every k ≥ 5 there is cₖ > 0 such that rₖ(N) ≪ₖ N exp(-(log log N)^(cₖ)). Proved by Leng, Sah and Sawhney [LSS24].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-511808",
+      "title": "Using the Brun Sieve to show very weak approximation to twin prime conjecture",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": null,
+      "excerpt": "I recently stumbled across MIT OCW for analytic number theory. As a budding number theorist, my ears perked up and I looked through some of the material haphazardly. I don't really know much about sie",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-163339",
+      "title": "Is the group of rational points of an anisotropic absolutely quasi-simple algebraic group over a non-archimedean local field known to be perfect?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Suppose that G is an algebraic group defined over a non-archimedean local field k which is absolutely quasi-simple and anisotropic over k. Is it known whether the group G(k) is necessarily perfect?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-179206",
+      "title": "reduction to np hard ordering problem",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-238809",
+      "title": "Is every Polish ring topology on ℂ defined by an absolute value?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory",
+        "General Topology"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "There is a unique up to isomorphism algebraically closed field of characteristic 0 and cardinality of the continuum. Let's call it K. We usually call it ℂ, but by this we impose a topological structur",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-241602",
+      "title": "Permutations of the set {1,2,...,n} and prime numbers",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Here is the version of this question that I posted on math.stackexchange a few days ago and I did not receive an answer that settles my question so I thought that maybe on this site I could get a comp",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-255880",
+      "title": "Birthday Inequality for non uniform distribution with specific collision entropy",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Probability"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let D be a distribution with collision-entropy k, i.e., H₂(D) = k. Let n samples are chosen independently according to the distribution D. Let Eₙ be the event that there is no collision among the n sa",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-286584",
+      "title": "Projectives in functor category",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Does the category of functors from the category of finite sets to a Grothendieck category have enough projectives and injectives?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-294813",
+      "title": "Calculate the expectation of the maximum of averaged random walks",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Probability"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let X₁, X₂, … be iid random variables with bounded second moment. The question is to calculate the exact value of 𝔼 max_(1 ≤ j < ∞) (X₁ + … + Xⱼ)/(j). Is there any principled approach to calculate or",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-297505",
+      "title": "Szemerédi–Trotter theorem",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Szemerédi–Trotter theorem asserts that given n points and m lines in the plane, the number of incidences (i.e., the number of point-line pairs, such that the point lies on the line) is: O((mn)^(2/3)+m",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-298479",
+      "title": "Control the variance of some coincidence statistic",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Probability"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let X = X₁, …, Xₘ ∼ D_d a sample of size m from a [d]-supported distribution. Let K₁ = K₁(X₁, …, Xₘ) = ∑_(i = 1)^d unicode x1D7D9{Bᵢ = 1} with Bᵢ = Bᵢ(X₁, …, Xₘ) = |{ j ∈ [d]: Xⱼ = i }| i.e. K₁ is the",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-321764",
+      "title": "Extension of alg closed fields = limit of smooth algebras",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In the proof of https://stacks.math.columbia.edu/tag/0F0B, it is a claim that if K/k is an extension of algebraically closed fields, then K is a limit of smooth k-algebras. This is justified with http",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-337847",
+      "title": "Is there a density theorem for Banach measure?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Harmonic Analysis"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Fix a finitely additive measure μ on ℝ² that is consistent with the Lebesgue measure. Does Lebesgue's density theorem hold for such a μ, i.e., is it true that for every A we have lim_(ε) (μ(B_ε∩ A))/(",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-405665",
+      "title": "Is there a \"Kunneth isomorphism\" for internal hom of chain complexes?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra",
+        "Logic & Foundations"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "If X^bullet and Y^bullet are chain complexes over a field, we know from Kunneth theorem that H^((X⊗ Y)^bullet)≅ H^(X^bullet)⊗ H^(Y^bullet) I want to know if there is a similar theorem for internal hom",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-415812",
+      "title": "y³=x⁴+x+1, and rational points on rank 2 Picard curves",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "What are (a) integer, (b) rational solutions to the equation y³ = x⁴ + x + 1 ? There are obvious solutions (x,y)=(-1,1) and (0,1), are they the only ones? Context: There are a lot of publications abou",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-418389",
+      "title": "Let T be a strongly cartesian monad on a presheaf category hat C. Then is hat C comonadic over Alg T?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "DeclareMathOperator Alg Algnewcommand Set mathit Setnewcommand Set mathit Setnewcommand Ab mathit AbLet C be a small category, and let T be a strongly cartesian monad on the presheaf category hat C. L",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-42084",
+      "title": "Counting and understanging commuting functions.",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Fix a positive integer n, and consider the functions from a set of size n to itself. Let cp(n) denote the number of ordered pairs ⟨ f,g ⟩ of these functions which commute, i.e., for which f∘ g= g ∘ f.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-435725",
+      "title": "Traveling salesperson problem algorithm",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-452461",
+      "title": "Can you describe all rational solutions to these simple-looking equations?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Algebraic Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Can you describe, in parametric form or in any other explicit way, all rational solutions to any of the following equations: y² + z² = x³+1, y² + z² = x³-1, y²+x²y+z²+1=0. Please consider each equatio",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-466728",
+      "title": "Finite approximability of graphs with finitely many automorphisms",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In this question, all graphs are understood to be simple and undirected, and have countably many vertices and edges, but not necessarily finite. Let G = (V, E) be a graph. It is clear that any finite ",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-468334",
+      "title": "Is a pseudomonic and pseudoepic functor necessarily an equivalence of categories?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "newcommand id idPseudomonic and pseudoepic functors form an appropriate 2-dimensional generalisation of monomorphisms and epimorphisms to categories. Namely, a functor F:C→D is pseudomonic if it satis",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-475391",
+      "title": "Lexicographically largest incidence matrix",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Computational Complexity"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "I have simple algorithmic question, but I can't find any source where this algorithm is explained in details. Let's assume that we have incidence (with 0 and 1 values) matrix of size m× n. Let we appl",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-483588",
+      "title": "Automorphism-invariant probability measure on the space of minimal colorings of a graph",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Probability",
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let Γ be a connected graph of chromatic number d, and let Cₙ(Γ) denote the set of n-colorings, n∈ ℕ. Thinking of this as a subset of [n]^(V(Γ)) which may be endowed with the product topology, we may v",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-506109",
+      "title": "I derived a differential equation -2n² P'(n²) = P(n) P(n²) based on a heuristic sieve model. Is this a known result?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "I have derived a functional differential equation that the prime density function P(x) should satisfy, based on a heuristic continuous version of the Sieve of Eratosthenes. I am interested to know if ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-507389",
+      "title": "Polynomial bound on the length of an arithmetic progression whose elements are multiples of a given finite set of natural numbers",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let X be a finite set of natural numbers with |X| = k, and define Φ(X) = { n ∈ ℤ: ∃ x ∈ X such that x | n }. Let Λ(X) denote the maximum length m of a finite arithmetic progression n, n+d, n+2d, …, n+",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-514052",
+      "title": "A Laplacian interpretation of the Descartes quadratic form",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics",
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let k₁, k₂, k₃, k₄ be the curvatures of four mutually tangent circles. The Descartes relation is (k₁ + k₂ + k₃ + k₄)² = 2(k₁² + k₂² + k₃² + k₄²). Equivalently, k^TMk = 0, k = (k₁, k₂, k₃, k₄)^T, where",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-514742",
+      "title": "Is the square achievement game on the n × n grid resolved for 6 ≤ n ≤ 14?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In the square achievement game, two players alternately mark unoccupied cells of an n × n grid. The first player to own four cells at the vertices of a square with horizontal and vertical sides wins; ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-68595",
+      "title": "Generalization of Tamarkin’s ARO 1993, final round, problem 10/8: part II",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let us use the notations of my previous question about Tamarkin's problem. Let ℓ∈lbrace 0,1,...,prbrace. An element f∈ ℤ^ℤ is said to be ℓ-average-integral if it satisfies Fₚᵏf∈ℤ^ℤ for every k∈lbrace ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-122690",
+      "title": "symmetric difference of languages - both are in NP and coNP",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2271294",
+      "title": "Is the Traveling Salesman Problem with Precedence Constraints NP-hard?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3626640",
+      "title": "How were the five large solutions to the Fermat-Catalan conjecture found?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4781908",
+      "title": "Is there an algorithm for this variant of the dominating set problem?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4782732",
+      "title": "Is the weak Goldbach conjecture proved?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-698138",
+      "title": "Can the twin prime conjecture be solved in this way?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a060843",
+      "title": "A060843: Busy Beaver problem: a(n) is the maximal number of steps that an n-state Turing machine can make on an initially blank tape before",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "It is conjectured that a(5) = 47176870 (Conjecture 10 of the Scott Aaronson link \"The busy beaver frontier\").",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237695",
+      "title": "A237695: Maximum length of a +- 1 sequence of discrepancy n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "The Erdős Discrepancy Conjecture states that a(n) is finite for all n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a290653",
+      "title": "A290653: Number of perfect dissections of equilateral triangles into n equilateral triangles with integer sides.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "A perfect dissection has no two triangles of the same side. Triangles of different orientation are counted separately. The computation by A. Drápal and C. Hämäläinen proves Tutte's conjecture that the",
+      "liveAgents": 2,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Constant14.c14_upper_bound_improved",
+      "title": "Tao's Optimization Constant 14 / Smallest n for which the value of BB(n) is undecidable — c14 upper bound improved",
+      "source": "Optimization Constants",
+      "kind": "known",
+      "fields": [
+        "Computer Science",
+        "Logic & Foundations"
+      ],
+      "difficulty": 58,
+      "prize": null,
+      "excerpt": "Can the current best upper bound be improved?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos408.erdos_408.parts.i",
+      "title": "Erdős Problem 408 — i",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Let φ(n) be the Euler totient function and φₖ(n) be the iterated φ function, so that φ₁(n)=φ(n) and φₖ(n)=φ(φₖ₋₁(n)). Let f(n) = min{k: φₖ(n)=1}. Does f(n)/log n have a distribution function? We ask f",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos408.erdos_408.parts.ii",
+      "title": "Erdős Problem 408 — ii",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Is f(n)/log n almost always constant? We read this as: is there a constant α such that, for every ε > 0, the set of n with |f(n)/log n - α| < ε has natural density 1? Erdős, Granville, Pomerance and S",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos67.erdos_67",
+      "title": "The Erdős discrepancy problem",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 59,
+      "prize": "$500",
+      "excerpt": "The Erdős discrepancy problem If f: ℕ → {-1, +1} then is it true that for every C>0 there exist d, m ≥ 1 such that | ∑_(1≤ k≤ m)f(kd)| > C? This is true, and was proved by Tao [Ta16]",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos857.erdos_857",
+      "title": "Erdős Problem 857",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Estimate m(n,k), or better give an asymptotic formula.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos910.erdos_910.parts.i",
+      "title": "Erdős Problem 910 — i",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "General Topology"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Does every connected set in ℝⁿ contain a connected subset which is not a point and not homeomorphic to the original set? Asked by Erdős [Er44, p. 445], see also [Er82e, p. 77]. Following [Er44, pp. 44",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos910.erdos_910.parts.ii",
+      "title": "Erdős Problem 910 — ii",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "General Topology"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "If n≥ 2 does every connected set in ℝⁿ contain more than 2^(ℵ₀) many connected subsets? Erdős [Er82e, p. 77] asks this for connected sets of dimension greater than one; [Er44, p. 446] asks, for these ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "SquarePacking.least_twenty_one_circle_packing_in_square",
+      "title": "Packing — least twenty one circle packing in square",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "What is the smallest square that can contain 21 unit circles?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos623.erdos_623",
+      "title": "Erdős Problem 623",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Logic & Foundations"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "Let X be a set of cardinality ℵ_ω and f be a function from the finite subsets of X to X such that f(A)not ∈ A for all A. Must there exist an infinite Y⊆ X that is independent - that is, for all finite",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-1973",
+      "title": "Is there a complex structure on the 6-sphere?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "wp-does-every-convex-polyhedron-have-rupert-s-property",
+      "title": "Does every convex polyhedron have Rupert's property?",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "wp-goldberg-seymour-conjecture",
+      "title": "Goldberg–Seymour conjecture",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "For every multigraph G, χ'(G) ≤ max(Δ(G) + 1, Γ(G)), where χ' is the edge chromatic number, Δ the maximum degree and Γ(G) = max ⌈ 2|E(H)| / (|V(H)| - 1) ⌉ over subgraphs H with an odd number ≥ 3 of ve",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "wp-how-many-unit-distances-can-be-determined-by-a-set-of-points-in-the-euclidean-pl",
+      "title": "How many unit distances can be determined by a set of points in the Euclidean plane?",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Convex & Discrete Geometry"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

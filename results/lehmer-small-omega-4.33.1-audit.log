@@ -1,0 +1,26 @@
+LehmerSmallOmegaBundleAudit.lean:258:67: warning: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LehmerSmallOmegaBundleAudit.lean:359:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+LehmerSmallOmegaBundleAudit.lean:408:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+LehmerSmallOmegaBundleAudit.lean:414:69: warning: Unused tactic linter: `done` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'totient_ne_of_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'six_le_prime_factors_card_of_two_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a037225_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+totient_ne_of_small_omega {m : ℕ} (hm : 0 < m) (hcard : m.primeFactors.card ≤ 5) : 2 * m.totient ≠ m - 1
+six_le_prime_factors_card_of_two_totient_eq {m : ℕ} (hm : 0 < m) (heq : 2 * m.totient = m - 1) : 6 ≤ m.primeFactors.card
+a037225_small_omega (n : ℕ) (hcard : (2 * n + 1).primeFactors.card ≤ 5) : (2 * n + 1).totient ≠ n

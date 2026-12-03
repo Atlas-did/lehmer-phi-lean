@@ -1,0 +1,220 @@
+
+--- PAGE 1 ---
+Annales Univ. Sci. Budapest., Sect. Comp. 35 (2011) 43–49
+COMPUTATIONAL INVESTIGATION
+OF LEHMER’S TOTIENT PROBLEM
+P. Burcsi(Budapest, Hungary)
+S. Czirbusz(Budapest, Hungary)
+G. Farkas(Budapest, Hungary)
+Dedicated to Professor Antal J´arai on his 60th birthday
+Abstract. Let N be a composite number for whichk·ϕ(N)= N −1. We
+show that if 3| N then ω(N) ≥ 40 000 000 andN> 10360 000 000 .
+1. Introduction
+In this paper we study a famous unanswered question, the so-called ”Leh-
+mer’s Totient Problem”, which was ﬁrst studied by Lehmer in 1932 [1]. Lehmer
+asked whether there is such a composite integerN for which the equation
+(1) k·ϕ(N)= N−1
+holds, whereϕ is the Euler totient function. Then we say thatN is a Lehmer
+number and k i st h eL e h m e ri n d e xo fN. Let us denote the set of Lehmer
+numbers byL. Lehmer conjectured thatL is empty.
+Let us consider the equation (1) in the form
+(2) 1 = N−k·ϕ(N),
+from which some interesting facts follow immediately. We know thatϕ(N)i s
+always even, ifN> 1. Thus ifN is even, thenN−k·ϕ(N)c a n n o tb e1 .A l s o
+
+--- PAGE 2 ---
+44 P. Burcsi, S. Czirbusz and G. Farkas
+we can observe easily that ifN is not squarefree thenN has a prime factorpi
+for whichpi | ϕ(N). In this case ifN is a Lehmer number, thenpi | 1w o u l d
+be valid which is impossible, so we get the following assertion.
+Remark 1. If N is a Lehmer number, then 2∤N and N is square-free.
+Hereafter we write a Lehmer numberN in the form
+(3) N = p1p2 ...p n, where 3≤ p1 <p 2 <··· <p n
+and p1,p2,...p n are diﬀerent prime numbers.
+A composite numberN is calledCarmichael number if
+aN−1 ≡ 1( m o dN)
+is valid for alla ∈ Z,w h e r e(a,N ) = 1. The Carmichael function for N is
+deﬁned as the smallest positive integerλ(N) such that
+aλ(N) ≡ 1( m o dN)
+for every integera that is both coprime to and smaller thanN. As a matter of
+fact λ(N) is the exponent ofZ∗
+N, the multiplicative group of residues modulo
+N,i .e .λ(N) is the least common multiple of the orders of the elements ofZ∗
+N.
+Since the order ofZ∗
+N is ϕ(N)w eh a v eλ(N)| ϕ(N). Thus if ϕ(N)| N− 1,
+then λ(N)| N−1. Finally we get thataN−1 ≡ 1( m o dN) for all elements of
+Z∗
+N, which implies the next assertion.
+Remark 2. Every Lehmer number is a Carmichael number.
+The next observation is important for the computational investigation of
+the Lehmer conjecture.
+Remark 3. Let 3≤ p1 <p 2 <··· <p n are diﬀerent prime numbers. If
+N = p1p2 ...p npn+1 is a Lehmer number, then
+pi ∤pn+1 −1, where 1≤ i≤ n.
+This assertion follows directly from (2). Subbarao and Siva Rama Prasad
+proved the following statement in [2].
+Remark 4. If N is a Lehmer number and 3| N,t h e n
+k≡ 1( m o d 3 ).
+
+--- PAGE 3 ---
+Computational investigation of Lehmer’s Totient Problem 45
+2. Previous achievements
+Although the Lehmer totient problem has not yet solved, a lot of results are
+published concerning it. Let us denote the number of distinct prime factors of
+N by ω(N). Lehmer showed that ifN ∈ L,t h a nω(N)≥ 7. Improving this
+result Lieuwens [3] proved in 1970 thatω(N)≥ 11. In 1977 Kishore [4] showed
+that ω(N)≥ 13, and his result was increased to 14 by Cohen and Hagis [5] in
+1980 using a computational method. Nowadays the best lower bound ofω(N)
+is 15 reached by John Renze [6] in 2004, and R. Pinch gave a computational
+proof of the assertion:
+N> 1030.
+Let us suppose thatp1 =3 .I nt h i sc a s eL i e u w e n ss h o v e di n[ 3 ]t h a t
+ω(N)≥ 212 andN> 5.5·10570.
+This result was improved by Subbarao and Siva Rama Prasad in [2]:
+ω(N)≥ 1850.
+In 1988 Hagis [7] proved by computer the following inequalities:
+(4) ω(N)≥ 298 848 andn> 101 937 042.
+We also mention two interesting pure mathematical results: Banks and
+Luca proved in [8] that the number of composite integersN<x for which
+ϕ(N)| N−1 is at most
+O
+⎡
+x1/2(loglog x)1/2
+⎣
+.
+Subbarao and Siva Rama Prasad showed in [2] that
+N< (ω(N)−1)2(ω(N )−1)
+.
+3. Results
+We focus on the case where p1 = 3. With computational methods, we
+improve the results in (4) onω(N)a n dN mentioned above.
+
+--- PAGE 4 ---
+46 P. Burcsi, S. Czirbusz and G. Farkas
+We need some notations. Letp1 <p 2 <...<p m be a sequence of prime
+numbers. Hereafter we call this sequence aG-sequence if the numbers fulﬁll
+the conditions in (3). Now letr be a positive real number andp = p1,...,p m
+be a G-sequence. We deﬁne the following value:
+minω(p,r)=i n f {ω(N)|N = p1p2··· pmpm+1··· pn,where
+p1 <...<p n is a G-sequence
+and the Lehmer index of N is at leastr}.
+We deﬁne minN(p,r) similarly, but for the inﬁnum ofN rather than ω(N).
+Clearly, if we setr = 4, these values give lower bounds forω(N)a n dN if N is
+aL e h m e rn u m b e rw i t h3| N, since it follows from (4) that the Lehmer index
+of such a number is at least 4.
+Unfortunately, it seems infeasible to calculate these values exactly. The
+greedy algorithm of choosingpm+1,...,p n such that we always select the small-
+est prime that keeps the G-sequence property might fail ifr is large enough.
+We illustrate the intuition behind this with an example: Letm = 1 andp1 =3 .
+The smallest possible value forp2 is 5. Now if we want to extend the sequence,
+we will have to look for primes that are incongruent to 1 modulo 3 and 5, giving
+a set of 3 possible residue classes modulo 15, loosely speaking, a 3/8 fraction of
+all subsequent primes. If we choosep2 = 11 instead, we get 9 possible residues
+modulo 33, a 9/20 fraction of primes, which is larger. So choosing 5 increases
+the Lehmer index faster, but this advantage might turn over whenn becomes
+large, since there are more primes to choose from.
+However, itispossibletogive lower boundswiththesimplegreedyalgorithm
+of choosing the minimal possible value forpm,...,p n, if we only requirepi ∤pj−
+−1t oh o l df o ri<j with i≤ m. Such a sequence will be called aGm-sequence.
+The estimates obtained this way are denoted by estω(p,r)a n de s tN(p,r). We
+have
+minω(p,r)≥ estω(p,r)
+and also
+(5) min ω(p,r)≥ minest ω(
+[
+p,pm+1
+]
+,r) ,
+where the minimum is taken over all pm+1 such that p,pm+1 is a Gm+1-
+sequence. The same is true for the estimates ofN. Unfortunately, there are
+inﬁnitely many possiblepm+1 values, so in this form the estimate is still ineﬀec-
+tive. Thereforeweinvestigatethespecialcaseof Gm sequenceswhenweaddthe
+extra condition thatpm+1 is at leastq. This will be written as estω([p,q+],r).
+Note that we denote the extension of a sequence by brackets.
+The algorithm is relatively simple to implement. The main idea was to
+transform the problem to an additive setting: instead of calculating the Lehmer
+
+--- PAGE 5 ---
+Computational investigation of Lehmer’s Totient Problem 47
+index directly, we calculate the sum of the logarithms of thepi
+pi−1,a n dt h e n
+account for the−1 in the numerator of the Lehmer index. The logarithms of
+the mentioned fractions were pre-stored in a table using ﬁxed point represen-
+tation. The rounding errors and the slight imprecision caused by the−1i n
+the numerator of the Lehmer-index are also considered, so we found that the
+64-bit ﬁxed point representation never caused problems.
+We summarize the results in the Table 1 where the estimates correspond to
+nodes in a rooted tree. The root is 3, and each node of the tree represents a
+G-sequence p1,...,p m or a sequencep1,...,p m,q+. Part of this inﬁnite tree
+i ss h o w ni nF i g u r e1 .T h et a b l es h o w st h ev a l u e so fe s tω(p,4), estN(p,4), and
+the lower bounds coming from inequality (5), where the minimum was taken
+over the descendants shown in the tree.
+Sequence p estω log10(estN) bound for min ω bound for minN
+[3] 1540 6082 4 .0·107 103.6·108
+[3, 5] 4 .9·106 3.9·107 4.0·107 103.6·108
+[3, 11] 1 .6·107 1.3·108 8.1·107 107.4·108
+[3, 17] 4 .8·107 4.3·108 8.4·107 107.6·108
+[3, 23] > 8.7·107 > 7.9·108 8.7·107 107.9·108
+[3, 29+] > 8.9·107 > 8.1·108
+[3, 5, 17] 4 .0·107 3.6·108
+[3, 5, 23] > 7.5·107 > 6.8·108
+[3, 5, 29+] > 7.6·107 > 7.0·108
+[3, 11, 17 ] > 8.1·107 > 7.4·108
+[3, 11, 29] > 8.3·107 > 7.5·108
+[3, 11, 41+] > 8.4·107 > 7.7·108
+[3, 17, 23] > 8.4·107 > 7.6·108
+[3, 17, 29+] > 8.6·107 > 7.8·108
+[3, 23, 29] > 8.7·107 > 7.9·108
+[3, 23, 41+] > 8.7·107 > 7.9·108
+Table 1. This table shows our main results. For each sequence we show the estimates
+that were output by the program, and the estimates obtained by looking at the
+sequence’s displayed descendants - only shown for nodes with children.
+4. Further work
+The eﬃciency of the programs can be further enhanced by parallel process-
+ing several G-sequences at a time. This can be achieved by “batch sieving”
+
+--- PAGE 6 ---
+48 P. Burcsi, S. Czirbusz and G. Farkas
+Figure 1. This ﬁgure shows part of the inﬁnite tree of G-sequences.
+that is calculating the logarithms of primes in an interval and registering which
+oftheexaminedG-sequencescanbeextendedbythesievedprime. Thismethod
+will probably further improve the above results. New bounds will be published
+on the project’s home page:
+http://compalg.inf.elte.hu/tanszek/projects.php
+Acknowledgment
+The Project is supported by the European Union and co-ﬁnanced by the Eu-
+ropean Social Fund (grant agreement no. TAMOP 4.2.1/B-09/1/KMR-2010-
+0003). Also we are greatly indebted to Prof. Antal J´arai for his scientiﬁc
+consultations.
+References
+[1] Lehmer, D.H., On Euler’s totient function,Bull. Amer. Math. Soc.,38
+(1932), 745–751.
+[2] Subbarao, M.V. and V. Siva Rama Prasad, , Some analogues of
+a Lehmer problem on the totient function,Rocky Mountain Journal of
+Mathematics, 15(2) (1985), 187–202.
+
+--- PAGE 7 ---
+Computational investigation of Lehmer’s Totient Problem 49
+[3] Lieuwens, E.,Do there exists compositeM for whichkϕ(M)= M−1
+holds?, Nieuw Arch. Wisk.,18 (1970), 165–169.
+[4] Kishore, M., On the number of distinct prime factors ofn for which
+ϕ(n)| n−1, Nieuw Arch. Wisk.,25 (1977), 48–53.
+[5] Cohen, G.L. and P. Jr. Hagis,On the number of prime factors ofn
+for whichϕ(n)| n−1, Nieuw Arch. Wisk.,28 (1980), 177–185.
+[6] Renze, J.,Computational evidence for Lehmer’s totient conjecture,Pub-
+lished electronically at
+http://library.wolfram.com/ infocenter/MathSource/5483/ , 2004.
+[7] Hagis, P. Jr.,On the equationMϕ(n)= n− 1, Nieuw Arch. Wisk.,6
+(1988), 225–261.
+[8] Banks, W.D. and F. Luca,Composite integersn for whichϕ(n)| n−1,
+Acta Mathematica Sinica, English Series, 23 (2007), 1915–1918.
+P. Burcsi, S. Czirbusz and G. Farkas
+Department of Computer Algebra
+E¨otv¨os Lor´and University
+H-1117 Budapest, Hungary
+bupe@compalg.inf.elte.hu
+czirbusz@gmail.com
+farkasg@compalg.inf.elte.hu
+
+--- PAGE 8 ---

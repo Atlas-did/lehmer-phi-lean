@@ -1,0 +1,985 @@
+{
+  "total": 165,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "mse-3534503",
+      "title": "Conjecture: an odd perfect square n>1 raised to the m-th power is never divisible by the sum of n's divisors",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3587363",
+      "title": "For any k gt 3, if n!+k is a perfect power then does there exist any ngt k?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3589121",
+      "title": "Pattern in Number of Conjugacy Classes of p-groups",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3626667",
+      "title": "If qᵏ n² is an odd perfect number with special prime q, then k ≠ 1 (MSE version)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3683851",
+      "title": "Grimm's Weak Conjecture",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3720724",
+      "title": "Conjecture on the sum of prime factors",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3779447",
+      "title": "Does the equation σ(σ(x²))=2xσ(x) have any odd solutions?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3897185",
+      "title": "Is X = (n-1)ⁿ + n always composite for n ≥ 4 ∈ Bbb Z?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-403786",
+      "title": "Are there infinitely many primes pₖ such that (pₖ-1)!+pₖ is a also prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4157573",
+      "title": "On odd perfect numbers pᵏ m² with special prime p, satisfying m² - pᵏ = 2^r t",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-419004",
+      "title": "Are there infinitely many semi primes of the form x² + 2x for integral x?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4263930",
+      "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part IV",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4265002",
+      "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part V",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4269988",
+      "title": "On odd perfect numbers pᵏ m² with special prime p satisfying m² - pᵏ = 2^r t - Part VI",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4373284",
+      "title": "Conjecture: between any two consecutive squares, there are integers matching each of 2p, 3p, and 4p; also, more terms with higher degrees",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4498168",
+      "title": "On the eighth powers A⁸+B⁸=C⁸+D⁸. Are there non-trivial solutions to it?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4499061",
+      "title": "Is there any other known relationship between even perfect numbers and odd perfect numbers, apart from their multiplicative forms?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4520132",
+      "title": "Express any positive integer as ⌊ (√)^m (4(!ⁿ))⌋?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-453261",
+      "title": "tan (n) > n for infinitely many positive integers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4549942",
+      "title": "Are there infinitely many composite Euclid numbers of the second kind (Kummer numbers)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4571438",
+      "title": "Coman's Last Conjecture stating that every prime q ≥ 11 can be written as 3 · (p₁-1) + p₂, where both p₁ and p₂ are prime numbers.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4644698",
+      "title": "Every twin prime average x gt 6 is the sum of two twin prime averages (Code checked up to x ≤ 1,000,000).",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4649148",
+      "title": "Are there an infinity of consecutive primes that have no common digit?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4655227",
+      "title": "Marjorie Senechal (2011): \"The question of packing tetrahedra is still unsolved\" Is it still unsolved?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-468037",
+      "title": "Can an odd perfect number be divisible by 101?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4690736",
+      "title": "Does Han-Kobayashi attain the maximal rate-sum of a discrete memoryless very weak interference channel?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4745174",
+      "title": "Can all primes greater than 5 be decomposed into the difference of a primorial and a prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4756846",
+      "title": "Conjecture about prime numbers and fibonacci numbers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4848183",
+      "title": "Minimum number of edges for a tree that joins the 27 nodes of a 3 × 3 × 3 regular grid",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4877902",
+      "title": "Are there infinitely many primes that are a highly composite number ± 1?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4887134",
+      "title": "Is N=3· 2ᵏ+1 prime if and only if 2^(N-1)≡ 1 pmod N?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4906692",
+      "title": "The convergence of the Flint Hills series vs the convergence of lim_(n→∞)(1)/(n³sin²(n))",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4946715",
+      "title": "Collatz sequence but multiplying by a large odd number rather than 3. What is the simplest way to prove that a sequence goes off to infinity?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4977548",
+      "title": "Conjecture: Every Non-Zero Integer as the Difference of a Semiprime and a Prime",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4987006",
+      "title": "Are cage graphs Hamiltonian?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5011086",
+      "title": "Is there a formula to generate all n - step odd numbers that all reduce to 1?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5038841",
+      "title": "Is this \"easier\" Collatz conjecture (in particular, it is the Collatz conjecture with an additional rule) provable by elementary means?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5042058",
+      "title": "Are there infinitely many primes of the form p + q + 1 where p and q are (not necessarily distinct) primes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5049175",
+      "title": "Conjecture about gcd of Faulhaber's Polynomials.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5094186",
+      "title": "On the difference between consecutive maximal prime gaps",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5097283",
+      "title": "Are 1,2,5,10 the only solutions of 3ⁿ⁺¹ (mod 2ⁿ) > 2ⁿ-1.5ⁿ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5099977",
+      "title": "For every whole number n ≥ 2, there is at least one k with 1 ≤ k ≤ n such that n + k and nk + 1 are prime numbers.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5102549",
+      "title": "Is there is a Jordan curve that approximates a circle, so that any “square inscribed in the curve” must be a tiny square and cannot be a large one?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-511378",
+      "title": "Apery's constant",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5133875",
+      "title": "Signs of polynomials in e and π",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5135958",
+      "title": "A conjecture on twin prime indices within the interval of their squares: ((6k-1)², (6k+1)²)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5142361",
+      "title": "Do there exist finitely many primes p such that there exists k ∈ [1,p] with ordₚ(k) = q such that k^(p-1) ≡ 1 (mod p²)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5150281",
+      "title": "A simple sum of powers conjecture ∑_(i=1)^p aᵢ^p = u",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5150791",
+      "title": "Is every prime P ≥ 5 of the form ab + c − 1 with a, b, c prime? (Marnell's prime + semiprime conjecture for n = P + 1)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5153000",
+      "title": "Are twin prime middles m = pₖ+1 = pₖ₊₁-1 > 348 always midpoints of two other twin prime middles?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5154430",
+      "title": "Are there any known counterexamples or heuristics for a prime in (n², n² + ⌊(n+1)/2⌋] for n ≠ 5?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-548549",
+      "title": "When is a number like \"ddd...ddd\"+1 (where d is a digit) a perfect square or a prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-69325",
+      "title": "Social Golfer Problem - Quintets",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-74502",
+      "title": "Is there a ccc but not separable space X with a zeroset-diagonal, that isn't submetrizable?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-833507",
+      "title": "What do we know about Sorli's Conjecture and Odd Perfect Numbers?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-882559",
+      "title": "On the indivisibility of odd perfect numbers by small numbers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-903936",
+      "title": "Problem solving: project crashing time",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-95119",
+      "title": "Are there infinitely many primes of the form 6²ⁿ+1 or only finitely many?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1861380",
+      "title": "Does every power of two arise as the difference of two primes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 56,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-437110",
+      "title": "Odd perfect squares whose decimal representation consist only of 1's and 0's",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 56,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5008052",
+      "title": "Is it known that all primes can be expressed as a square number minus a prime number?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 56,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1061115",
+      "title": "On the problem of polynomial bijection from ℚ×ℚ to ℚ",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 57,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-16887",
+      "title": "Does the equation x⁴+y⁴+1 = z² have a non-trivial solution?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 57,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-470527",
+      "title": "Does the sum ∑_(n=1)^(∞)(tan n)/(n²) converge?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 57,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3070332",
+      "title": "Can Erdős-Turán 5/8 theorem be generalised that way?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 58,
+      "prize": null,
+      "excerpt": "Suppose for an arbitrary group word w ower the alphabet of n symbols U_w is a variety of all groups G, that satisfy an identity ∀ a₁, …, aₙ ∈ G w(a₁, …, aₙ) = e. Is it true, that for any group word w ",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

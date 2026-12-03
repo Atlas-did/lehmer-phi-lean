@@ -1,0 +1,16 @@
+import Mathlib
+#check Nat.eq_of_mul_eq_mul_left
+#check Nat.eq_of_mul_eq_mul_right
+#check Nat.mul_div_cancel_left
+#check Nat.mul_div_cancel
+#check Nat.mul_sub_left_distrib
+#check Nat.mul_sub_right_distrib
+#check Nat.sub_add_cancel
+#check Nat.mul_pos
+#check Nat.eq_of_mul_eq_mul_left
+#check Nat.Coprime
+#check Nat.coprime_comm
+#check Nat.coprime_primes
+#check Nat.Prime.coprime_iff_not_dvd
+#check Nat.coprime_comm
+#check Nat.le_of_mul_le_mul_left

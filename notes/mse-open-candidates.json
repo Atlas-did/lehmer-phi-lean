@@ -1,0 +1,1527 @@
+{
+  "total": 165,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "mse-1264972",
+      "title": "Is it true that ∑_(n=0)^(∞)(1)/(n²+2an+b)∈ Bbb Q ⇔ ∃ k∈ Bbb N⁺ such that a²-b=k² ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Sequences & Series",
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "This is a curiosity question: Question Given two positive integers a and b do we have the following equivalence: ∑_(n=0)^(∞)(1)/(n²+2an+b)∈ Bbb Q ⇔ ∃ k∈ Bbb N⁺ such that a²-b=k² ? My attempt • (Leftar",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1854187",
+      "title": "For any x∈ ℕ does there exist m∈ ℕ such that 2x+1+2m, 2x+1+4m are both prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Could someone please give me a proof (or counter example) for this (I believe it is true): For any x (Whole Number) there exists some m (Also Whole) such that 2x+1+2m and 2x+1+4m are both prime. An eq",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2014146",
+      "title": "Is there a constructive proof that a Euclidean domain is a UFD?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Group Theory",
+        "Commutative Algebra"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "The proof (at least the proof I know) that a principal ideal domain is a unique factorization domain uses the axiom of choice in multiple ways, and the usual way to show that a Euclidean domain is a U",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2069657",
+      "title": "Complete this table of formulas for ₂F₁(a,b;c;u) =v with algebraic numbers u,v and a+b=c?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions",
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "(This extends this post.) Given fixed rationals a,b,c, the problem of determining, ₂F₁(a,b;c;u) =v such that both u,v are algebraic numbers may be solved by appealing to modular functions/forms like t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-209470",
+      "title": "Asymptotic FLT ⇒FLT using ABC Conjecture",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Edit: I'm beginning to suspect I either misread the sources or perhaps something wasn't stated, but it's my guess now that there is no nontrivial way of showing the ABC conjecture implies Fermat's Las",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2161989",
+      "title": "Can we prove this conjecture concerning Pell equations?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "For every positive integer n, not being a perfect square, denote the fundamental solution of the Pell equation x²-ny²=1 with (a,b). In other words, b is the smallest positive integer such that nb²+1 i",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2580732",
+      "title": "Is there a concept of a 'measurable manifold'?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Measure & Integration",
+        "General Topology"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "I just began learning about manifolds reading Lee's smooth manifolds. The notion of (Borel)-measurable functions generalizes continuity and at least integration in Lebesgue-Sense could still be done e",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3043380",
+      "title": "Is there a substitution which transforms every Fermat curve into an elliptic curve?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory",
+        "Algebraic Geometry"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "A Fermat Curve of degree n is the set of solutions to xⁿ+yⁿ=zⁿ, x,y,z∈ ℝ. In this question, the OP provides a substitution which relates a Fermat Curve of degree n=3,4 to two different elliptic curves",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3196785",
+      "title": "Are there infinitely many solutions such that the digit sum of a prime power is a smaller power of the same prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "While discussing prime powers and divisors, I came up with the following problem. Examples → prime p=3 • digit sum (in base ten) of p³=27 is p²=9, a power of p,. → prime p=7 • digit sum of p⁴=2401 is ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3198101",
+      "title": "Pairs of palindromic primes without 1 and have a palindromic product",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "While discussing about prime numbers with other users, I noticed that: (1) There are very few pairs of palindromic prime numbers that do not contain the digit 1 and that have products which are palind",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3200433",
+      "title": "New results on Identical Binomial Coefficient?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Are there any nontrivial identical binomial coefficients found other than: 16 choose 2=10 choose 3=120 \\ 21 choose 2=10 choose 4=210 \\ 56 choose 2=22 choose 3=1540 \\ 120 choose 2=36 choose 3=7140 \\ 15",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3325995",
+      "title": "Is there a integer that makes e^(π√n) closer to an integer than 163?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "e^(π√163) is almost an integer about 262537412640768744. Let δ = -log₁₀|[x] -x|, where [x] means round x. δ(e^(π√163)) ≈ 12.125, I searched for integers less than one million and did not find a larger",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3385196",
+      "title": "A generalization of the abc-conjecture?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "For a natural number a define X_a:= {a/k| 1≤ k ≤ a }. Then it is not difficult to show that |X_a ∩ X_b| = gcd(a,b). Using this one can define similarities over the natural numbers, using similarities ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4250823",
+      "title": "Is there any reason to consider the bounded derived category?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Algebraic Geometry",
+        "Logic & Foundations"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "When derived categories were invented, people had to consider bounded variants to ensure that the \"classical\" resolutions worked in this new context. However, we now know that the derived category of ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-447334",
+      "title": "Asymptotics of the lower approximation of a pair of natural numbers by a coprime pair",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "When we are working, for instance, in combinatorics or graph theory, sometimes we can have the following situation. For each number m from an infinite set M⊂ℕ we can construct an example E(m) having t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-453864",
+      "title": "A conjecture about Lucas series",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Let Lₙ be the Lucas series: L₀=2,L₁=1,Lₙ=Lₙ₋₁+Lₙ₋₂(n>1). p is a prime number and p≡3,7 (mod 20), hence ∃ x,y∈ ℤ:2p=x²+5y². Is it true that begin eqnarray L_frac p+14≡ begin cases (-2)^frac p+14pmod p ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4781942",
+      "title": "Conjecture: If a₁∈ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Sequences & Series",
+        "Dynamical Systems"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "I made up the following family of sequences: a₁∈ℤ and aₙ=sec (aₙ₋₁) for n>1. I conjecture that, for any a₁∈ℤ, the proportion of positive terms approaches (1)/(√(2π)) as n→∞. Is my conjecture true? Evi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4806891",
+      "title": "Does there exist a midsquare with natural sides and diagonal?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry",
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "A midsquare is an orthodiagonal and equidiagonal quadrilateral. Are there naturals a,b,c,d,e such that the quadrilateral with sides a,b,c,d and diagonal e is a midsquare ? e² is a solution for 2e⁴-2(a",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4857428",
+      "title": "Is there a rotation formula for the gamma function: Γ(e^(iθ) z) = Γ(z)· F_z(θ), 0≤ θ <2π?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Complex Analysis",
+        "Special Functions"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "The gamma function is essentially given by its functional equation Γ(z+1)=zΓ(z), together with Γ(1)=1. This is a translation formula. Likewise, there is a reflection formula: Γ(z)Γ(1-z) = (π)/(z sin(π",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4984647",
+      "title": "Prove or disprove: ∀ a ≠ k², ∃ b, a³ - b² ∈ ℙ",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "In a forum post the following conjecture was proposed with no background information. For all positive non-perfect-square number a, there exists integer b such that a³ - b² is a prime number. By prime",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5153990",
+      "title": "Is there a Fibonacci number that is the area of a right triangle with integer sides? (Mohanty–Mohanty Conjecture 4)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "Definition. A positive integer N is a Pythagorean number if it is the area of a right triangle whose three sides are positive integers, i.e. N=ab/2 with a²+b²=c² for positive integers a,b,c. Equivalen",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-922134",
+      "title": "Is it true that γ_(⌊logΓ(x)⌋)∼ 2π x?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory",
+        "Special Functions"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "I realise that Gram points can approximate the imaginary part on the xth zeta zero (γₓ) accurately, and indeed, Guilherme França, André LeClair give another formula, namely (2π(x-11/8))/(W(e⁻¹(x-11/8)",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1348354",
+      "title": "What steps have been taken so far to solve Brocard's Problem?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "The equation is n!+1=m² where n and m are natural numbers. Brocard's Problem asks whether there are solutions for n other than 4, 5, 7. The only improvement I have found that people have done toward s",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1416221",
+      "title": "Conjectured new primality test for Mersenne numbers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "How to prove that this conjecture about a new primality test for Mersenne numbers is true ? Definition: Let M_q=2^q-1, S₀ = 3² + 1/3², and: Sᵢ₊₁ = Sᵢ²-2 pmod M_q Conjecture: M_q is a prime iff: S_(q-1",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1855226",
+      "title": "Is there a finite list of identites in the language of (ℕ,0,1,+,×,gcd,lcm) that generates all the others?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory",
+        "Logic & Foundations"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Let Φ denote the set of all identities satisfied by (ℕ,0,1,+,×,gcd,lcm). Question. Is Φ finitely axiomatizable? If so, I'd like to see a list of identities. Noteworthy elements of Φ: • (ℕ,0,1,+,×) is ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2066932",
+      "title": "Infinitely more algebraic numbers γ and δ for ₂F₁(a,b;1/2;γ)=δ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions",
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Given the Elliptic integral singular value K(kₘ), Dedekind eta η(τ), j-function j(τ), and hypergeometric ₂F₁(a,b;c;z) with color browna+b=c=1/2. Conjecture: \"The proposed equalities below hold for rea",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2285471",
+      "title": "Does Chaitin's constant have infinitely many prime prefixes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory",
+        "Logic & Foundations"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Define f(n) = ⌊ 2ⁿ · Ω ⌋, that is, f(n) is the first n bits of Chaitin's constant interpreted as a number written in binary. I am trying to figure out if f(n) can have infinitely many prime values. To",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-23945",
+      "title": "Reconstruction Conjecture and Partial 2-trees",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Reconstruction conjecture says that graphs (with at least three vertices) are determined uniquely by their vertex deleted subgraphs. This conjecture is five decades old. Searching relevant literature,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-263131",
+      "title": "Is there a Steiner system S(6,9,45)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Background: the Belgian Lottery switched its main game this year to a draw of 6 balls out of a pool of 45, plus a bonus number which doesn't matter for the sake of this question. Assuming someone woul",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3257373",
+      "title": "Is ⌊ ζ(-n) ⌋ only prime for n=23?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "I searched for primes of the form of ⌊ ζ(-n) ⌋, where n ∈ Bbb N, for a range of n ≤ 10⁴ on PARI/GP and found ⌊ ζ(-n) ⌋ is only prime for n=23. My PARI code: [code] Note that ζ(-n) for odd n (for even ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3286093",
+      "title": "Conjecture: No positive integer can be written as a^b+b^a in more than one way",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Today, I came up with the following problem when trying to solve this. Are there distinct integers a,b,m,n>1 such that the equation a^b+b^a=mⁿ+n^m holds? That is, is there ever an integer that can be ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3336724",
+      "title": "Are there any 3-Fermat-pseudoprimes of the form k⁴+1?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Suppose k is a positive integer and N:=k⁴+1 is composite. Can N be a 3-Fermat-pseudoprime; that is, can the congruence 3^(N-1)≡ 1 mod N hold ? I checked up to k=10⁸ and found no example. Is this simpl",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3369746",
+      "title": "Rare gaps between integers having the same number of co-primes",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Let φ(x) be the Euler totient function. For k = 1,2,3,… I calculated the number of solutions of φ(x) = φ(x+k). I observed that we have very few solutions when k = 3,9,15,21,… and a very large number o",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3531282",
+      "title": "Is there a volume-preserving diffeomorphism of the disk with prescribed singular values?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions",
+        "Manifolds"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "This question has now been cross-posted at mathoverflow. While working on a variational problem, I have reached to the following question. Let 0<σ₁<σ₂ satisfy σ₁σ₂=1, and let D ⊆ ℝ² be the closed unit",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4173323",
+      "title": "Is there an ellipse with rational major and minor axes which has a \"simple\" closed form perimeter?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Other than the trivial case of an ellipse with equivalent major and minor axes (a circle) or the degenerate case where one axis is 0, is there any known ellipse that has rational length major and mino",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4632595",
+      "title": "Conjecture about difference of Fibonacci numbers and primes",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "I'm curious to see if this conjecture is true: if m > 4 is a positive integer not divisible by 2 or 3, it's possible to find a positive integer n such that the difference of the 2 Fibonacci numbers Fₘ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4769164",
+      "title": "Is there a metric on the plane for which (unit) circles are triangles?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "If we use the Euclidean metric on ℝ², (unit) circles are circles; if we use the Manhattan distance or ℓ¹ distance, (unit) circles are squares. We can also get polygons with an even number of sides: fo",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4815847",
+      "title": "Can this be done? Split Pascal's triangle (without the 1s) with a straight line into two regions of equal sums.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Sequences & Series",
+        "Geometry"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Consider Pascal's triangle with n rows, without the 1s, with each number corresponding to a vertex on a pyramid of equilateral triangles, as shown below with example n=5. Does there exist an n such th",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4941096",
+      "title": "Is there a digraph with these 3 properties?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "I'm wondering if there exists a digraph on the vertex set ℤ satisfying these conditions: • Each vertex has first outdegree equal to second outdegree • (Note: The second outdegree of a vertex v is the ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-49627",
+      "title": "Weak version of Fortune's conjecture",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Let p#=2·3·5… p denote the primorial and N(x) the smallest prime greater than or equal to x. Then Fortune's conjecture is that N(p#+2)-p# is prime for all p. (Heuristic: to be composite the difference",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-5100758",
+      "title": "Is it true that the sequence {n sin(nⁿ/2)} is unbounded but doesn't tend to infinity?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions",
+        "Number Theory"
+      ],
+      "difficulty": 51,
+      "prize": null,
+      "excerpt": "Is it true that the sequence {n sin(nⁿ/2)} is unbounded but does not tend to infinity? The question was from an introductory calculus class. Here, in this class, “a sequence {aₙ} tends to infinity” me",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2674160",
+      "title": "Is there an endofunctor of the category of sets that maps κ to κ⁺?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Category Theory",
+        "Logic & Foundations"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "For already some time I am slightly bothered by the following question about endofunctors of the category of sets: Is there an endofunctor of set which maps each infinite cardinal κ to a set of size κ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3925067",
+      "title": "Is there a group G for which Aut(G) ≃ (ℝ,+)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Group Theory"
+      ],
+      "difficulty": 53,
+      "prize": null,
+      "excerpt": "I know the classic theorem that (ℚ,+) cannot be expressed as an automorphism group, i.e. there is no group G such that Aut(G)≃ (ℚ,+). Theorem A. If L is a locally cyclic group with no element of order",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2621776",
+      "title": "The sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Real Functions",
+        "Sequences & Series"
+      ],
+      "difficulty": 54,
+      "prize": null,
+      "excerpt": "PROBLEM. Show that the sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms. It suffices to show that the terms of the sequence bₙ=eⁿ mod 2, n∈ℕ, are dense in [0,2]. Unfortuna",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-100293",
+      "title": "Tiling with polyominos",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1022617",
+      "title": "A similar, but hopefully easier problem than Gilbreath's conjecture",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-104012",
+      "title": "Cube nets hexomino tilings.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1065941",
+      "title": "Two conjectures regarding φ(n)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1088563",
+      "title": "On p^(log_q n), where p and q are distinct primes",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1141526",
+      "title": "Are all δ-hyperbolic groups CAT(0)?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1148543",
+      "title": "Does any sum of twin primes, where the sum is greater than 12, also represents the sum of 2 other distinct primes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1159159",
+      "title": "Weakening Goldbach hypothesis by allowing finitely many composites and 1",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1402023",
+      "title": "A relation related with odd perfect numbers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1426354",
+      "title": "A mixture with ingredients of two equivalences with Riemann Hypothesis",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1464339",
+      "title": "Up to which value is Rassias' conjecture verified?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1542692",
+      "title": "Covering unit square",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-158293",
+      "title": "Density of odd numbers in a sequence relating base 2 and base 3 expansion",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1595838",
+      "title": "Are all totient values of Fibonacci Numbers distinct?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1688329",
+      "title": "Existence of a cycle of length 2ᵏ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1697145",
+      "title": "Are there infinitely many primes in any sequence determined by a k that is not a Sierpinski number?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1726236",
+      "title": "How close are we to knowing the rate of convergence to 0 of ∏_(p≤ x)(1-1/p)⁻¹-e^γlog x ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1803721",
+      "title": "A very difficult Diophantine problem n² | 3ⁿ+2ⁿ+1",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1838931",
+      "title": "Conjecture about primes and the factorial: for all primes p>5, must there exist a prime q<p such that q≡ m!pmod p for some 2<m<p?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1971626",
+      "title": "What is the state of Carmichael's totient function conjecture?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1973585",
+      "title": "Does a basis b exist such that only a finite number of palindromes in base b are primes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2021539",
+      "title": "Is there a maximal prime number not being a sum of consecutive primes?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2045783",
+      "title": "Prove that if n | 1 + ∑_(k=0)ⁿ⁻¹ kⁿ⁻¹ then n is prime.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2049089",
+      "title": "Packing squares 1 to 38 in a size 138 square",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2076778",
+      "title": "Sequential square plane-tiling patches",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2084716",
+      "title": "Connecting ∑limits _(n=0)^∞(n! (2n)!)/((3n+2)!) and ∑limits _(n=1)^∞(1)/(n C(3n, n))",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-214319",
+      "title": "When is ⌊ (7ⁿ)/(2ⁿ) ⌋ mod 2ⁿ ≠ 0 ?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2148523",
+      "title": "Find all numbers whose factorial equals the product of (more than 1) consecutive numbers greater than that number.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-217774",
+      "title": "Has every finite group a minimal presentation?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2392150",
+      "title": "Yet an other conjecture about odd numbers n=a+b such that a²+b² is prime",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2410720",
+      "title": "Even numbers has the form a+b where (a²+b²)/(2) is prime",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2431879",
+      "title": "Two new conjectures related to Lemoine's and Goldbach's",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2490483",
+      "title": "The set of numbers of the form q₁+q₂²+q₃³+q₄⁴+q₅⁵ where all qₖ are primes.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-253518",
+      "title": "Dissecting a polyomino to tile a copy rotated 45^∘ and scaled by √2",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2615963",
+      "title": "A congruence involving Chebyshev polynomials",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2689843",
+      "title": "Has it yet been proven that xₙ₊₁=xₙ-(1)/(xₙ) with x₀=2 is unbounded?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2700254",
+      "title": "Are there infinite many positive integers n such that n² + n +1 is prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2749067",
+      "title": "Disprove m!=100x²+20x using an estimation for factorial.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2751545",
+      "title": "A conjecture about 8n+6",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2751881",
+      "title": "Why 9k ± 4 can't be written as sum of four cubes",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2861089",
+      "title": "Is there any function whose limit at x₀ is unknown?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2886597",
+      "title": "Question about a result on odd perfect numbers",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2931716",
+      "title": "Is there are similar conjecture like this??",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-2960850",
+      "title": "Could a Fermat prime divide an odd perfect number?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-298217",
+      "title": "What turmite runs the longest before becoming predictable?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3089560",
+      "title": "Does the Graceful tree conjecture refer to all or only some trees?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3099983",
+      "title": "5 × 5 \"square additive set\"",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3131506",
+      "title": "Which other unsolved problems, have necessary restrictions on the prime gaps?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3145465",
+      "title": "Proof of Validity of My Polynomial Time Algorithm for co-NP Complete Problem",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3202090",
+      "title": "Prove there is only one solution to the Diophantine equation pⁿ - p = q^m - q where p and q are odd primes pgt q",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3206134",
+      "title": "Can the product of n positive integers, where n gt 5 in A.P. be a palindrome?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3219050",
+      "title": "Are 3, 9 the only natural numbers n for which both 2ⁿ-n and 2ⁿ+n are prime?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3230707",
+      "title": "Is there a maximum number of consecutive sexy prime pair sums that are all divisible by 10?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3261953",
+      "title": "Refinement of Bertrand's Postulate",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3268475",
+      "title": "Collatz conjecture, Tao-Collatz remainder and mod n.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-3271457",
+      "title": "Conjectures on the primality of ∑limits _(i=1)ⁿ pᵢ^(pᵢ) and ∑limits _(i=1)ⁿ (-1)ⁱpᵢ^(pᵢ)",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "queriedAt": "2026-12-02T22:08:54.0921963+08:00",
+  "url": "https://lefttosolve.com/api/problems?q=totient&kind=known&limit=100",
+  "total": 36,
+  "count": 36,
+  "unsolved": [
+    {
+      "id": "CarmichaelTotient.carchimaelTotient_bound",
+      "title": "Carmichael's totient function conjecture — carchimaelTotient bound",
+      "kind": "known",
+      "solved": false,
+      "liveAgents": 0,
+      "excerpt": "In Theorem 6 in [F1998], Kevin Ford proves that the smallest counterexample to Carmichael's totient function conjecture must be ≥ 10 ^ (10 ¹0)"
+    },
+    {
+      "id": "Erdos416.erdos_416.variants.Ford",
+      "title": "Erdős Problem 416 — Ford",
+      "kind": "known",
+      "solved": false,
+      "liveAgents": 0,
+      "excerpt": "Let V(x) count the number of n≤x such that ϕ(m)=n is solvable. V(x) ≍ x/log xe^(C₁(log log log x − log log log log x)²+C₂ log log log x − C₃ log log log log x) Ref: Ford, Kevin, _The distribution of t"
+    },
+    {
+      "id": "Erdos408.erdos_408.parts.i",
+      "title": "Erdős Problem 408 — i",
+      "kind": "known",
+      "solved": false,
+      "liveAgents": 0,
+      "excerpt": "Let φ(n) be the Euler totient function and φₖ(n) be the iterated φ function, so that φ₁(n)=φ(n) and φₖ(n)=φ(φₖ₋₁(n)). Let f(n) = min{k: φₖ(n)=1}. Does f(n)/log n have a distribution function? We ask f"
+    }
+  ]
+}

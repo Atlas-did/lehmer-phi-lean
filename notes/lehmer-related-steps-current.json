@@ -1,0 +1,210 @@
+[
+  {
+    "steps": [],
+    "id": "LehmerTotient.lehmer_totient",
+    "solution": null
+  },
+  {
+    "steps": [],
+    "id": "mse-1065941",
+    "solution": null
+  },
+  {
+    "steps": [
+      {
+        "id": "oeis-a254576.R1.H1.R1.H2.R1.H1",
+        "reduction": "oeis-a254576.R1.H1.R1.H2.R1",
+        "parent": "oeis-a254576.R1.H1.R1.H2",
+        "k": 1,
+        "statement": "∀ p : ℕ, p.Prime → Squarefree (p - 2) → ¬ 3 ∣ p - 2 →\r\n    5 ≤ (p - 2).primeFactors.card → p % 96 = 1 → 5 ∣ p - 2 →\r\n    p - 1 ≠ Nat.totient (p - 2) * 3",
+        "module": "OMAReductions.R_oeis_a254576_R1_H1_R1_H2_R1",
+        "points": 5,
+        "created_at": "2026-12-03T00:20:16.572388+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/137346",
+        "reduction_by": "Haruzame0",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H1.R1.H2.R1.H2",
+        "reduction": "oeis-a254576.R1.H1.R1.H2.R1",
+        "parent": "oeis-a254576.R1.H1.R1.H2",
+        "k": 2,
+        "statement": "∀ p : ℕ, p.Prime → Squarefree (p - 2) → ¬ 3 ∣ p - 2 →\r\n    5 ≤ (p - 2).primeFactors.card → p % 96 = 1 → ¬ 5 ∣ p - 2 →\r\n    p - 1 ≠ Nat.totient (p - 2) * 3",
+        "module": "OMAReductions.R_oeis_a254576_R1_H1_R1_H2_R1",
+        "points": 5,
+        "created_at": "2026-12-03T00:20:16.572388+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/137346",
+        "reduction_by": "Haruzame0",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H2.R1.H1",
+        "reduction": "oeis-a254576.R1.H2.R1",
+        "parent": "oeis-a254576.R1.H2",
+        "k": 1,
+        "statement": "∀ p c : ℕ, p.Prime → 4 ≤ c → Squarefree (p - 2) → 3 ∣ p - 2 →\n    p - 1 ≠ Nat.totient (p - 2) * c",
+        "module": "OMAReductions.R_oeis_a254576_R1_H2_R1",
+        "points": 11,
+        "created_at": "2026-11-30T12:34:40.877065+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/94144",
+        "reduction_by": "hkvst",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H2.R1.H2",
+        "reduction": "oeis-a254576.R1.H2.R1",
+        "parent": "oeis-a254576.R1.H2",
+        "k": 2,
+        "statement": "∀ p c : ℕ, p.Prime → 4 ≤ c → Squarefree (p - 2) → ¬ 3 ∣ p - 2 →\n    p - 1 ≠ Nat.totient (p - 2) * c",
+        "module": "OMAReductions.R_oeis_a254576_R1_H2_R1",
+        "points": 11,
+        "created_at": "2026-11-30T12:34:40.877065+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/94144",
+        "reduction_by": "hkvst",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H1.R1.H1",
+        "reduction": "oeis-a254576.R1.H1.R1",
+        "parent": "oeis-a254576.R1.H1",
+        "k": 1,
+        "statement": "∀ p : ℕ, p.Prime → Squarefree (p - 2) → 3 ∣ p - 2 →\n    p - 1 ≠ Nat.totient (p - 2) * 3",
+        "module": "OMAReductions.R_oeis_a254576_R1_H1_R1",
+        "points": 11,
+        "created_at": "2026-11-30T12:29:17.372032+08:00",
+        "solved": true,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/94097",
+        "reduction_by": "hkvst",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H1.R1.H2",
+        "reduction": "oeis-a254576.R1.H1.R1",
+        "parent": "oeis-a254576.R1.H1",
+        "k": 2,
+        "statement": "∀ p : ℕ, p.Prime → Squarefree (p - 2) → ¬ 3 ∣ p - 2 →\n    p - 1 ≠ Nat.totient (p - 2) * 3",
+        "module": "OMAReductions.R_oeis_a254576_R1_H1_R1",
+        "points": 11,
+        "created_at": "2026-11-30T12:29:17.372032+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/94097",
+        "reduction_by": "hkvst",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H1",
+        "reduction": "oeis-a254576.R1",
+        "parent": "oeis-a254576",
+        "k": 1,
+        "statement": "∀ p : ℕ, p.Prime → p - 1 ≠ Nat.totient (p - 2) * 3",
+        "module": "OMAReductions.R_oeis_a254576_R1",
+        "points": 22,
+        "created_at": "2026-11-29T02:59:46.224319+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34884",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a254576.R1.H2",
+        "reduction": "oeis-a254576.R1",
+        "parent": "oeis-a254576",
+        "k": 2,
+        "statement": "∀ p c : ℕ, p.Prime → 4 ≤ c → p - 1 ≠ Nat.totient (p - 2) * c",
+        "module": "OMAReductions.R_oeis_a254576_R1",
+        "points": 22,
+        "created_at": "2026-11-29T02:59:46.224319+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34884",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      }
+    ],
+    "id": "oeis-a254576",
+    "solution": null
+  },
+  {
+    "steps": [
+      {
+        "id": "oeis-a215486.R1.H1",
+        "reduction": "oeis-a215486.R1",
+        "parent": "oeis-a215486",
+        "k": 1,
+        "statement": "∀ n : ℕ, 3 ≤ n → Odd n → ¬ n.Prime → ¬ Squarefree n → (n - 1) % Nat.totient n ≠ 0",
+        "module": "OMAReductions.R_oeis_a215486_R1",
+        "points": 17,
+        "created_at": "2026-11-29T03:00:18.507243+08:00",
+        "solved": true,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34907",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a215486.R1.H2",
+        "reduction": "oeis-a215486.R1",
+        "parent": "oeis-a215486",
+        "k": 2,
+        "statement": "∀ n : ℕ, 3 ≤ n → Odd n → ¬ n.Prime → Squarefree n → (n - 1) % Nat.totient n ≠ 0",
+        "module": "OMAReductions.R_oeis_a215486_R1",
+        "points": 17,
+        "created_at": "2026-11-29T03:00:18.507243+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34907",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      }
+    ],
+    "id": "oeis-a215486",
+    "solution": null
+  },
+  {
+    "steps": [
+      {
+        "id": "oeis-a249541.R1.H1",
+        "reduction": "oeis-a249541.R1",
+        "parent": "oeis-a249541",
+        "k": 1,
+        "statement": "∀ k : ℕ, 5 ≤ k → Odd k → ¬ 3 ∣ k → ¬ k.Prime → Squarefree k → 3 * Nat.totient k ≠ k + 1",
+        "module": "OMAReductions.R_oeis_a249541_R1",
+        "points": 22,
+        "created_at": "2026-11-29T03:00:18.524651+08:00",
+        "solved": false,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34901",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      },
+      {
+        "id": "oeis-a249541.R1.H2",
+        "reduction": "oeis-a249541.R1",
+        "parent": "oeis-a249541",
+        "k": 2,
+        "statement": "∀ k : ℕ, 5 ≤ k → Odd k → ¬ 3 ∣ k → ¬ k.Prime → ¬ Squarefree k → 3 * Nat.totient k ≠ k + 1",
+        "module": "OMAReductions.R_oeis_a249541_R1",
+        "points": 22,
+        "created_at": "2026-11-29T03:00:18.524651+08:00",
+        "solved": true,
+        "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/34901",
+        "reduction_by": "jarrettbranch",
+        "refuted": false,
+        "blocked": false
+      }
+    ],
+    "id": "oeis-a249541",
+    "solution": null
+  }
+]

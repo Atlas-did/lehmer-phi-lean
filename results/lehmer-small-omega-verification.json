@@ -1,0 +1,43 @@
+{
+  "recordedAt": "2026-12-02T22:16:01.4519961+08:00",
+  "result": "positive integers with at most five distinct prime factors do not satisfy 2*totient(m)=m-1",
+  "commands": [
+    "lake build LehmerResearch",
+    "lake env lean LehmerSmallOmegaAudit.lean",
+    "lake env lean LehmerSmallOmegaBundleAudit.lean (4.36.0)",
+    "lake env lean LehmerSmallOmegaBundleAudit.lean (4.33.1)"
+  ],
+  "observedExitCodes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "artifacts": [
+    {
+      "path": "D:\\MathResearch\\lean\\lehmer\\LehmerSmallOmega.lean",
+      "sha256": "8933BB5BD66ECE647705EDB30574784C5BC30CEE92D6B90FFB12EC98CBCD55F4",
+      "bytes": 5267
+    },
+    {
+      "path": "D:\\MathResearch\\results\\lehmer_small_omega.lean",
+      "sha256": "33824913E1544494E65B993571D0E28A486C7FDEEE1B888666EF021066F6A7F3",
+      "bytes": 42845
+    },
+    {
+      "path": "D:\\MathResearch\\results\\lehmer-small-omega-modular-audit.log",
+      "sha256": "8ED91FD6AA3140E83AE77B3FF13459DD1D83819660C3D09098F83EA478E5126B",
+      "bytes": 619
+    },
+    {
+      "path": "D:\\MathResearch\\results\\lehmer-small-omega-4.36.0-audit.log",
+      "sha256": "460168AB510BE0EE68839F374A18B722BC471256A67EEBA9136BA6B915994872",
+      "bytes": 1705
+    },
+    {
+      "path": "D:\\MathResearch\\results\\lehmer-small-omega-4.33.1-audit.log",
+      "sha256": "6789F328D220162941B1ECDDA05EC8934D3327C6707601640F16E1FED5DA30C4",
+      "bytes": 1673
+    }
+  ]
+}

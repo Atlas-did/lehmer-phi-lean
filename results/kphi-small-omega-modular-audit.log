@@ -1,0 +1,11 @@
+'LehmerK.totient_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.k_totient_ne_of_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.totient_not_dvd_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.six_le_prime_factors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.a037225_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+LehmerK.k_totient_ne_of_small_omega {n k : ℕ} (hk : 2 ≤ k) (hn : 0 < n) (hcard : n.primeFactors.card ≤ 5) :
+  k * n.totient ≠ n - 1
+LehmerK.totient_not_dvd_pred {n : ℕ} (hn : 1 < n) (hcomposite : ¬Nat.Prime n) (hcard : n.primeFactors.card ≤ 5) :
+  ¬n.totient ∣ n - 1
+LehmerK.a037225_small_omega (n : ℕ) (hcard : (2 * n + 1).primeFactors.card ≤ 5) :
+  ((∃ d, d ∣ 2 * n + 1 ∧ 1 < d ∧ d < 2 * n + 1) → ¬(2 * n + 1).totient ∣ 2 * n) ∧ (2 * n + 1).totient ≠ n

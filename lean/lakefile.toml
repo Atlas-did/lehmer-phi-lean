@@ -1,0 +1,19 @@
+name = "oma"
+version = "0.1.0"
+defaultTargets = ["oma"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "oma"
+
+[[lean_lib]]
+name = "LehmerResearch"
+roots = ["Lehmer2", "Lehmer3", "Lehmer4", "Lehmer5", "LehmerSmallOmega", "Structure", "KPhi", "LehmerObstructions", "OmegaSeven", "OmegaEight", "A037225Constraints", "OEIS158110"]
+
+[[lean_lib]]
+name = "KPhiUniform"
+roots = ["KPhiSmallOmega"]

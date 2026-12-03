@@ -1,0 +1,5 @@
+'LehmerObstructions.quotient_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerObstructions.two_totient_ne_of_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerObstructions.a037225_ne_of_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerObstructions.prime_not_dvd_prime_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerObstructions.quotient_two_counterexample_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]

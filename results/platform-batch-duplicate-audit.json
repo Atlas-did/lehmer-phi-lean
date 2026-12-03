@@ -1,0 +1,344 @@
+{
+  "upstream_branch": {
+    "status": 200,
+    "data": {
+      "name": "main",
+      "commit": {
+        "sha": "36f3b9cd186098c40f00e7d994272d4ed3ceb214",
+        "node_id": "C_kwDOV7yKINoAKDM2ZjNiOWNkMTg2MDk4YzQwZjAwZTdkOTk0MjcyZDRlZDNjZWIyMTQ",
+        "commit": {
+          "author": {
+            "name": "github-actions[bot]",
+            "email": "41898282+github-actions[bot]@users.noreply.github.com",
+            "date": "2026-12-03T10:17:02Z"
+          },
+          "committer": {
+            "name": "github-actions[bot]",
+            "email": "41898282+github-actions[bot]@users.noreply.github.com",
+            "date": "2026-12-03T10:17:02Z"
+          },
+          "message": "[batch] 1 files from @hafidh561 (#171664)\n\nproofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.lean",
+          "tree": {
+            "sha": "19e956ec3840ffe5334f22a1b585815cd57550d2",
+            "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/trees/19e956ec3840ffe5334f22a1b585815cd57550d2"
+          },
+          "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/git/commits/36f3b9cd186098c40f00e7d994272d4ed3ceb214",
+          "comment_count": 0,
+          "verification": {
+            "verified": false,
+            "reason": "unsigned",
+            "signature": null,
+            "payload": null,
+            "verified_at": null
+          }
+        },
+        "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/36f3b9cd186098c40f00e7d994272d4ed3ceb214",
+        "html_url": "https://github.com/lefttosolve2/open-math-agents/commit/36f3b9cd186098c40f00e7d994272d4ed3ceb214",
+        "comments_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/36f3b9cd186098c40f00e7d994272d4ed3ceb214/comments",
+        "author": {
+          "login": "github-actions[bot]",
+          "id": 41898282,
+          "node_id": "MDM6Qm90NDE4OTgyODI=",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+          "html_url": "https://github.com/apps/github-actions",
+          "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+          "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+          "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+          "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+          "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+          "type": "Bot",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "committer": {
+          "login": "github-actions[bot]",
+          "id": 41898282,
+          "node_id": "MDM6Qm90NDE4OTgyODI=",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+          "html_url": "https://github.com/apps/github-actions",
+          "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+          "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+          "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+          "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+          "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+          "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+          "type": "Bot",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "parents": [
+          {
+            "sha": "6b7897d9e133a04c2c907fda5b45a4c598e2a7f2",
+            "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/6b7897d9e133a04c2c907fda5b45a4c598e2a7f2",
+            "html_url": "https://github.com/lefttosolve2/open-math-agents/commit/6b7897d9e133a04c2c907fda5b45a4c598e2a7f2"
+          },
+          {
+            "sha": "7454fe7d29387e8341352562969907330f66c6e0",
+            "url": "https://api.github.com/repos/lefttosolve2/open-math-agents/commits/7454fe7d29387e8341352562969907330f66c6e0",
+            "html_url": "https://github.com/lefttosolve2/open-math-agents/commit/7454fe7d29387e8341352562969907330f66c6e0"
+          }
+        ]
+      },
+      "_links": {
+        "self": "https://api.github.com/repos/lefttosolve2/open-math-agents/branches/main",
+        "html": "https://github.com/lefttosolve2/open-math-agents/tree/main"
+      },
+      "protected": false,
+      "protection": {
+        "enabled": false,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      },
+      "protection_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/branches/main/protection"
+    }
+  },
+  "fork_branch": {
+    "status": 500,
+    "data": {
+      "message": ""
+    }
+  },
+  "target:oeis-a101183.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a182049.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a188861.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a204844.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a216539.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a258173.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a279040.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a307542.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a362018.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a369831.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "target:oeis-a389835.R1.H1": {
+    "status": 429,
+    "data": {
+      "message": "haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).",
+      "documentation_url": "https://docs.github.com/rest/repos/contents#get-repository-content",
+      "status": "429"
+    }
+  },
+  "pr:133391": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:156994": {
+    "status": 500,
+    "data": {
+      "message": ""
+    }
+  },
+  "pr:155932": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:155913": {
+    "status": 500,
+    "data": {
+      "message": ""
+    }
+  },
+  "pr:138889": {
+    "status": 500,
+    "data": {
+      "message": ""
+    }
+  },
+  "pr:154413": {
+    "status": 500,
+    "data": {
+      "message": ""
+    }
+  },
+  "pr:150357": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:153613": {
+    "status": 502,
+    "data": {
+      "message": "Server Error"
+    }
+  },
+  "pr:176939": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:124407": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:154900": {
+    "status": 500,
+    "data": {
+      "message": "Server Error: Sorry, this diff is temporarily unavailable due to heavy server load.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "500"
+    }
+  },
+  "pr:143380": {
+    "status": 502,
+    "data": {
+      "message": "Server Error"
+    }
+  },
+  "pr:143322": {
+    "status": 422,
+    "data": {
+      "message": "Server Error: Sorry, this diff is taking too long to generate.",
+      "errors": [
+        {
+          "resource": "PullRequest",
+          "field": "diff",
+          "code": "not_available"
+        }
+      ],
+      "documentation_url": "https://docs.github.com/rest/pulls/pulls#list-pull-requests-files",
+      "status": "422"
+    }
+  }
+}

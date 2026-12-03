@@ -1,0 +1,140 @@
+⚠ [18250/18268] Built Structure (33s)
+warning: Structure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18268] Built Lehmer5 (52s)
+warning: Lehmer5.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18268] Built Lehmer4 (74s)
+warning: Lehmer4.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Lehmer4.lean:86:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Lehmer4.lean:135:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Lehmer4.lean:141:69: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18253/18268] Built Lehmer3 (51s)
+warning: Lehmer3.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Lehmer3.lean:192:67: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18254/18268] Built Lehmer2 (48s)
+warning: Lehmer2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18268] Ran Structure:irArts
+warning: Structure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18268] Ran Lehmer2:irArts
+warning: Lehmer2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18268] Ran Lehmer3:irArts
+warning: Lehmer3.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18268] Ran Lehmer4:irArts
+warning: Lehmer4.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18268] Ran Lehmer5:irArts
+warning: Lehmer5.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18268] Built KPhi (153s)
+warning: KPhi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: KPhi.lean:57:39: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KPhi.lean:74:46: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: KPhi.lean:163:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: KPhi.lean:173:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: KPhi.lean:179:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: KPhi.lean:307:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: KPhi.lean:335:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [18261/18268] Built LehmerSmallOmega (30s)
+⚠ [18263/18268] Ran KPhi:irArts
+warning: KPhi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18264/18268] Built KPhiSmallOmega (71s)
+✔ [18266/18268] Built LehmerResearch (37s)
+Build completed successfully (18268 jobs).
+'two_mul_totient_mul_ne_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_mul_ne_half_pred_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_three_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_three_primes_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_three_primes_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_four_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_mul_ne_sub_one_of_two_dvd' depends on axioms: [propext, Quot.sound]
+'lehmer_four_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_positive_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_smallest_prime_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_second_prime_le_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lehmer_five_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_five_ordered_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squarefree_five_prime_factors_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_ne_half_pred_of_squarefree_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squarefree_of_two_mul_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_five_prime_factors_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a037225_five_prime_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_four_ordered_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_ordered_prime_list_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_ne_of_squarefree_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'totient_ne_of_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'six_le_prime_factors_card_of_two_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'a037225_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'prime_dvd_totient_of_sq_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squarefree_of_two_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_of_two_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k_totient_two_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'odd_of_k_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'squarefree_of_k_totient_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k_totient_three_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k_totient_four_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.five_factor_bound' depends on axioms: [propext, Quot.sound]
+'LehmerK.odd_prime_list_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.totient_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.odd_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.quotient_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.k_totient_ne_of_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.totient_not_dvd_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.six_le_prime_factors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerK.a037225_small_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 44 declarations; only Classical.choice, Quot.sound, propext allowed.

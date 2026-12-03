@@ -1,0 +1,11 @@
+{
+  "allowed_rows": 72,
+  "known_pairs": 8,
+  "candidate_point_counts": {
+    "0": 38168,
+    "1": 1798,
+    "2": 32
+  },
+  "unsupported_count": 0,
+  "unsupported_first": []
+}

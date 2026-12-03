@@ -1,0 +1,912 @@
+{
+  "total": 108,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "oeis-a062964",
+      "title": "A062964: Pi in hexadecimal.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Bailey and Crandall conjecture that the terms of this sequence, apart from the first, are given by the formula floor(16(x(n) - floor(x(n)))), where x(n) is determined by the recurrence equation x(n) =",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a091984",
+      "title": "A091984: Number of steps required for initial p = 10ⁿ to reach 1 in the recurrence p = floor(Li(p)).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "The number of steps for the recurrence in this sequence stopping at 1 compares closely to the steps in the pi(n) recurrence stopping at 0. If we define Li(1) = 0 and allow that step then A(using Li se",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a177356",
+      "title": "A177356: a(n) is the index of the first 0 term in the rumor sequence with initial 0th term 1 and parameters b = 2 and n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "A rumor sequence (running modulus recurrence sequence) is defined as follows: fix integer parameters b > 1 and n > 0. Set z[0] = any integer, and, for k > 0, define z[k] to be the least nonnegative re",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a262922",
+      "title": "A262922: a(1)=1; for n>1, a(n) = a(n-1) + n + 2 if a(n-1) and n are coprime, otherwise a(n) = a(n-1)/gcd(a(n-1),n).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Quasi-periodic sequences exist only for R=0,1,2 or 3 in a(n) = a(n-1) + n + R. For R=0,1,2 all starting values give a quasi-periodic sequence. The respective loop is (1,x) for R=0, (1,x,2x,2) for R=1,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a010915",
+      "title": "A010915: Pisot sequence E(6,16), a(n) = floor(a(n-1)²/a(n-2) + 1/2).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured not to satisfy a linear recurrence.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a030797",
+      "title": "A030797: Decimal expansion of the constant x such that x^x = e. Inverse of W(1), where W is Lambert's function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Another series can be defined as follows. Let z = a + bi <> 0 be complex, and let z = v^v. Then log(z) + v = v(1 + log(v)), so f(z, v) = (log(z) + v)/(1 + log(v)) = v. Suppose limn -> infi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a083863",
+      "title": "A083863: Consider recurrence b(0) = n/3, b(n) = b(n-1)floor(b(n-1)); sequence gives first integer reached, or -1 if no integer is ever rea",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value is >= 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087664",
+      "title": "A087664: Consider recurrence b(0) = n/4, b(k) = b(k-1)floor(b(k-1)); sequence gives number of steps to reach an integer, or -1 if no integ",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value is >= 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087665",
+      "title": "A087665: Consider recurrence b(0) = n/4, b(k) = b(k-1)floor(b(k-1)); sequence gives first integer reached, or -1 if no integer is ever rea",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value is >= 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087666",
+      "title": "A087666: Consider recurrence b(0) = n/3, b(k+1) = b(k)floor(b(k)); a(n) is the least k such that b(k) is an integer, or -1 if no integer i",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value n/3 is >= 2. · a(n)=0 iff n == 0 (mod 3), a(n)==1 iff n == 1 or 2 (mod 3²), a(n)=2 iff n == 14,22,25,26 (mod 3³). In general a(",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087676",
+      "title": "A087676: Consider recurrence b(0) = n/3, b(n) = b(0)floor(b(n-1)); sequence gives number of steps to reach an integer, or -1 if no integer",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value is >= 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a087677",
+      "title": "A087677: Consider recurrence b(0) = n/3, b(n) = b(0)floor(b(n-1)); sequence gives first integer reached, or -1 if no integer is ever reach",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "It is conjectured that an integer is always reached if the initial value is >= 2.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a110128",
+      "title": "A110128: Number of permutations p of 1,2,...,n satisfying |p(i+2)-p(i)| not equal to 2 for all 0<i<n-1.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Note that the conjectured recurrence was based on the 600-term b-file, not the other way round.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a144743",
+      "title": "A144743: Recurrence sequence a(n)=a(n-1)²-a(n-1)-1, a(0)=3.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: A130282 and this sequence are disjoint. If this is true, for n >= 1, a(n+1) is the smallest m such that (m²-1) / (a(n)²-1) + 1 is a square.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a145027",
+      "title": "A145027: a(n) = a(n-1) + a(n-2) + a(n-3) with a(1) = 2, a(2) = 3, a(3) = 4.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "If the conjectured recurrence in A000382 is correct, then a(n) = A000382(n+2) - A000382(n+1), n>=4.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a172671",
+      "title": "A172671: Number of 3n X 6 0..2 arrays with row sums 2 and column sums n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence of order 4 and degree 13: (n + 2)(n + 3)³(3784n⁴ + 32164n³ + 100749n² + 137862n + 69678)(n + 4)⁵a(n + 4) - (n + 2)(n + 3)³(3n + 10)(3n + 11)(3799136n⁷ + 72183584n⁶ + 579689880n⁵",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a173515",
+      "title": "A173515: Consider positive integer solutions to x³ + y³ = z³ - n or 'Fermat near misses' of 1, 2, 3... Arrange known solutions by incre",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Author conjectures that no explicit formula or recurrence exists.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a181199",
+      "title": "A181199: Number of 5 X n matrices containing a permutation of 1..5n in increasing order rowwise, columnwise, diagonally and (downwards) an",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence of order 3 and degree 24: 3(n + 2)²(2n + 3)(2n + 5)²(3n + 7)(3n + 8)(4n + 9)(4n + 11)(137855872n¹1 + 860969696n¹0 + 2047036856n⁹ + 2032587274n⁸ - 24192441n⁷ - 1894061166n⁶ - 167",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a185726",
+      "title": "A185726: Array associated with A049480, by descending antidiagonals.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectures by Georg Fischer, Jun 01 2026: The first column is A049480. The first row is A081489. The g.f.s of the rows have (1 - x⁴) as numerator and recurrences with signature (4,-6,4,-1).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a213536",
+      "title": "A213536: Cousin prime recurrence sequence: a(1) = 14, and for n > 1, a(n) = a(n-1) + gcd(n+5, a(n-1)), if n is even, otherwise a(n) = a(n-1",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Record differences a(n) - a(n-1) (A213537) are a strict subset of the smaller of cousin primes (A023200). (Cousin primes differ by 4.) · Conjecture: Record differences are an infinite sequ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a213537",
+      "title": "A213537: Record first differences of base sequence A213536 (a cousin prime recurrence sequence).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Three conjectures on this sequence are formulated in A213536.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a231555",
+      "title": "A231555: Number of ways to write n = x + y (x, y > 0) with x(x + 1) + F(y) prime, where F(y) denotes the y-th Fibonacci number (A000045).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 1. Also, any integer n > 1 can be written as x + y (x, y > 0) with x + F(y) prime. · We also have similar conjectures involving some second-order recurrences other",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a259780",
+      "title": "A259780: Number of permutations p of [n] with no fixed points and displacement of elements restricted by seven: 1 <= |p(i)-i| <= 7.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence order is 1780.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a259781",
+      "title": "A259781: Number of permutations p of [n] with no fixed points and displacement of elements restricted by eight: 1 <= |p(i)-i| <= 8.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence order is 6563.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a259782",
+      "title": "A259782: Number of permutations p of [n] with no fixed points and displacement of elements restricted by nine: 1 <= |p(i)-i| <= 9.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence order is 24566.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a259783",
+      "title": "A259783: Number of permutations p of [n] with no fixed points and displacement of elements restricted by ten: 1 <= |p(i)-i| <= 10.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Column k > 0 of A259776 has a linear recurrence (with constant coefficients) of order = A005317(k) = (2ᵏ + C(2k,k))/2. For k=10 is conjectured recurrence order 92890.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a264946",
+      "title": "A264946: Number of 3 X n arrays containing n copies of 0..3-1 with no equal horizontal neighbors and new values introduced sequentially fro",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectured recurrence of order 9 and degree 13: (n + 7)(n + 9)(n + 11)(n + 12)(1125n⁹ + 71100n⁸ + 1849290n⁷ + 25782456n⁶ + 208721101n⁵ + 972463852n⁴ + 2219593700n³ + 50298752n² - 10311481536n - 14857",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a271670",
+      "title": "A271670: Number of n-step excursions on the 7-dimensional f.c.c. lattice.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "a(n) conjecturally satisfies a linear recurrence equation of order 15 with polynomial coefficients of degree 56 (see link above). · The probability generating function P(z) = Sumn>=0 a(n)(z/84)ⁿ is gi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a271671",
+      "title": "A271671: Number of n-step excursions on the 8-dimensional f.c.c. lattice.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "a(n) conjecturally satisfies a linear recurrence equation of order 20 with polynomial coefficients of degree 109 (see link above). · The probability generating function P(z) = Sumn>=0 a(n)(z/112)ⁿ is ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a271673",
+      "title": "A271673: Number of n-step excursions on the 10-dimensional f.c.c. lattice.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "a(n) conjecturally satisfies a linear recurrence equation of order 30 with polynomial coefficients of degree 274 (see link above). · The probability generating function P(z) = Sumn>=0 a(n)(z/180)ⁿ is ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a275904",
+      "title": "A275904: Order of homogeneous linear recurrence satisfied by the Pisot sequence T(n, n²-n+1).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(6) = 6852224. The conjectured generating function for T(6,31) is A(x)/(1+x - xA(x)) where A(x) = 6 + x - x² - x⁴ - x²2 - x¹130 - x⁶852224 (and as usual there is a common factor of (1+x) ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a277439",
+      "title": "A277439: Numerators of a sequence defined by a modified recurrence for the exponential of the von Mangoldt function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture for n > 2: The ratio is equal to n if and only if n is the average of twin prime pairs.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a330411",
+      "title": "A330411: a(n) is the index of the first 0 term in the rumor sequence with initial 0th term 1 and parameters b = 3 and n.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "\"A rumor sequence (running modulus recurrence sequence) is defined as follows: fix integer parameters b > 1 and n > 0. Set z[0] = any integer, and, for k > 0, define z[k] to be the least nonnegative r",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a331432",
+      "title": "A331432: Triangle T(n,k) (n >= k >= 0) read by rows: T(n,0) = (1+(-1)ⁿ)/2; for k>=1, set T(0,k) = 0, S(n,k) = binomial(n,k)binomial(n+k+1",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "For Table IV on page 93, it is simplest to ignore the minus signs. The present triangle then matches all the given terms in that triangle, so it seems best to define the triangle by the recurrences gi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a335411",
+      "title": "A335411: a(n) is the number of vertices formed by n-secting the angles of an equilateral triangle.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectures from Colin Barker, Jun 08 2020: G.f.: x(3 + 4x + 11x² + 24x⁴ + 24x⁶ + 24x⁸ - 24x⁹ + 45x¹0 + 20x¹1 - 11x¹2) / ((1 - x)³(1 + x)²(1 - x + x² - x³ + x⁴)(1 + x + x² + x³ + x⁴)). a(n) = a(n-1) +",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a335412",
+      "title": "A335412: a(n) is the number of edges formed by n-secting the angles of an equilateral triangle.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjectures from Colin Barker, Jun 08 2020: G.f.: 3x(1 + 3x + 8x² + 2x³ + 14x⁴ + 2x⁵ + 14x⁶ + 2x⁷ + 14x⁸ - 10x⁹ + 25x¹0 + 11x¹1 - 6x¹2) / ((1 - x)³(1 + x)²(1 - x + x² - x³ + x⁴)(1 + x + x² + x³ + x⁴))",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a338089",
+      "title": "A338089: Minimal number of moves for the cyclic variant of Hanoi's tower for 4 pegs and n disks, with the final peg three steps away.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) = a(n-1) + a(n-2) + a(n-3) - 2a(n-5) for n > 9 (the same recurrence as conjectured in A292764 and A338024). · a(n) ~ krⁿ, k = (725 + (310451786 - 3203949sqrt(87))^(1/3) + (310451786 +",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a349576",
+      "title": "A349576: Recurrence a(1) = 1, a(2) = 5; a(n) = (a(n-1) + a(n-2))/GCD(a(n-1),a(n-2)) + 1.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: this sequence is not periodic. (Note that the analogous sequences with a(2) = 1, 2, 3, or 4 are periodic.)",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a387947",
+      "title": "A387947: Number of prime pairs p, q with n >= p > q such that (p-1)² == (q-1)² (mod n).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 except for n = 1, 2, 4, 9, 25. · The conjecture has the following equivalent version: For any integer n > 2 different from 4 and 9, prime(n+1) is the least positive integer m such",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a387959",
+      "title": "A387959: Least positive integer m such that the n numbers (prime(1)-1)²,...,(prime(n)-1)² are pairwise incongruent modulo m.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) = prime(n+1) except for n = 1, 2, 4, 9. · This has been verified for n <= 55000. The conjectural recurrence for primes is equivalent to the conjecture in A387947, but different from t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a394410",
+      "title": "A394410: Quadratic recurrence sequence with a(1)=1, a(2)=3, and a(n) = (a(n-1)² + a(n-2)²)/2 for n > 2.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Thomas Ordowski conjectured in A056826 that if a(n) is prime, then (a(n)^a(n) + 1)/(a(n) + 1) is also prime.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-4781942",
+      "title": "Conjecture: If a₁∈ℤ and aₙ=sec (aₙ₋₁) then the proportion of positive terms approaches (1)/(√(2π)) as n→∞.",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Sequences & Series",
+        "Dynamical Systems"
+      ],
+      "difficulty": 50,
+      "prize": null,
+      "excerpt": "I made up the following family of sequences: a₁∈ℤ and aₙ=sec (aₙ₋₁) for n>1. I conjecture that, for any a₁∈ℤ, the proportion of positive terms approaches (1)/(√(2π)) as n→∞. Is my conjecture true? Evi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA135508.conjecture",
+      "title": "Recurrence involving LCM: a(n) = x(n+1)/x(n) - 2",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "Conjecture: For prime p such that p-2 is not a prime, a(p-1) = p. - _Bill McEachen_, Sep 26 2025",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA182510.conjecture1",
+      "title": "Recurrence with bitwise XOR — conjecture1",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "Conjecture: the sequence contains 8 zeros.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA261307.conjecture",
+      "title": "Prime values in recurrence a(n+1) = |a(n) - gcd(a(n), 7n+6)|",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "It is conjectured that for all n > 2, a(n) = 0 implies that 7n+6 = a(n+1) is prime, cf. A186259.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA96535.conjecture",
+      "title": "Recurrence a(n) = (a(n-1) + a(n-2)) pmod n",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 52,
+      "prize": null,
+      "excerpt": "All numbers appear infinitely often, i.e., for every number k ≥ 0 and every frequency f > 0 there is an index i such that a(i) = k is the f-th occurrence of k in the sequence. - _Klaus Brockhaus_, Aug",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA166944.conjecture",
+      "title": "Rowland-style prime-generating recurrence",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": null,
+      "excerpt": "Conjecture: Every record of differences a(n)-a(n-1) more than 5 is the greater of twin primes (A006512).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA182510.conjecture2",
+      "title": "Recurrence with bitwise XOR — conjecture2",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": null,
+      "excerpt": "Conjecture: more positive terms than negative. As n → ∞, the count of positive terms is greater than the count of negative terms. The requirement that n is large enough is needed, since the claim fail",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "OeisA217703.conjecture_1",
+      "title": "Recurrence a(n+1) = 2n(n+1)a(n) - n⁴ a(n-1) and associated polynomials — conjecture 1",
+      "source": "OEIS",
+      "kind": "open",
+      "fields": [
+        "Field Theory",
+        "Number Theory"
+      ],
+      "difficulty": 53,
+      "prize": null,
+      "excerpt": "Conjecture, (i): Sₙ(x) is irreducible over the field of rational numbers for every n = 1, 2, 3, … - _Zhi-Wei Sun_, Mar 20 2013",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-121302",
+      "title": "Perturbation analysis for three term recurrences",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Uncategorised"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Jacobi polynomials, denoted by J^((α,β))ₙ, on [-1,1] satisfy a three term recurrence Jₙ₊₁^((α,β))(x) = (Aₙ+B_nx)J^((α,β))ₙ + CₙJₙ₋₁^((α,β))(x), J^((α,β))₀ = γ₀, J₁^((α,β))(x) = γ_1x+α₁. I'm interested",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-160467",
+      "title": "\"Shifted\" Vandermonde determinant is nonzero?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "I have already posted this question at MSE here, but as it received a few upvotes, but no comments or answers I choose to cross-post it here. Let P be a degree-two polynomial, with roots α,β. Is there",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-194345",
+      "title": "Counting labelled graphs according to sets of size 3",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In this question we are counting labelled simple graphs. No concept of isomorphism is involved. Let G(n,e,t) be the number of labelled simple graphs with n vertices, e edges, and t sets of three verti",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-228220",
+      "title": "Number of k-ary monotone maps from 1..n+1 to 1..n+1",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "[Remark: Last week I asked the same question at math.stackexchange but I have not gotten any answer, so I have thought that there are more chances to get an answer (perhaphs partial) here] Given natur",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-234111",
+      "title": "Eliminating a variable from a two-variable linear recurrence",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In attempting to enumerate a combinatorial class of objects, I've come to a bivariate recurrence: a_(n,k) = 2a_(n,k-1) + (k+1)a_(n-1,k+1) - ka_(n-1,k) - a_(n,k-2) + a_(n-1,k-1). Together with the init",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-266525",
+      "title": "The sum of an hydrogen atom related infinite series, continued",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Uncategorised"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In continuation of this MO question: The sum of an hydrogen atom related infinite series. Can the sum ∑limits _(n=1)^(∞)(n-1/2)/(n)[(Γ(n))/(Γ(n+1/2))]⁴ tag 1 be calculated explicitly? In the case of p",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-271194",
+      "title": "Do almost all zeros of linear recurrence come from scaling or cancellation?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let a(n) be linear recurrence with constant coefficient of order t. Assume a(n)=∑_(i=0)^t cᵢ rᵢⁿ where rᵢ are the roots of the companion polynomial and cᵢ are algebraic numbers. The zeros of a(n) are ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-286155",
+      "title": "Trapping lightrays with segment mirrors",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Convex & Discrete Geometry",
+        "Dynamical Systems"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Q. Is it possible to trap all the light from one point source by a finite collection of two-sided disjoint segment mirrors? I posed this question in several forums before (e.g., here and in an earlier",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-310754",
+      "title": "Convergence Based on Recurrence Relation",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Uncategorised"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "I am studying a sequence based on the following recurrence: X[t] = √(α X[t-1]²+(X[t-1]²-α X[t-2]²)((2-X[t-1])²)/(X[t-1]²)) X[0]=0 X[1]>0 α ∈ (0,1) I would like to prove that under the above conditions",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-317288",
+      "title": "A conjectural formula for the \"minimal degree function\", k→ dmin(k), attached to recursion, f→ A(f), in char 3",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "THE RECURSION: f→ A(f) A: t(ℤ/3)[t³]→ t(ℤ/3)[t³] is the ℤ/3-linear map with A(t)=0, A(t⁴)=t, A(t⁷)=t⁴, and A((t⁹)f)=(2t⁹)A(f)+(t³)A((t³)f). An induction shows that A(tᵏ) is either tᵏ⁻³ + O(tᵏ⁻⁶) or 2t",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-318749",
+      "title": "Does there exist a₀, such that {aₙ}_(n=0)^(∞) is unbounded?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Suppose {aₙ}_(n=0)^(∞) is a sequence, defined by the recurrence relation aₙ₊₁ = φ(aₙ) + σ(aₙ) - aₙ, where σ denotes the divisor sum function and φ is Euler's totient function. Does there exist a₀ such",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

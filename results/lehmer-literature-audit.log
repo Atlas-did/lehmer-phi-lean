@@ -1,0 +1,1 @@
+'LehmerLiteratureAudit.lemma_2_1_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

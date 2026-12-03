@@ -1,0 +1,13 @@
+import Mathlib
+#check Prod.addOrderOf
+#check Prod.addOrderOf_mk
+#check orderOf_ofAdd
+#check isCyclic_iff_exists_orderOf_eq_natCard
+#check isCyclic_iff_exists_orderOf_eq_card
+#check IsAddCyclic
+#check Group.IsNilpotent
+#check AddGroup.IsNilpotent
+#check ZMod.addOrderOf_coe
+#check ZMod.natCast_zmod_val
+#check Fintype.sum_prod_type
+#check IsCyclic.card_le_orderOf

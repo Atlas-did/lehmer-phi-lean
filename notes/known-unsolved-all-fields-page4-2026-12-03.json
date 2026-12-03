@@ -1,0 +1,497 @@
+{
+  "total": 332,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "wp-journal-of-algebra",
+      "title": "Guralnick–Thompson conjecture",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Group Theory"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "Guralnick–Thompson conjecture on the composition factors of groups in genus-0 systems: for each genus g, only finitely many nonabelian simple groups other than alternating groups occur as composition ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": true,
+      "id": "wp-mckay-conjecture",
+      "title": "McKay conjecture",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Group Theory"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "in a group G, the number of irreducible complex characters of degree not divisible by a prime number p is equal to the number of irreducible complex characters of the normalizer of any Sylow p-subgrou",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "wp-williamson-conjecture",
+      "title": "Williamson conjecture",
+      "source": "Wikipedia list (not formalized)",
+      "kind": "known",
+      "fields": [
+        "General Algebra"
+      ],
+      "difficulty": 60,
+      "prize": null,
+      "excerpt": "the problem of finding Williamson matrices, which can be used to construct Hadamard matrices.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Hilbert5.hilbert_fifth_problem",
+      "title": "Hilbert's fifth problem",
+      "source": "Hilbert's Problems",
+      "kind": "known",
+      "fields": [
+        "Manifolds",
+        "Topological Groups"
+      ],
+      "difficulty": 61,
+      "prize": null,
+      "excerpt": "Hilbert's fifth problem (Gleason–Montgomery–Zippin, 1952): every Hausdorff topological group modeled on a finite-dimensional Euclidean space is continuously isomorphic to a real-analytic Lie group. Th",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-what-is-the-largest-graph-of-positive-curvature",
+      "title": "What is the largest graph of positive curvature?",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 66,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-1907.11668",
+      "title": "Partition of a Subset into Two Directed Cycles with Partial Degrees",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "We conjecture that for any integer partition |W|=n₁+n₂+… +nₖ with k≥ 3 and nᵢ≥ 3(1≤ i≤ k), D contains k disjoint directed cycles C₁,C₂,…, Cₖ such that |V(Cᵢ)∩ W|=nᵢ for all 1≤ i≤ k. Let D=(V,A) be a d",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2006.08012",
+      "title": "Wasserstein barycenters can be computed in polynomial time in fixed dimension",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Approximation"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "However, it is unknown whether Wasserstein barycenters can be computed in polynomial time, either exactly or to high precision (i.e., with polylog(1/ε) runtime dependence). Computing Wasserstein baryc",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2309.16252",
+      "title": "On the finite images of finitely generated perfect groups",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Group Theory"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "We conjecture that there is a finitely generated perfect group whose homomorphic images include all finite d-generated perfect groups. Let d ≥ 2 be an integer. We conjecture that there is a finitely g",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2311.10069",
+      "title": "The fractional chromatic number of the plane is at least 4",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "As a consequence, we conclude that there exist finite unit distance graphs with independence ratio 1/4+ε, while we conjecture that the value 1/4 cannot be reached. We prove that the fractional chromat",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2402.15311",
+      "title": "Scaling Limit of the Kuramoto Model on Random Geometric Graphs",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Probability"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "In view of this, we conjecture the existence of twisted stable equilibria with high probability as n→ ∞. We consider the Kuramoto model on a graph with nodes given by n i.i.d. points uniformly distrib",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2403.04101",
+      "title": "Schur positivity of difference of products of derived Schur polynomials",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "To any Schur polynomial s_λ one can associated its derived polynomials s_λ(i) i=0,…,|λ| by the rule s_λ(x₁+t,…,xₙ+t) = ∑ᵢ s_λ^((i))(x₁,…,xₙ) tⁱ. We conjecture that (s_λ^((i)))² - s_λ^((i-1)) s_λ^((i+1",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2406.01778",
+      "title": "On a conjecture of a Pólya functional for triangles and rectangles",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "PDEs"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "Remarkably, the conjecture remains open even within the class of triangles. We consider the functional given by the product of the first Dirichlet eigenvalue and the torsional rigidity of planar domai",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2609.31489",
+      "title": "Further Results on Sum-Freedom of Binary and q-ary Functions",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "We formulate a conjecture about the 3rd order sum-freedom of the Welch function which is supported by strong numerical evidence. The notion of sum-freedom of binary functions was introduced recently b",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos142.erdos_142.variants.lower",
+      "title": "Erdős Problem 142 — lower",
+      "source": "Erdős Problems",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 71,
+      "prize": "$10,000",
+      "excerpt": "Show that rₖ(N) = oₖ(N / log N), where rₖ(N) the largest possible size of a subset of {1, …, N} that does not contain any non-trivial k-term arithmetic progression.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-approximation-ratio-for-maximum-edge-disjoint-paths-problem",
+      "title": "Approximation Ratio for Maximum Edge Disjoint Paths problem",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-covering-systems-with-big-moduli",
+      "title": "Covering systems with big moduli",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-erdos-posa-property-for-long-directed-cycles",
+      "title": "Erdős-Posa property for long directed cycles",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-ptas-for-feedback-arc-set-in-tournaments",
+      "title": "PTAS for feedback arc set in tournaments",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-subgroup-formed-by-elements-of-order-dividing-n",
+      "title": "Subgroup formed by elements of order dividing n",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Group Theory"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-textbf-convex-fair-partitions-of-convex-polygons",
+      "title": "Convex 'Fair' Partitions Of Convex Polygons",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Geometry"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.dimension_four",
+      "title": "PoincareConjecture — dimension four",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "The Generalized Poincaré Conjecture holds in dimension 4.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.dimension_two",
+      "title": "PoincareConjecture — dimension two",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "The Generalized Poincaré Conjecture holds for surfaces.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.smooth_for_three",
+      "title": "PoincareConjecture — smooth for three",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 72,
+      "prize": null,
+      "excerpt": "A reformulation of the Millennium Problem in terms of smooth 3-folds.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.dimension_ge_five",
+      "title": "PoincareConjecture — dimension ge five",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 73,
+      "prize": null,
+      "excerpt": "The Generalized Poincaré Conjecture holds for dimensions at least 5.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.smooth_implication",
+      "title": "PoincareConjecture — smooth implication",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 73,
+      "prize": null,
+      "excerpt": "The smooth formulation of the Millennium Problem implies the general case. This follows from the fact that every topological 3-fold admits a smooth structure [mo296171].",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture.variants.smooth_known_cases",
+      "title": "PoincareConjecture — smooth known cases",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 73,
+      "prize": null,
+      "excerpt": "The smooth version of the Poincaré conjecture is known to hold in dimensions 1, 2, 3, 5, 6, 12, 56, 61. See [Wang2017].",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-goldbergs-conjecture",
+      "title": "Goldberg's conjecture",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 78,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-rank-vs-genus",
+      "title": "Rank vs. Genus",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "General Topology"
+      ],
+      "difficulty": 78,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-seymours-r-graph-conjecture",
+      "title": "Seymour's r-graph conjecture",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 78,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "opg-seymours-self-minor-conjecture",
+      "title": "Seymour's self-minor conjecture",
+      "source": "Open Problem Garden",
+      "kind": "known",
+      "fields": [
+        "Combinatorics"
+      ],
+      "difficulty": 78,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "PoincareConjecture.poincare_conjecture",
+      "title": "PoincareConjecture",
+      "source": "Millennium Prize",
+      "kind": "known",
+      "fields": [
+        "General Topology",
+        "Manifolds"
+      ],
+      "difficulty": 84,
+      "prize": null,
+      "excerpt": "The Millennium Problem, solved by Grigori Perelman in 2003: the Poincaré Conjecture holds.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": true,
+      "id": "wpc-omega-equals-two",
+      "title": "Is the exponent of matrix multiplication ω equal to 2?",
+      "source": "Wikipedia (not formalized)",
+      "kind": "known",
+      "fields": [
+        "Computational Complexity"
+      ],
+      "difficulty": 90,
+      "prize": null,
+      "excerpt": "Let ω be the infimum of the exponents τ such that two n×n matrices can be multiplied with O(n^τ) arithmetic operations. Is ω = 2? Known: 2 ≤ ω; refereed upper bounds (laser-method refinements since Co",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}

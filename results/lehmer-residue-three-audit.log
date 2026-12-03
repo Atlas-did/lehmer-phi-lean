@@ -1,0 +1,7 @@
+'LehmerResidueThree.exists_prime_one_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerResidueThree.solution_one_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerResidueThree.no_solution_when_all_primes_two_mod_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LehmerResidueThree.a037225_ne_of_index_not_divisible_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerResidueThree.a037225_counterexample_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1514 @@
+{
+  "total": 141,
+  "upstream": {
+    "repo": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "items": [
+    {
+      "claimed": false,
+      "id": "LehmerTotient.lehmer_totient",
+      "title": "Lehmer's totient problem",
+      "source": "Wikipedia",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 58,
+      "prize": null,
+      "excerpt": "Does there exist a composite number n > 1 such that Euler’s totient function φ(n) divides n - 1?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "CarmichaelTotient.carchimaelTotient_bound",
+      "title": "Carmichael's totient function conjecture — carchimaelTotient bound",
+      "source": "Wikipedia",
+      "kind": "known",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 43,
+      "prize": null,
+      "excerpt": "In Theorem 6 in [F1998], Kevin Ford proves that the smallest counterexample to Carmichael's totient function conjecture must be ≥ 10 ^ (10 ¹0)",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "CarmichaelTotient.charmichaelTotient",
+      "title": "Carmichael's totient function conjecture — charmichaelTotient",
+      "source": "Wikipedia",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 58,
+      "prize": null,
+      "excerpt": "Carmichael's totient function conjecture: For every positive natural number n, there exists a natural number m with m ≠ n, such that φ(n) = φ(m).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-215359",
+      "title": "Euler's totient function relative function",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "For the σ function, the ratio σ(m)/m is known as the abundancy index. Is there any special name for φ(m)/m with φ the Euler's totient function ?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1971626",
+      "title": "What is the state of Carmichael's totient function conjecture?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mse-1595838",
+      "title": "Are all totient values of Fibonacci Numbers distinct?",
+      "source": "Mathematics Stack Exchange (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a280681",
+      "title": "A280681: Numbers k such that Fibonacci(k) is a totient.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Sequence is infinite.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a318988",
+      "title": "A318988: Totients whose inverses contain two or more consecutive tetrahedral pyramidal numbers.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: There are at most three consecutive tetrahedral pyramidal numbers in the set of inverses of a totient number.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a361969",
+      "title": "A361969: Numbers k with a single solution x to the equation uphi(x) = k, where uphi is the unitary totient function (A047994).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "According to Carmichael's totient function conjecture, there are no numbers with a single solution x to the corresponding equation phi(x) = k, with Euler's totient function (A000010).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a335976",
+      "title": "A335976: Numbers k such that Fibonacci(6k) is not a totient.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Sequence contains infinitely many primes.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a227533",
+      "title": "A227533: Smallest e > 1 such that (2n)^e is a totient, or 0 if no such e exists.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a215486",
+      "title": "A215486: n - 1 mod phi(n), where phi(n) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Lehmer conjectured that a(n) = 0 only when n is 1 or prime.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a363097",
+      "title": "A363097: a(0) = 1, a(n) = n + phi(a(n-1)), where phi is Euler totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: 1.25n < a(n) < 4n for n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a305058",
+      "title": "A305058: Totients t such that the number of divisors of t equals the number of solutions of phi(x) = t.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Every term divides one or more subsequent terms.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a233918",
+      "title": "A233918: a(n) = |0 < k <= n/2: (phi(k) + phi(n-k))/2 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 5.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234347",
+      "title": "A234347: a(n) = |0 < k < n: 3ᵏ + 3^(phi(n-k)/2) - 1 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 3.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236567",
+      "title": "A236567: a(n) = |0 < k < n - 2: k + phi(n-k)/2 is a square|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 5.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a248058",
+      "title": "A248058: Least positive integer m such that mn divides phi(m²+n²), where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) exists for any n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234344",
+      "title": "A234344: a(n) = |0 < k < n: 2^(phi(k)/2) + 3^(phi(n-k)/2) is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 5.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236375",
+      "title": "A236375: Positive integers m with 2^(m-1)phi(m) - 1 prime, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "According to the conjecture in A236374, this sequence should have infinitely many terms.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234361",
+      "title": "A234361: a(n) = |0 < k < n: 2^(phi(k)/2)3^(phi(n-k)/4) + 1 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 7.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a207080",
+      "title": "A207080: The smallest Carmichael number k such that phi(k) does not divide (k-1)ⁿ, where phi is the Euler totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: phi(a(n)) divides (a(n)-1)^(n+1).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a247601",
+      "title": "A247601: Least positive integer m with pi(mn) = phi(m), where pi(.) is the prime-counting function and phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a227534",
+      "title": "A227534: Even numbers n such that the least e with n^e a totient is a new record.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Probably all terms beyond the first are even semiprimes: conjecturally this is a subsequence of A001747.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a247602",
+      "title": "A247602: Least positive integer m with pi(mn) = phi(m+n), where pi(.) is the prime-counting function and phi(.) is Euler's totient functio",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a247672",
+      "title": "A247672: Least integer m > 0 with pi(mn) = phi(m) + phi(n), where pi(.) is the prime-counting function and phi(.) is Euler's totient funct",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for every n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a248568",
+      "title": "A248568: Least positive integer m such that phi(m+n) divides m, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 0. Moreover, a(n) <= n(n-1) for all n > 1.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a254576",
+      "title": "A254576: Primes p such that phi(p-2) divides p-1 where phi is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: also primes p such that 2phi(p-2) = p-1 (i.e., primes in A232720).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237183",
+      "title": "A237183: Primes p with phi(p+1) - 1 and phi(p+1) + 1 both prime, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "According to part (i) of the conjecture in A237168, this sequence should have infinitely many terms.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a365740",
+      "title": "A365740: Length of the longest subsequence of m: 1<=m<=n, m not prime on which the Euler totient function phi A000010 is nondecreasing.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Pollack et al. conjectured that a(n) < A365339(n)-2 for all n >= 31957.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234475",
+      "title": "A234475: Number of ways to write n = k + m with 2 < k <= m such that q(phi(k)phi(m)/4) + 1 is prime, where phi(.) is Euler's totient funct",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 5.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236358",
+      "title": "A236358: a(n) = |0 < k < n: m = phi(k)/2 + phi(n-k)/12 is an integer with 23^m + 1 prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 26.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a249541",
+      "title": "A249541: Numbers m such that phi(m-2) divides m-1 where phi is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: 4 is the only number m such that 3phi(m-2) = m-1. (See comment in A203966.)",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a138316",
+      "title": "A138316: Numerators of the squarefree totient analogs of the harmonic numbers Fₙ.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Fn-Hn approaches a constant, 'kappa', conjectured to be equivalent to the difference of B3-gamma, where B3 is Mertens' 3rd constant and gamma is Euler's constant.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a262985",
+      "title": "A262985: Number of ordered ways to write n as 2^x + phi(y²) + z(z+1)/2 with x, y and z positive integers, where phi(.) is Euler's totient",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 3.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a138317",
+      "title": "A138317: Denominators of the squarefree totient analogs of the harmonic numbers Fₙ.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Fn-Hn approaches a constant, 'kappa', conjectured to be equivalent to the difference of B3-gamma, where B3 is Mertens' 3rd constant and gamma is Euler's constant.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234808",
+      "title": "A234808: a(n) = |0 < k < n: p = k + phi(n-k) and 2n - p are both prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 except for n = 1, 8. · Clearly, this implies Goldbach's conjecture.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a248035",
+      "title": "A248035: Least positive integer m such that m + n divides phi(m)² + phi(n)², where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 0. Moreover, a(n) <= n² except for n = 33.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a350085",
+      "title": "A350085: a(n) is the smallest totient number k > 1 such that A007617(n)k is a nontotient number, or 0 if no such number exists.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) != 0 for all n. · Conjecture: every totient number > 1 which is not of the form mm', where m > 1 is a totient and m' > 1 is in A301587, appears in this sequence. For example, the numb",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a350086",
+      "title": "A350086: a(n) is the smallest totient number k > 1 such that A005277(n)k is a nontotient number, or 0 if no such number exists.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) != 0 for all n. · Conjecture: every totient number > 1 which is not of the form mm', where m > 1 is a totient and m' > 1 is in A301587, appears in this sequence. For example, the numb",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236548",
+      "title": "A236548: Number of ways to write n = k² + m with k > 0 and m > 0 such that phi(k²) + prime(m) is prime, where phi(.) is Euler's totient f",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 100.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237016",
+      "title": "A237016: a(n) = |0 < k < n: phi(k)sigma(n-k) is a square|, where phi(.) is Euler's totient function and sigma(j) is the sum of all posit",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 except for n = 1, 7, 17.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a262979",
+      "title": "A262979: Number of ordered ways to write n as x⁴ + phi(y²) + z(3z-1)/2 with x >= 0 and y > 0, where phi(.) is Euler's totient function",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 0.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a380414",
+      "title": "A380414: a(n) = phi(2 + phi(3 + phi(4 +... + phi(A246655(n))))), where phi is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture 1: a(n) can be only 1, 2, 4, 6 or 8. · Conjecture 2: for n >= 1110, a(n) = 4.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237531",
+      "title": "A237531: a(n) = |0 < k < n/2: phi(k(n-k)) - 1 and phi(k(n-k)) + 1 are both prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 5. · Clearly, this implies the twin prime conjecture.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a138321",
+      "title": "A138321: Denominators of the difference between the squarefree totient analogs of the harmonic numbers and the harmonic numbers: Fn - Hn.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Fn - Hn approaches a constant, 'kappa', conjectured to be equivalent to the difference of B3-gamma, where B3 is Mertens's 3rd constant and gamma is Euler's constant.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a363059",
+      "title": "A363059: Numbers k such that the number of divisors of k² equals the number of divisors of phi(k), where phi is the Euler totient function",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Amroune et al. (2023) characterize solutions to this equation and prove that Dickson's conjecture implies that this sequence is infinite.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237523",
+      "title": "A237523: a(n) = |0 < k < n/2: phi(k(n-k)) + 1 is a square|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 7, and a(n) = 1 only for n = 8, 9, 13, 15, 20, 132.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a300285",
+      "title": "A300285: The number of solutions to phi(x) = phi(x+1) below 10ⁿ, where phi(x) is the Euler totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "According to Thomas Ordowski's conjecture in A001274, a(n) ~ 10^(Cn/3), where C = 9/Pi² = 0.911891... Numerically it seems that C ~ 0.93.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a180646",
+      "title": "A180646: Numbers k such that 3 + phi(k)³ is prime, where phi is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "The generalized Bunyakovsky conjecture implies that there are infinitely many primes in the sequence, i.e. primes p such that (p-1)³+3 = phi(p)³+3 is prime (sequence A333199).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a380415",
+      "title": "A380415: a(n) = phi(1 + phi(3 + phi(5 +... + phi(2n-1)))), where phi is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture 1: a(n) can be only 1, 2, 6, 12, 18, 20, 22, 36, 42, 48, 72, 96 or 108. · Conjecture 2: for n >= 320, a(n) = 20.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a380354",
+      "title": "A380354: a(n) = phi(2 + phi(3 + phi(5 +... + phi(prime(n))))), where phi is Euler totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture 1: a(n) can be only 1, 2, 4, 6, 8, 12, 16, 20, 18, 40, 72, 96, 64, 48 or 42. · Conjecture 2: for n >= 187, a(n) can be only 20 or 64.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236419",
+      "title": "A236419: a(n) = |0 < k < n: r = phi(k) + phi(n-k)/6 + 1 and p(r) + q(r) are both prime|, where phi(.) is Euler's totient function, p(.) i",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 127. · The conjecture implies that there are infinitely many primes r with p(r) + q(r) also prime.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a233542",
+      "title": "A233542: Number of ways to write n = k² + m with k > 0 and m > 0 such that phi(k²)phi(m) - 1 is prime, where phi(.) is Euler's totient f",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 5. · We have verified part (i) of the conjecture for n up to 210⁷.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a333819",
+      "title": "A333819: a(n) is the least integer q > 0 such that for some integer r, phi(q) + phi(r) = 2n; where phi(n) is Euler's totient function (A00",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Paul Erdös and Leo Moser conjectured that, for any even numbers 2n, there exist integers q and r such that phi(q) + phi(r) = 2n.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-239974",
+      "title": "Nonvanishing of the dual Euler totient on boolean intervals of finite groups",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Combinatorics",
+        "Group Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "The rank n boolean lattice Bₙ, is the subset lattice of {1,2, dotsm n }. Let [H,G] be a boolean interval of finite groups. Its Euler totient is defined by φ(H,G):=∑_(K ∈ [H,G]) (-1)^(ℓ(K,G)) |K:H|. wi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a233547",
+      "title": "A233547: a(n) = |0 < k < n/2: phi(k)phi(n-k) - 1 and phi(k)phi(n-k) + 1 are both prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 5. · Note that part (i) implies the twin prime conjecture. We have verified it for n up to 10⁷.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a400277",
+      "title": "A400277: a(n) = phi(n)² mod (n+1), where phi is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "Conjecture: no algebraic family exists for the composite n with a(n) = 4 (checked up to 10⁸: 4, 6, 75, 132, 195, 272, 1275, 1332, 4246, 5187, 10947, 14755, 23493, 40795, 73776, 88101, 327675, 4144209,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234200",
+      "title": "A234200: a(n) = |0 < k < n/2: kphi(n-k) - 1 and kphi(n-k) + 1 are both prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 4. · Obviously, either of the two parts implies the twin prime conjecture. We have verified part (i) for n up to 10⁸.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236374",
+      "title": "A236374: a(n) = |0 < k < n: m = phi(k)/2 + phi(n-k)/8 is an integer with 2^(m-1)phi(m) - 1 prime|, where phi(.) is Euler's totient funct",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 31. · The conjecture implies that there are infinitely many positive integers m with 2^(m-1)phi(m) - 1 prime.",
+      "liveAgents": 1,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236470",
+      "title": "A236470: a(n) = |0 < k < n: p = prime(k) + phi(n-k), p + 2 and prime(p) + 2 are all prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 948. · The conjecture implies that there are infinitely many primes p with p + 2 and prime(p) + 2 both prime. See A236458 for such primes p.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-112419",
+      "title": "An identity which involves Euler's totient function",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "It is well known that ∑_(n=1)^∞ (φ(n)xⁿ)/(1-xⁿ)=frac x(1-x)², where φ is Euler's totient function and |x|<1 - see [Hardy and Wright, Theorem 309]. For x=1/2 this immediately yields ∑_(n=1)^∞ (φ(n))/(2",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236439",
+      "title": "A236439: a(n) = |0 < k < n-2: A000009(m)² + A047967(m)² is prime with m = k + phi(n-k)/2|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 3. · The conjecture implies that there are infinitely many positive integers m with A000009(m)² + A047967(m)² prime. See A236440 for such numbers m.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234308",
+      "title": "A234308: a(n) = |0 < k <= n/2: phi(k²)phi(n-k) - 1 is a Sophie Germain prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 4. · Note that part (i) of the conjecture implies that there are infinitely many Sophie Germain primes. We have verified part (i) for n up to 310⁶.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a301587",
+      "title": "A301587: Positive integers m such that whenever n is in the range of the Euler totient function, so is mn.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "From Jianing Song, Dec 12 2021: Conjecture: defining this sequence as \"positive integers m such that whenever n > 1 is in the range of the Euler totient function, so is mn\" would give the same terms. ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a263319",
+      "title": "A263319: a(n) = pi(n²)phi(n)/2, where pi(x) denotes the number of primes not exceeding x, and phi(.) is Euler's totient function given by",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) All the terms of this sequence are pairwise distinct. · We have checked this conjecture via Mathematica. For example, we have verified that a(n) (n = 1..410⁵) are indeed pairwise disti",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a233867",
+      "title": "A233867: a(n) = |0 < m < 2n: m is a square with 2n - 1 - phi(m) prime|, where phi(.) is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 1. · By Goldbach's conjecture, 2n > 2 could be written as p + q with p and q both prime, and hence 2n - 1 = p + (q - 1) = p + phi(q).",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a259915",
+      "title": "A259915: Least positive integer k such that phi(k) and sigma(kn) are both squares, where phi(.) is Euler's totient function and sigma(m) i",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 0. In general, every positive rational number r can be written as m/n, where m and n are positive integers with phi(m) and sigma(n) both squares of integers.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a335319",
+      "title": "A335319: Decimal expansion of Sum_(n>=2) (-1)ⁿ/(nphi(n)), where phi(n) is the Euler totient function A000010.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "The formula section of A000010 provides the following conjecture: Sum_(i>=2) (-1)ⁱ/(iphi(i)) exists and is approximately 0.558. - Orges Leka (oleka(AT)students.uni-mainz.de), Dec 23 2004 · A more accu",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237524",
+      "title": "A237524: Number of ordered ways to write n = i + j + k with 0 < i <= j <= k such that phi(ijk) is a cube, where phi(.) is Euler's totient",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: For each k = 3, 4,..., any integer n > 2k + 1 can be written as a sum of k positive integers n1, n2,..., nk such that phi(n1n2...nk) is a k-th power.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a248007",
+      "title": "A248007: Least positive integer m such that m + n divides phi(m)phi(n), where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) exists for any n > 6. · Numbers n for which a(n) > n: 10, 12, 22, 26, 42, 78, 166, 266, 290. The next term in this mini-sequence, if it exists, is greater than 310⁴. I conjecture this",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236472",
+      "title": "A236472: a(n) = |0 < k < n: p = prime(k) + phi(n-k), prime(p) + 2 and prime(p) + 6 are all prime|, where phi(.) is Euler's totient functi",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for every n = 330, 331,.... · The conjecture implies that there are infinitely many prime triples of the form prime(p), prime(p) + 2, prime(p) + 6 with p prime. See A236464 for su",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a237168",
+      "title": "A237168: Number of ways to write 2n - 1 = 2p + q with p, q, phi(p+1) - 1 and phi(p+1) + 1 all prime, where phi(.) is Euler's totient func",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 12. · Part (i) implies both Lemoine's conjecture (cf. A046927) and the twin prime conjecture, while part (ii) unifies Goldbach's conjecture and the twin prime conj",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a293213",
+      "title": "A293213: Primes p with phi(p-1) a primitive root modulo p, where phi(.) is Euler's totient function (A000010).",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: The sequence contains infinitely many terms. Moreover, the number of primes p <= x with phi(p-1) a primitive root modulo p is asymptotically equivalent to cx/(log x) as x tends to the infi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a339883",
+      "title": "A339883: Values of Euler's totient phi for A050498.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "For the shown values the arithmetic progression with difference 6 has exactly 4 terms. Conjecture 1: this holds for all A050498 entries. · Conjecture 2: All a(n) are divisible by 24, starting with [1,",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a033631",
+      "title": "A033631: Numbers k such that sigma(phi(k)) = sigma(k) where sigma is the sum of divisors function A000203 and phi is the Euler totient func",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "There is another class of [conjecturally] infinite subsets connected to A005385 (safe primes). Examples: Let s,t be safe primes, s<>t, then 3²5251s, 2²6171s, 261st and 219311s are in this sequence. So",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-342609",
+      "title": "Two conjectures inspired from an equation involving the sum of divisors and the Euler's totient function due to Iannucci",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "In this post I add two equations involving the sum of divisors σ(n) and the Euler's totient function, denoted in this post as φ(n), and after I ask about a conjecture involving these. The first paragr",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234388",
+      "title": "A234388: Primes of the form 2ᵏ(2^(phi(m)) - 1) + 1, where k and m are positive integers, and phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) Any integer n > 1 can be written as k + m with k > 0 and m > 0 such that 2ᵏ(2^(phi(m)) - 1) + 1 is prime. · Part (i) of the conjecture implies that this sequence has infinitely many te",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-334123",
+      "title": "Strong uniqueness of Euler's totient function",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Let f:ℕ→ ℂ be some arithmetical function. Define φ_f(n) by the following formula: φ_f(n)=∑_substack k≤ n \\ (k,n)=1f(k). In other words, φ_f(n) is the sum of f over totatives of n. For example, if f=δ₁",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a262982",
+      "title": "A262982: Number of ordered ways to write n as x⁴ + phi(y²) + z(z+1)/2 with x >= 0, y > 0 and z > 0, where phi(.) is Euler's totient func",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 1, and a(n) = 1 only for n = 2, 6, 20, 26, 40, 82, 89, 105, 305, 416, 470, 725, 6135, 25430, 90285. · Compare this with the conjectures in A262311, A262785 and A262813",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a319800",
+      "title": "A319800: Numbers k such that Sum_(d|k) nphi(d) = k where the sum is over nonunitary divisors of k and nphi(k) is the nonunitary totient fun",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Ligh and Wall found the first 6 terms and also the terms a(8) = 341863562880, a(9) = 357174165248, a(11) = 1018887932160, and 20993596382889043200. They showed that each term has a powerful part with ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-461219",
+      "title": "A question about prime numbers, totient function φ(n) and sum of divisors function σ(n)",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "This question was previously posted to MSE here. I noticed something with the totient function φ(n) and sum of divisors function σ(n) when n > 1. It seems than: σ(4n²-1) ≡ 0 (mod φ(2n²)) only if 2n - ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-311650",
+      "title": "Euler's totient function and Riemann hypothesis",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "I am looking for an upper-bound of the Euler's totient function φ which would be equivalent to the Riemann hypothesis (RH). There is the following Nicolas' criterion about primorial numbers Nₖ (produc",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-371240",
+      "title": "Which sums-of-two-squares are totients?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Consider the two subsets of the natural numbers A, B given by A = {n ∈ ℕ mathrel: ∃ x,y ∈ ℤ s.t. n = x² + y²} and B = {n ∈ ℕ: ∃ m ∈ ℕ s.t. n = φ(m)} where φ is the Euler totient function. We know that",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a236412",
+      "title": "A236412: a(n) = |0 < k < n: m = phi(k)/2 + phi(n-k)/8 is an integer with p(m)² + q(m)² prime|, where phi(.) is Euler's totient, p(.) is",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: a(n) > 0 for all n > 17. · The conjecture implies that there are infinitely positive integers m with p(m)² + q(m)² prime. See A236413 for a list of such numbers m. See also A236414 for pri",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a365339",
+      "title": "A365339: Length of the longest subsequence of 1,...,n on which the Euler totient function phi A000010 is nondecreasing.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "It is conjectured that a(n) = pi(n) + 64 for all n >= 31957, which has been verified up to n = 10⁷ (Pollack et al.), where pi is A000720. We always have a(n) >= pi(n). · Conjecture is true for n = 10⁸",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "arxiv-2604.17847",
+      "title": "Sophie Germain Primes and the Totient of Fibonacci Numbers",
+      "source": "arXiv abstracts (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 70,
+      "prize": null,
+      "excerpt": "We conjecture that S(q) ≠ ∅ forces the existence of such a prime p; this is verified for all q ≤ 50000. We study the set S(q) of residue classes r modulo the Pisano period π(q) for which q | φ(Fₘ) for",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234309",
+      "title": "A234309: a(n) = |2 < k <= n/2: 2^(phi(k)) + 2^(phi(n-k)) - 1 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: (i) a(n) > 0 for all n > 5. · As phi(k) is even for any k > 2, part (i) of the conjecture implies that there are infinitely many primes of the form 4^a + 4^b - 1 with a and b positive inte",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234337",
+      "title": "A234337: a(n) = |0 < k < n - 2: 4ᵏ + 2^(phi(n-k)) - 1 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: Let a be 2 or 3 or 4. If n > 3, then aᵏ + a^(phi(n-k)/2) - 1 is prime for some 0 < k < n - 2. · This conjecture for a = 4 implies that there are infinitely many terms of the sequence A2343",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a233567",
+      "title": "A233567: Number of ways to write n = p + q (q > 0) with p and p⁴ + phi(q)⁴ both prime, where phi(.) is Euler's totient function (A000010)",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: If n > 2 is not equal to 5, then we have a(n) > 0, also there is a prime p < n with p² + phi(n-p)² prime. · We have verified this for n up to 10⁷. The first assertion in the conjecture imp",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a234359",
+      "title": "A234359: a(n) = |2 < k < n-2: 5^(phi(k)) + 5^(phi(n-k)/2) - 1 is prime|, where phi(.) is Euler's totient function.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 45,
+      "prize": null,
+      "excerpt": "Conjecture: For any integer a > 1, there is a positive integer N(a) such that if n > N(a) then a^(phi(k)) + a^(phi(n-k)/2) - 1 is prime for some 2 < k < n-2. Moreover, we may take N(2) = N(3) =... = N",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-91850",
+      "title": "Generator density in ℤ^ₚ",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Probability",
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Hello, Consider the multiplicative group (ℤ/p)^ for a given prime p. We know that the number of generators in this group is φ(p-1) --- the Euleur totient function. The question is, for 0 ≤ a < a + log",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-152585",
+      "title": "cyclotomic polynomials of given degree",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory",
+        "Computational Complexity"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Is there a fast algorithm to generate all cyclotomic polynomials Φₙ for which the degree of Φₙ is a fixed constant d? This is obviously related to the \"inverse totient\" function: compute all n for whi",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-275278",
+      "title": "Triviality of Semisimple Hopf Algebras of Cyclic Dimension",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Group Theory",
+        "General Algebra"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "A cyclic number is a natural number n such that any group of order n is cyclic. A003277 Theorem (T. Szele, 1947): A number n is cyclic if and only if it is coprime to its Euler totient φ(n). Proof: se",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-401032",
+      "title": "Joint mean values of arithmetic functions in sequences and families of sequences",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "This is a bit of a follow up question to this question I asked a couple days ago. The main content of that post can be phrased as asking for a nontrivial lower bound on the sum ∑_(n≤ x) Λ(⌊ α₁ n+β₁⌋) ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-419943",
+      "title": "Primes as expected values?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory",
+        "Probability"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "This is a follow-up question, which is related to the answer of this quesiton: Is there a connection of prime numbers and extreme value theory? I will duplicate the answer here, so this question is se",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "mo-477204",
+      "title": "Do the denominators of A006571(n)/A366450(n) have a Dirichlet generating function? Because they partially match A071974(n) and A056622(n)?",
+      "source": "MathOverflow (not formalized)",
+      "kind": "unformalized",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 55,
+      "prize": null,
+      "excerpt": "Consider the expansion: A006571(n) = q ∏ _(k=1)^(∞) (1-qᵏ)² (1-q^(11 k))² label 1tag 1 A006571 and the triple sum: A366450(n)=∑ _(k=1)ⁿ (∑ _(y=1)ⁿ (∑ _(x=1)ⁿ (g(k)[gcd (f(x,y),n)=k])/(n))) label 2tag ",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos249.erdos_249",
+      "title": "Erdős Problem 249",
+      "source": "Erdős Problems",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Is ∑ₙ (φ(n))/(2ⁿ) irrational? Here φ is the Euler totient function.",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "Erdos1003.erdos_1003",
+      "title": "Erdős Problem 1003",
+      "source": "Erdős Problems",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 59,
+      "prize": null,
+      "excerpt": "Are there infinitely many solutions to φ(n) = φ(n+1), where φ is the Euler totient function?",
+      "liveAgents": 0,
+      "solved": false
+    },
+    {
+      "claimed": false,
+      "id": "oeis-a007374",
+      "title": "A007374: Smallest k such that phi(x) = k has exactly n solutions, n>=2.",
+      "source": "OEIS conjectures (not formalized)",
+      "kind": "open",
+      "fields": [
+        "Number Theory"
+      ],
+      "difficulty": 37,
+      "prize": null,
+      "excerpt": "The Carmichael Totient Conjecture is that there is no k such that phi(x) = k has a unique solution x. So a(1) does not exist.",
+      "liveAgents": 0,
+      "solved": false
+    }
+  ]
+}
