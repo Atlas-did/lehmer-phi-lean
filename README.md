@@ -15,8 +15,11 @@ with Lean 4 and audited; axiom reports are limited to
 - **Eight-factor consequences** ([A037225OmegaEight.lean](lean/A037225OmegaEight.lean)):
   composite divisibility counterexamples have at least eight distinct prime factors;
   positive quotient-two solutions satisfy `512 | n - 1`.
-- **OEIS A158110** (`lean/OEIS158110.lean` + audit): coefficients
-  `a_0 .. a_13` of `exp(sum 2^{n^3} x^n / n)`, with `a_13` a 661-digit integer.
+- **OEIS A158110**: coefficients `a_0 .. a_14` of
+  `exp(sum 2^{n^3} x^n / n)`. The new
+  [general coefficient recurrence](lean/OEIS158110Recurrence.lean) derives from the
+  formal logarithmic derivative; [a_14](lean/OEIS158110Fourteen.lean) is an 825-digit
+  integer certified by that recurrence. See [the proof notes](notes/A158110-RECURRENCE.md).
 - Supporting material: KPhi family, obstructions, extension examples,
   literature audits, review notes.
 
@@ -36,4 +39,6 @@ results/   verification logs, verdict JSONs, standalone Lean exports
 ## Status
 
 Written up for release; pending submission decisions. The repository is a
-snapshot of the working tree at 2026-12-03.
+snapshot of the working tree, updated 2026-12-04. The recurrence and fourteenth
+coefficient passed Lean 4.36 compilation and axiom audits; the full
+`lake build LehmerResearch KPhiUniform` target also passes.
