@@ -1,0 +1,12 @@
+name = "lehmer_small_omega"
+version = "0.2.0"
+defaultTargets = ["LehmerFamily"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LehmerFamily"
+roots = ["Lehmer2", "Lehmer3", "Lehmer4", "Lehmer5", "Structure", "KPhi", "LehmerSmallOmega", "KPhiSmallOmega", "LehmerObstructions", "OmegaSeven"]

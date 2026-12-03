@@ -5,6 +5,20 @@ of `k * phi(n) = n - 1`. The full conjecture remains open. Every theorem below w
 with Lean 4 and audited; axiom reports are limited to
 `propext`, `Classical.choice`, `Quot.sound`.
 
+## Public work overview
+
+The current research sources, verification records and earlier experiment files
+are public. [Archive manifest and scope](archive/README.md) maps the remaining
+research notes, historical release package, arithmetic witnesses and Lean probes.
+Experiments are preserved as process records and are distinct from verified results.
+
+- [54 platform step proofs](https://github.com/Atlas-did/open-math-pending-proofs)
+- [Complete finite mo-181683 proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof)
+- [Earlier paper and proof branches](https://github.com/Atlas-did/lean-lehmer-notes)
+
+The owner is publishing personal research now and deferring official platform
+submission until later. No platform acceptance is claimed.
+
 ## Key results
 
 - **omega >= 8** (`lean/OmegaEight.lean`): if `k * n.totient = n - 1` with
@@ -29,6 +43,7 @@ with Lean 4 and audited; axiom reports are limited to
 lean/      Lake project sources (Lean 4.36.0, Mathlib v4.36.0) and audits
 notes/     research log, summaries, platform scouting, scripts
 results/   verification logs, verdict JSONs, standalone Lean exports
+archive/   historical releases, remaining notes, witnesses and unverified experiments
 ```
 
 ## Pull requests

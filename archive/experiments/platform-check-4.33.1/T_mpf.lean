@@ -1,0 +1,14 @@
+import Mathlib
+#check @Nat.maxPrimeFac_mul
+#check @Nat.maxPrimeFac_pow
+#check @Nat.maxPrimeFac_le
+#check @Nat.le_maxPrimeFac
+#check @Nat.maxPrimeFac_eq
+#check @Nat.prime_maxPrimeFac
+#check @Nat.maxPrimeFac_dvd
+#check @Nat.maxPrimeFac_pos
+#check @Nat.maxPrimeFac_mono
+#check @Nat.maxPrimeFac_eq_of_dvd
+#check @Nat.maxPrimeFac_eq_of_dvd'
+#check @Nat.maxPrimeFac_eq_iff
+#check @Nat.maxPrimeFac_div

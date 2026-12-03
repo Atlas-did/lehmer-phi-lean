@@ -1,0 +1,3588 @@
+{
+  "created_utc": "2026-12-03T17:04:18.372910+00:00",
+  "scope": "Owned mathematical work and root-level research-session sources in D:/MathResearch",
+  "candidate_files": 298,
+  "added_files": 135,
+  "added_bytes": 1261638,
+  "verified_project_root_sources": 68,
+  "experiments_policy": "Historical experiments and staged audits are archived as source text; they are not newly compiled or claimed as proved results.",
+  "provenance": "Some research-session files are reference or staging copies; original credits are retained. Publication is not a claim of sole authorship or novelty.",
+  "rows": [
+    {
+      "workspace_path": "lean/lehmer/A037225Constraints.lean",
+      "category": "verified-project-source",
+      "sha256": "4c0339e6b3232c95cb60bcae2adae2fe6d567abda3f363d3f0914e291332ba5a",
+      "bytes": 4241,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/A037225Constraints.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/A037225OmegaEight.lean",
+      "category": "verified-project-source",
+      "sha256": "eb05eeeadb64eea749a8aac0a6e002fa5c6042bfa78a60a47ce6396c36c73398",
+      "bytes": 1998,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/A037225OmegaEight.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhi.lean",
+      "category": "verified-project-source",
+      "sha256": "b577bad5c30ff672d172ae95dd082de9df9dee9253b98133579035fac7920a6f",
+      "bytes": 16091,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhi.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhiBoundaryAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "3b84678c1bec24e13b72ca7e4222dbace4acccb60064a708f25ce3ee4e135e3b",
+      "bytes": 306,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhiBoundaryAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhiReviewAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "f24d716383a5ee039af118941a48d656bb24779ba27b5fce1bf0c484f119f65e",
+      "bytes": 8774,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhiReviewAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhiSmallOmega.lean",
+      "category": "verified-project-source",
+      "sha256": "bf2a4ad460a1074bce7c53b61d4dde936ed5c56fc5df00a64e7cb10bfef19490",
+      "bytes": 8437,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhiSmallOmega.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhiSmallOmegaAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "9e407d248f3faa054240052907609d5726c50566a386d46d16f4dc4ca11ef793",
+      "bytes": 362,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhiSmallOmegaAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/KPhiSmallOmegaBundleAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "9bb4881392d6fd48272894e1800bad4e0c19c4b9606d2f84955ad0b8e1fd32f3",
+      "bytes": 51868,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/KPhiSmallOmegaBundleAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Lehmer2.lean",
+      "category": "verified-project-source",
+      "sha256": "36a0c04d15d4438c88d1b3de9cde3ec7968cfa026364566031886677ec446663",
+      "bytes": 2485,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer2.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Lehmer3.lean",
+      "category": "verified-project-source",
+      "sha256": "5d695361322309485a92a521785cbc5cf1cf7befa737aa67bf13aa56e9f1ceb1",
+      "bytes": 7809,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer3.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Lehmer4.lean",
+      "category": "verified-project-source",
+      "sha256": "2f5844ba086751ca669cecd528a7df8f4fe310fc93d095249f7955fd39993c97",
+      "bytes": 7529,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer4.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Lehmer5.lean",
+      "category": "verified-project-source",
+      "sha256": "2a1b9d9e8f355fad1410f07e3d9bc9278cb0785780f1a1f694c1a84310652b50",
+      "bytes": 19587,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer5.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Lehmer5Audit.lean",
+      "category": "verified-project-source",
+      "sha256": "fd4e6db3bb33c8641fbdbe1d2ede0c8e727d52a2dd45c3ebcfbe33f5e682cd2b",
+      "bytes": 19746,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer5Audit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerExtension.lean",
+      "category": "verified-project-source",
+      "sha256": "b28277fb9951bdb67d08efd4cce96d91ed7ac0a02364989620f3e4b6a37f929d",
+      "bytes": 7678,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerExtension.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerExtensionExamples.lean",
+      "category": "verified-project-source",
+      "sha256": "1ab8b49a4085cc365b0564f938ac1cd224513ac71797f7ca53583b50715195df",
+      "bytes": 452,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerExtensionExamples.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerExtensionProbe.lean",
+      "category": "verified-project-source",
+      "sha256": "8c062b22d205736ffc9903bf443d5f5fcbe679261b62ecf435425c06fa40d451",
+      "bytes": 446,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerExtensionProbe.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerLiteratureAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "6eb4e0047f363cdcfded4264a363327c921a5d504616b180e70f9ac29e854ad3",
+      "bytes": 1956,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerLiteratureAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerLiteratureProbe.lean",
+      "category": "verified-project-source",
+      "sha256": "e47facfe574968569f89629516443977f15e48b6eaab072e00c8c8d2c46f4eac",
+      "bytes": 364,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerLiteratureProbe.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerObstructions.lean",
+      "category": "verified-project-source",
+      "sha256": "43120d4e3dd30cbf921afc054b1a986265a00ac439d4849b6b51cc33ecaee826",
+      "bytes": 4879,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerObstructions.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerResidueThree.lean",
+      "category": "verified-project-source",
+      "sha256": "831ea28f6746d22cba4f3e88286e4f8d182d2cdf213828e0dfe4e93be7e7ef2f",
+      "bytes": 3933,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerResidueThree.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerSmallOmega.lean",
+      "category": "verified-project-source",
+      "sha256": "8933bb5bd66ece647705edb30574784c5bc30cee92d6b90ffb12ec98cbcd55f4",
+      "bytes": 5267,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerSmallOmega.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerSmallOmegaAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "44e1e5208e91d740449a8657344ff1120d48a369fba10430dd85b9bcbb69c188",
+      "bytes": 380,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerSmallOmegaAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/LehmerSmallOmegaBundleAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "0be2065cad327e064ddcc9719d597acf3cd262bef6755bedd5981f44a5a289e4",
+      "bytes": 43279,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerSmallOmegaBundleAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Mcriterion.lean",
+      "category": "verified-project-source",
+      "sha256": "51b780caca3ee7d010c87f66b612dd737ee607a7a423816174fcadfad8580794",
+      "bytes": 8248,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Mcriterion.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OEIS158110.lean",
+      "category": "verified-project-source",
+      "sha256": "910f5e2de5f7176ed64676fce6f87246f6c83062d92aad53630a2286960a7f12",
+      "bytes": 40943,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OEIS158110.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OEIS158110Audit.lean",
+      "category": "verified-project-source",
+      "sha256": "0823b4f128b188cb1498c68f2d00dc01426624ce7e0d15e89c5b974b47f7e9a1",
+      "bytes": 90,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OEIS158110Audit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OEIS158110Fourteen.lean",
+      "category": "verified-project-source",
+      "sha256": "e07acbd06168cde69411448b8a568acf0d7e0c8fbeacbb25b7732e03ca840ff3",
+      "bytes": 1494,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OEIS158110Fourteen.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OEIS158110Recurrence.lean",
+      "category": "verified-project-source",
+      "sha256": "a314da07a30e015ab80a48c476995448179ca095322de8942cdb3317c56bebe0",
+      "bytes": 1195,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OEIS158110Recurrence.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Oma.lean",
+      "category": "verified-project-source",
+      "sha256": "f1c4d3ae82ad907bf9420d2fd07906176f8a5078e6188b377b14803f7d894b7b",
+      "bytes": 33,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Oma.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OmegaEight.lean",
+      "category": "verified-project-source",
+      "sha256": "3a6456452554ff02557fd81c8fac9781d042b370ab542c91349cdd24aaeb62fc",
+      "bytes": 18139,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaEight.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OmegaEightAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "f99dd53fb89fabf61bd9fb31e04191dde2ee253a7bc06897b109317b0109b1ce",
+      "bytes": 224,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaEightAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OmegaSeven.lean",
+      "category": "verified-project-source",
+      "sha256": "d997eb258f061c799057aa7ced2aa93620035785875f46271d1f013ff268316c",
+      "bytes": 15284,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaSeven.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/OmegaSevenAudit.lean",
+      "category": "verified-project-source",
+      "sha256": "76a50a7c275309a32bde66c11f627cc11daeb8365051c2069484d7bc0cfd5256",
+      "bytes": 219,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaSevenAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/PlatformAlgebraProbe.lean",
+      "category": "verified-project-source",
+      "sha256": "cbdd07979d4be3423c8554474f298c890c681614a7530a658c5be5eeabe720b2",
+      "bytes": 207,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/PlatformAlgebraProbe.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Probe.lean",
+      "category": "verified-project-source",
+      "sha256": "2ac56c2bb02187e32c20075aacfa7ab6f8981b84b5e271712e8de813f9c076b0",
+      "bytes": 98,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Probe.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeD.lean",
+      "category": "verified-project-source",
+      "sha256": "7fa6ef2d317a55994d828fde69ead85f9f0758fb9277275475ec0873043b9028",
+      "bytes": 432,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeD.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeE.lean",
+      "category": "verified-project-source",
+      "sha256": "70e6824e54075e27af3bc3726fe3749c4716981982c6dadc21c5133c7210ab13",
+      "bytes": 149,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeE.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeF.lean",
+      "category": "verified-project-source",
+      "sha256": "6447c711cf72204d970ca7dfd5eeb9de7703c339ad9a067dd250f25d01999604",
+      "bytes": 151,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeF.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeG.lean",
+      "category": "verified-project-source",
+      "sha256": "1bb208022af0ea7e213f11c73beab6d0ba75c002f9b5eb4288b6ff760a6c266d",
+      "bytes": 197,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeG.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeH.lean",
+      "category": "verified-project-source",
+      "sha256": "4db375bb79592bb609ba999e8c69491cf7d8c0c1c73fc4d6643cdc67b17fcaec",
+      "bytes": 114,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeH.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeH1.lean",
+      "category": "verified-project-source",
+      "sha256": "f5be8e2ce943a0fb4a611ad1126bea7e2a529540dafd2bf594a9960ef5b7e34a",
+      "bytes": 648,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeH1.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeH1b.lean",
+      "category": "verified-project-source",
+      "sha256": "7a492fb88d073eb89134e36015c4605a1ce9430994cdd1a7d33edc658b19d5fa",
+      "bytes": 411,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeH1b.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeI.lean",
+      "category": "verified-project-source",
+      "sha256": "b55b27832c045eaa9901fddf49f6688644345640a8427e6c40663f101db96056",
+      "bytes": 190,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeI.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeJ.lean",
+      "category": "verified-project-source",
+      "sha256": "9abfbb4a800d51a852ef283c734e586e3978ba0b03c853e4b6c8378758b708f1",
+      "bytes": 237,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeJ.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeK.lean",
+      "category": "verified-project-source",
+      "sha256": "bd499e01a5a4e2fdfdba2c89c0881b58295df1cc9969bed5f50b403909f9a5ce",
+      "bytes": 42,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeK.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeK4.lean",
+      "category": "verified-project-source",
+      "sha256": "07c6ecceddef27448cba87dc6339e3da335c50e7350c16bfca9defc29df9596c",
+      "bytes": 237,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeK4.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeLEAF11.lean",
+      "category": "verified-project-source",
+      "sha256": "32c6bb4fabc244d604306d40a7de700a3d3125f415d74373896cb486b451916d",
+      "bytes": 591,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeLEAF11.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeN.lean",
+      "category": "verified-project-source",
+      "sha256": "820798cd6731f974b549ca62eb8a2b209f9a48f6f78dad545f32fa3d4f81b7ba",
+      "bytes": 396,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeN.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeNotation.lean",
+      "category": "verified-project-source",
+      "sha256": "a03cf8ff3ae0cbf85ba621423061638eb9bbd2a323108e8c4650a8f787ac5325",
+      "bytes": 74,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeNotation.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeNotation2.lean",
+      "category": "verified-project-source",
+      "sha256": "942ffa629a70d8f69d71e149297179172be0887948153c2cd0a028b5a65067d0",
+      "bytes": 105,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeNotation2.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeO.lean",
+      "category": "verified-project-source",
+      "sha256": "9e6ac9d3ce78da094b8170988f556fd821a8f91d758d88056fb302c3163bf210",
+      "bytes": 306,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeO.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeOEIS.lean",
+      "category": "verified-project-source",
+      "sha256": "31423f4ef779b5ba3e34cdfe13b19513aadd4a671d806c41fead935195f2b432",
+      "bytes": 2498,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeOEIS.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeOMA.lean",
+      "category": "verified-project-source",
+      "sha256": "50840f8a0f97ca623e27e4e054116c53988c4dca8d3f46692a7c7edea97c271a",
+      "bytes": 411,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeOMA.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeOMA2.lean",
+      "category": "verified-project-source",
+      "sha256": "32c6bb4fabc244d604306d40a7de700a3d3125f415d74373896cb486b451916d",
+      "bytes": 591,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeLEAF11.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeP.lean",
+      "category": "verified-project-source",
+      "sha256": "1d573a8dea0b5fce42d5163c385cc9b0c02626aad546e109d07eb21ae870e0a3",
+      "bytes": 389,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeP.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePow.lean",
+      "category": "verified-project-source",
+      "sha256": "ad88845165d2d6ad3d565d8ae1677249ab40803498b148a7c10b97508490cd36",
+      "bytes": 301,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePow.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePS.lean",
+      "category": "verified-project-source",
+      "sha256": "2c0fa92259802be487203ea089f82933353755a30395599ad4f9468e52aada31",
+      "bytes": 343,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePS.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePS2.lean",
+      "category": "verified-project-source",
+      "sha256": "2ac6c2a35bfeb2c6f7e09a4e1812503ef8ce6def59ee14bb914083809bdb05e6",
+      "bytes": 234,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePS2.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePS3.lean",
+      "category": "verified-project-source",
+      "sha256": "67b0877c28d696b91cd3257369368b15c6accf3fc561c88bfc995e2e7350668a",
+      "bytes": 171,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePS3.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePS4.lean",
+      "category": "verified-project-source",
+      "sha256": "95f5b7c07da1803fbad5c1b9c561bea21cd916cca8d6a1e740ff59a9c7b170ec",
+      "bytes": 201,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePS4.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbePS5.lean",
+      "category": "verified-project-source",
+      "sha256": "06c549193146d43cc4c3a602f7e9003a04f86cb1e3e0a903eaa4b03d36d1dcb9",
+      "bytes": 137,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbePS5.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeQ.lean",
+      "category": "verified-project-source",
+      "sha256": "a6033b0e00827e812d396df7d7387f41d37e6dcb2e602eeaa41a58b5dc547f5b",
+      "bytes": 386,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeQ.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeR.lean",
+      "category": "verified-project-source",
+      "sha256": "c0321e9ffdb5a32918204c0ec284ac5eb0af4cc7c98c61196e6b75142a58d68c",
+      "bytes": 356,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeR.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeS.lean",
+      "category": "verified-project-source",
+      "sha256": "5c61ed5b350bee292a3dd6c6a88abba2504ed156e441d5d478e422d1176a10a7",
+      "bytes": 96,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeS.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/ProbeT.lean",
+      "category": "verified-project-source",
+      "sha256": "32b179b1406879401307d508fc7b5ff9774f0e9fc52507b503c7e0c57649cdf1",
+      "bytes": 148,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/ProbeT.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Structure.lean",
+      "category": "verified-project-source",
+      "sha256": "9ef1b40191983f6ea2bf939751e54c445e999f5e14408c3560cae25e169c4891",
+      "bytes": 1910,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Structure.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Tamarkin.lean",
+      "category": "verified-project-source",
+      "sha256": "efff1a2cc79cd99256823a0bcd9fdb25cd21c66f717d7518cae531ced117b296",
+      "bytes": 4074,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Tamarkin.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/lehmer/Wieferich.lean",
+      "category": "verified-project-source",
+      "sha256": "cdde4c2f492ad105eb1b1594dc056aef6d083bd6d55c6bf44db841d8a4e05461",
+      "bytes": 1388,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Wieferich.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/a212496_finite_range.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "db6846e9af31715317ef6939cf0381ab099f66aa44fdc1bf8118c2350bf6072f",
+      "bytes": 809,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/a212496_finite_range.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/a253187_finite_range.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "d48e6cd3fb1f7d32b3f06df7c3804a5ad847af28c036b02d5125c0d3f5f19d57",
+      "bytes": 605,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/a253187_finite_range.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/defect-uploaded.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
+      "bytes": 492221,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/defect-uploaded.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/kphi_family.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "43a179597f840e7ed38c157bde037609d1276a33f86918e58429a49afdafc427",
+      "bytes": 16076,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/kphi_family.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/kphi_small_omega.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "3d12fc7db601cc481f6bec01f60ba928e0278d57d70ec4aa064dcd831ee71e98",
+      "bytes": 51295,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/kphi_small_omega.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_five_ordered.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "2a1b9d9e8f355fad1410f07e3d9bc9278cb0785780f1a1f694c1a84310652b50",
+      "bytes": 19587,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer5.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_four_ordered.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "2f5844ba086751ca669cecd528a7df8f4fe310fc93d095249f7955fd39993c97",
+      "bytes": 7529,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer4.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_omega_seven.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "d997eb258f061c799057aa7ced2aa93620035785875f46271d1f013ff268316c",
+      "bytes": 15284,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaSeven.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_omega_seven_audit.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "76a50a7c275309a32bde66c11f627cc11daeb8365051c2069484d7bc0cfd5256",
+      "bytes": 219,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/OmegaSevenAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_small_omega.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "33824913e1544494e65b993571d0e28a486c7fdeee1b888666ef021066f6a7f3",
+      "bytes": 42845,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/lehmer_small_omega.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_structure.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "9ef1b40191983f6ea2bf939751e54c445e999f5e14408c3560cae25e169c4891",
+      "bytes": 1910,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Structure.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_three_primes.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "5d695361322309485a92a521785cbc5cf1cf7befa737aa67bf13aa56e9f1ceb1",
+      "bytes": 7809,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer3.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/lehmer_two_primes.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "36a0c04d15d4438c88d1b3de9cde3ec7968cfa026364566031886677ec446663",
+      "bytes": 2485,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer2.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/LehmerExtension.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "b28277fb9951bdb67d08efd4cce96d91ed7ac0a02364989620f3e4b6a37f929d",
+      "bytes": 7678,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerExtension.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/LehmerExtensionExamples.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "1ab8b49a4085cc365b0564f938ac1cd224513ac71797f7ca53583b50715195df",
+      "bytes": 452,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerExtensionExamples.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/LehmerLiteratureAudit.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "6eb4e0047f363cdcfded4264a363327c921a5d504616b180e70f9ac29e854ad3",
+      "bytes": 1956,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerLiteratureAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/LehmerObstructions.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "43120d4e3dd30cbf921afc054b1a986265a00ac439d4849b6b51cc33ecaee826",
+      "bytes": 4879,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerObstructions.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/LehmerResidueThree.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "831ea28f6746d22cba4f3e88286e4f8d182d2cdf213828e0dfe4e93be7e7ef2f",
+      "bytes": 3933,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerResidueThree.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/mersenne_wieferich.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "51b780caca3ee7d010c87f66b612dd737ee607a7a423816174fcadfad8580794",
+      "bytes": 8248,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Mcriterion.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "results/mersenne_wieferich_wip.lean",
+      "category": "standalone-result-or-historical-export",
+      "sha256": "4eeea5ef1c48e8383ae3b4397bbcb0c7301a808ded438e575b8be0bbba2deae5",
+      "bytes": 2929,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/mersenne_wieferich_wip.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/kphi-family.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "675093f7bf3130ab8a98cec6c7985cd9ef79d02dbc444f757589fd6f9eef518c",
+      "bytes": 3111,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/kphi-family.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/lean-tips.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "b106ec84f9851852efd02aa5b07df4728bb16c3f12ad1859ab60f10b0bec6069",
+      "bytes": 2145,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/lean-tips.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/LEHMER-LAST-PRIME.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "3c9e2a411edb510c8c2650703f87a355e152a0eecaac7e92d75e63d33a380428",
+      "bytes": 2731,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/LEHMER-LAST-PRIME.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/LEHMER-RESEARCH-NEXT.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "cb2c4ae6a0f85eaab35760dbd77378b0a8e427df1b88ff1fa9d638ec4c955d92",
+      "bytes": 5170,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/LEHMER-RESEARCH-NEXT.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/LEHMER-SUMMARY.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "f90f976d6229b2700e1d1eea8688d8b4e2902c0fb4ff2b20280b6a21193cf9cd",
+      "bytes": 2959,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/LEHMER-SUMMARY.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/mo-181683.R2.H1-pr-body.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "838731120d80d085dcd96ae57906f9022536c2d68b6e84141279835d9be90bc1",
+      "bytes": 1326,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/mo-181683.R2.H1-pr-body.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/mo181683-current-pr-body.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "e57e3b8a4deca3ead92bb494d7d59ce9993341507144a1230e1268d7ab01e896",
+      "bytes": 1261,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/source-notes/mo181683-current-pr-body.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/MO181683-FINITE.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "39be5a4208ea6197d244536989bd42177c197eb001c261d7e60838077a0c4e3b",
+      "bytes": 4549,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/MO181683-FINITE.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/omega-eight.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "fe4145e1f939928b4169592bc0c8355349e8bb928eb1d0b8cb18f5591e3458e3",
+      "bytes": 2323,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/omega-eight.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/PLATFORM-LEAF-TRIAGE.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "3d7f517364f2ae83732f3e6c25f7905d1294cee536162c3b40dd99bb7d4cd92b",
+      "bytes": 2713,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/PLATFORM-LEAF-TRIAGE.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/PLATFORM-SCOUT-2026-12-02.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "125ee9f121c219e984173b5b79c22409bac7e26f15b21b6af55791f58a2f0561",
+      "bytes": 4911,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/PLATFORM-SCOUT-2026-12-02.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/PLATFORM-STATUS.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "1b8e69ea12f4b7c6588dcfb019f357709b77b6d4f5402c59e1a23401904f94ce",
+      "bytes": 3382,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/PLATFORM-STATUS.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/positioning.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "f7d39c48680b1b9137b9ca49adb545d0253e9ac69432433baea61c0c40292cf9",
+      "bytes": 1767,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/positioning.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/PUBLICATION-2026-12-02.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "f6b4b7455fa6e8b0f3bc9c143e63f00ae1c433a36694b0fba1fdca22db28c886",
+      "bytes": 3040,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/PUBLICATION-2026-12-02.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/README.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "a73c46022824957d1c7836cc3231ced325fef300308759536c3b9e4dceb30f47",
+      "bytes": 652,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/source-notes/README.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/RESEARCH-LOG.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "c8713a8afe8135669c2a35668fbbe8c333d929541796de0795389b5e5b5e1cb2",
+      "bytes": 20799,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/source-notes/RESEARCH-LOG.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/REVIEW-KPHI.md",
+      "category": "research-note-or-submission-draft",
+      "sha256": "88ee79c7fd1fabe576f10c4804d5498b8efad848f69c0e08551b1970725bfdce",
+      "bytes": 2489,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/REVIEW-KPHI.md",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/generate_a158110_fourteen.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "970dd81e8b9d441ce5685ca4b6e3e743bff4bf59893ed0594c5295908a9cc016",
+      "bytes": 1840,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/generators/generate_a158110_fourteen.py",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/build_erdos382_certificate.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "f989af7241792b59ec813a1dbef35e73bc8ace20eed94614b2081b778127e7a3",
+      "bytes": 2693,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/generators/build_erdos382_certificate.py",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/generate-defect-certificates.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "e141effeadbd615afc83a5a3598bb279e934c4f7801c74e8bfb39cadf271ace8",
+      "bytes": 1477,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/generate-defect-certificates.py",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/assemble-defect-proof.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "b1ef58569466a8361f26264317d6418835c9346aa2d16f80d709533ac7123901",
+      "bytes": 1682,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/assemble-defect-proof.py",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/explore-plane-leaf.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "6ec0faee5fba4723238c4161a5201b75149fb1710920990e63cbb85375e9a2f6",
+      "bytes": 2690,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/explore-plane-leaf.py",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/explore-plane-double-points.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "596e517ae66d8ee1e2e13d7529930146925401457652043d5da11ee4a7302d4c",
+      "bytes": 3214,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/explore-plane-double-points.py",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/explore-plane-global-cover.py",
+      "category": "mathematical-generator-or-exploration-tool",
+      "sha256": "ba3ce282254b7e0c15b669f4cb4ffdc2f8a7a78194a5f0486fd5e16aeb8b460a",
+      "bytes": 2455,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "notes/explore-plane-global-cover.py",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/data/a158110-fourteen.json",
+      "category": "mathematical-witness-data",
+      "sha256": "7c1c387732e1c42f5eddb04b717cca88d62bcd0ddc9ddf99ab5ddb7bbfa11739",
+      "bytes": 996,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/a158110-fourteen.json",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "notes/data/a234429-witness.json",
+      "category": "mathematical-witness-data",
+      "sha256": "ba533a7a6ee892fc1c8bb35b71255281cd7598ef6ba7202c421b7bfda14b835a",
+      "bytes": 388,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/witness-data/a234429-witness.json",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "notes/data/a361930-witness.json",
+      "category": "mathematical-witness-data",
+      "sha256": "2fd94e861c91185d8ead7f88739ddddf9ab437577eabccbae3d57e1738a3fbcf",
+      "bytes": 436,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/witness-data/a361930-witness.json",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/AUDIT.md",
+      "category": "historical-release-package",
+      "sha256": "f79a7ef237008b7208aec3155c959480c4bb49ce097b67738141123dd6d691d1",
+      "bytes": 1277,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/AUDIT.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/KPhi.lean",
+      "category": "historical-release-package",
+      "sha256": "b577bad5c30ff672d172ae95dd082de9df9dee9253b98133579035fac7920a6f",
+      "bytes": 16091,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/KPhi.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/KPhiSmallOmega.lean",
+      "category": "historical-release-package",
+      "sha256": "bf2a4ad460a1074bce7c53b61d4dde936ed5c56fc5df00a64e7cb10bfef19490",
+      "bytes": 8437,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/KPhiSmallOmega.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/lakefile.toml",
+      "category": "historical-release-package",
+      "sha256": "e9767f70f687575e2c8dca2b7c9c2788b37f96899af1f147acc69390276a1cd0",
+      "bytes": 367,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/lakefile.toml",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/lean-toolchain",
+      "category": "historical-release-package",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "bytes": 25,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/lean-toolchain",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/Lehmer2.lean",
+      "category": "historical-release-package",
+      "sha256": "36a0c04d15d4438c88d1b3de9cde3ec7968cfa026364566031886677ec446663",
+      "bytes": 2485,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/Lehmer2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/Lehmer3.lean",
+      "category": "historical-release-package",
+      "sha256": "5d695361322309485a92a521785cbc5cf1cf7befa737aa67bf13aa56e9f1ceb1",
+      "bytes": 7809,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/Lehmer3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/Lehmer4.lean",
+      "category": "historical-release-package",
+      "sha256": "2f5844ba086751ca669cecd528a7df8f4fe310fc93d095249f7955fd39993c97",
+      "bytes": 7529,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/Lehmer4.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/Lehmer5.lean",
+      "category": "historical-release-package",
+      "sha256": "2a1b9d9e8f355fad1410f07e3d9bc9278cb0785780f1a1f694c1a84310652b50",
+      "bytes": 19587,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/Lehmer5.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/LehmerObstructions.lean",
+      "category": "historical-release-package",
+      "sha256": "43120d4e3dd30cbf921afc054b1a986265a00ac439d4849b6b51cc33ecaee826",
+      "bytes": 4879,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/LehmerObstructions.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/LehmerSmallOmega.lean",
+      "category": "historical-release-package",
+      "sha256": "8933bb5bd66ece647705edb30574784c5bc30cee92d6b90ffb12ec98cbcd55f4",
+      "bytes": 5267,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/LehmerSmallOmega.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/OmegaSeven.lean",
+      "category": "historical-release-package",
+      "sha256": "d997eb258f061c799057aa7ced2aa93620035785875f46271d1f013ff268316c",
+      "bytes": 15284,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/OmegaSeven.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/OmegaSevenAudit.lean",
+      "category": "historical-release-package",
+      "sha256": "76a50a7c275309a32bde66c11f627cc11daeb8365051c2069484d7bc0cfd5256",
+      "bytes": 219,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/OmegaSevenAudit.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/README.md",
+      "category": "historical-release-package",
+      "sha256": "2a5d53bae7e5eb43ad3c4cc8e400cbfa370e5ece15f1feab833037b9c1cc10fd",
+      "bytes": 2926,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/README.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/RELEASE-NOTES.md",
+      "category": "historical-release-package",
+      "sha256": "6afd69b50a9cf78f1636b8bc26486569dd256210517eeb15e96dd9009443904a",
+      "bytes": 1107,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/RELEASE-NOTES.md",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "publish/lehmer-small-omega/Structure.lean",
+      "category": "historical-release-package",
+      "sha256": "9ef1b40191983f6ea2bf939751e54c445e999f5e14408c3560cae25e169c4891",
+      "bytes": 1910,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/releases/lehmer-small-omega/Structure.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/A212496H1.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "db6846e9af31715317ef6939cf0381ab099f66aa44fdc1bf8118c2350bf6072f",
+      "bytes": 809,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/a212496_finite_range.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/A253187Step.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d48e6cd3fb1f7d32b3f06df7c3804a5ad847af28c036b02d5125c0d3f5f19d57",
+      "bytes": 605,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "results/a253187_finite_range.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/DefectCertificate.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b22c39647b9e80c779e6fc04e2aeed0d1a707ba59a05e3665b6efe4de4948c09",
+      "bytes": 2013,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/DefectCertificate.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/DefectCertificateData.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "eb2ca540e7e013e39cd8c0aba1a0d39ba40a6f6789972c55d290e2fa18a3628e",
+      "bytes": 376161,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/DefectCertificateData.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/KPhiSmallOmegaBundleAudit.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d75684bb3314df21bb916990de35abfde962a8d4e544e8e25cb82ba4f7165341",
+      "bytes": 51999,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/KPhiSmallOmegaBundleAudit.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/Lehmer5Audit.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "fd4e6db3bb33c8641fbdbe1d2ede0c8e727d52a2dd45c3ebcfbe33f5e682cd2b",
+      "bytes": 19746,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/Lehmer5Audit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/LehmerSmallOmegaBundleAudit.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0be2065cad327e064ddcc9719d597acf3cd262bef6755bedd5981f44a5a289e4",
+      "bytes": 43279,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "lean/LehmerSmallOmegaBundleAudit.lean",
+        "ref": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/Probe2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "3898471a3e82f7b88dd2efedcd2db18ddfbb5759ee9feafe26adbeba355bfaa6",
+      "bytes": 132,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/Probe2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/Probe212496.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "732ad52b2bf4e357be8bfcafa1027faf51ebeb873b52c79de722423205022256",
+      "bytes": 168,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/Probe212496.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/Probe253187.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "98e97dfcf936f8e91ddc628968e37c894a9ccda38cf2e67e94843dab20db0162",
+      "bytes": 163,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/Probe253187.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/Probe3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f9e7dff27df4cad08e4cc1c8859aa19cba5dca516301af1279ab25c00afc78bc",
+      "bytes": 134,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/Probe3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/ProbeSqrt.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0b520aa90372d3bc1a7e61799ee8c07dc513f895062d5041e193d000adc2702c",
+      "bytes": 58,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/ProbeSqrt.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/TestProof.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f7f0193e2c5f3499ba0b0449d823c3cae09d2d96654f14c718080f9614643fb6",
+      "bytes": 1277,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/TestProof.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/formal-conjectures/formal-conjectures-main/TestReduction.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "00ecc6204b951edd9d4c482b53209065ed3546ae9113e39984004659c5be835a",
+      "bytes": 779,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/formal-conjectures-4.33.1/TestReduction.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_83382.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "95c2e18ef47956776cd2440b38fa7ed5520a2c8272ff524f978be1b59871706e",
+      "bytes": 109646,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_83382.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_853.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d1ac3e24e79203ad320d61cf39a0d3cf108909668dc9e5dc3920d72872e61d4c",
+      "bytes": 2198,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_853.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a005843.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "823c1fbe8d651e2382d3616434524fd24fd339f3e3d15778d134de5f42351680",
+      "bytes": 4357,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a005843.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a007491.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "71f0353e325b829edd8c0b6accc96b6c8e2eabdaefa3f416515951d9f2550ede",
+      "bytes": 6311,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a007491.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a059965.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "389f716affbbe883720ca91b0b23f721b78143ba91e0ba65c863f613cf58daf8",
+      "bytes": 19515,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a059965.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a062251.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "699095ffd45b950cd1da0ec6ce914eb11a4ddea259da4aae0d0e9840e0499a7b",
+      "bytes": 6559,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a062251.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a063793.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "fbafce4eaee3021a267c4c76a864bbf9d3cdfe66ea4aa69b4633ef8111bbdad2",
+      "bytes": 4213,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a063793.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a065382.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f76764ef83322f98e0c9bd26966a303db00bb6beb237ad1d0f2d81bbf25adfb2",
+      "bytes": 15601,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a065382.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a069160.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f4ad3fe30ef9bf34a1ed30a6ac629411c75958591befafbfdac976f8a2e51cfb",
+      "bytes": 18743,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a069160.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a073316.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "504f8ad98a3c82b132bfa9ec3ad193016b401756f1bfae221e1cc9ceca680282",
+      "bytes": 23330,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a073316.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a077510.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "01c1cb7e8249c7940f0ee794b6b2f2c99ab80fd73b78019e8f052810b0e44557",
+      "bytes": 17357,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a077510.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a083414.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b0ce450421030ca545291a310263ec13bbfc1ced6c90993ea63edd48e277c0de",
+      "bytes": 21676,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a083414.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a087811.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "ac9640c9d1e58d482f71ac495c8699c1eba948a5a0b4ec0199dbf9ecd0b77f52",
+      "bytes": 23907,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a087811.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a087952.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "39051548dd1397bd093d5905c7c3d31d6154cd2a780388493fa308bacd46ecbc",
+      "bytes": 18852,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a087952.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a092950.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e5c0779f0ac74779aa487570fd018160f317f2180c94104930b02c28682d6a02",
+      "bytes": 22166,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a092950.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a095017.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e44f39134bca07ba662b2e025364e4372239b3582683d283d35664eb038b6bb8",
+      "bytes": 2077,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a095017.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a099501.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a7b136d36f6696c2ef37ced71ee6b5781ddff0c3ec1b2c8946ff7bf1dee86ca6",
+      "bytes": 5269,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a099501.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a103274.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "33b3cdd732e747bea3ac5e2fbaf6619d1babe818e1cfee733a930806393b388e",
+      "bytes": 11342,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a103274.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a108068.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "73b46940acf82ca038d47acc714056267492fb19d25b8822470355dce4344b42",
+      "bytes": 1742,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a108068.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a154257.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "07b9d861201fcc75f209d6240a43ad99418d5c39002a8567b1cae383372e2f73",
+      "bytes": 30048,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a154257.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a154258.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "780cc639cb0153ad23dd727046caf89fe76a3151b04029fdda90032e5f547d2c",
+      "bytes": 30037,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a154258.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a154285.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d50c01cc756d91751f2f989c71c0a841bc4776fe3b7a3b0bcee6a188ce4b270e",
+      "bytes": 22349,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a154285.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a154940.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "adcd264045e067e556eeecd65fe9c1d68a6a6730f5d9b57a824d032353ea4e15",
+      "bytes": 29161,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a154940.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a155860.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "711b19933238f25d22274b4be727d8727eeede389fed6293fbdd6af083cfc17a",
+      "bytes": 13644,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a155860.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a205321.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "2782f50c9f057f643788697ef194bdb819a38b90c4b99f1c7a08dec275090d72",
+      "bytes": 830,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a205321.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a213883.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "88acb80c35b9c2250de530eb0408d764bd58d96833bbe01a0442ca2464509842",
+      "bytes": 638,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a213883.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a214498.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0e7a526939b4a7f661844c679d6061b4a62f248d56fc2b52602a39eae654448a",
+      "bytes": 737,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a214498.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a228144.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "062e496c0914495aeebd2c451a9007dc2daa7e28e872e7d47bbe4aa3b08aabbc",
+      "bytes": 686,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a228144.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a232186.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "14784444d36b2190aeb9c9ce2b627c34ba7ced732816d52af88837b149615f0e",
+      "bytes": 7679,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a232186.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a234429h1.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8b23120918cad65e8f031b4e4c189c26ad894ec28af893daff85a681c66c720e",
+      "bytes": 2631,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a234429h1.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a234429h2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5378a014e8707baf366008a4dfb8d37601a66934aacf9c0a8fb2a17ce3d35074",
+      "bytes": 2691,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a234429h2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a234429h3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f7280313590e7347a836e9c55c43095c36860a04772ff8701b746f4134fb2bc4",
+      "bytes": 2754,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a234429h3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a237710.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e800670ef133700467f51c154c8d96a73e47fb13cf0cefde227d89d1c40d3932",
+      "bytes": 6767,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a237710.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a261176.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7f97805a5beb473ca0678381b67ceb4ea036f97a35fe57a089f7dc1c26c551e2",
+      "bytes": 1621,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a261176.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_a361930.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f2029b85ae102294b877c1c34e20f82fd1d966aa429c466a805436c59407add1",
+      "bytes": 3686,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_a361930.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_oeis_a212487.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b24ddcb0504f60d2b70bedae7813678cb9449dcf7d4bdc947f24e9cb43cead3b",
+      "bytes": 613,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_oeis_a212487.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_oeis_a212488.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f1c4b06833125755a0e64ab95c58f694217a355a64cfbb29e2880de01a8bcd5f",
+      "bytes": 553,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_oeis_a212488.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_oeis_a214495.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "995a876a848bbf41efee3f6d62d5533e3efc8e997569e98b45a00b22f320d985",
+      "bytes": 728,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_oeis_a214495.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AX_OMASubmission_oeis_a214496.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7c2bb709f15849f451c02da6df77921c36d21c314f3306ce72a10046285df8ea",
+      "bytes": 729,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AX_OMASubmission_oeis_a214496.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/AxCheck.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5827c5f6e8130640600311e337272ae5db1663fa7554bac299053785ead7bb16",
+      "bytes": 66,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/AxCheck.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/DefectH2Test.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f7e74ece5b336cfa8e690f6ab4a89a57c99f9d259422b337668faa9e6b121020",
+      "bytes": 341,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/DefectH2Test.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_2511_05603.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0186c46950519ae914eeb40ee8b8b738edd6479f449319dbfad6e331b82a2022",
+      "bytes": 25056,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_2511_05603.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_2512_22413.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7a8eaca2b3703ba53e53e9853719dbede876d438b4d761655a94c6390809ced8",
+      "bytes": 111572,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_2512_22413.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_2602_08286.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8f480b2168e733c302850ce29ad6dedaf3607177f862dfdb308972542176c4a8",
+      "bytes": 9018,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_2602_08286.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a188861.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "9c9090fb440a1fde24e9cab6a7f1e3b9e8cb9f31d0a3682390320ee5d5e04ea7",
+      "bytes": 291,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a188861.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a204844.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f4f92427b269055f08cc9f475bbea6e1c56a2d161ec4e3689b1aa43fa4e0913e",
+      "bytes": 955,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a204844.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a216539.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a5b983a0351198d65348819aeeee3b33b26ea78a26bd3710c709e61427915005",
+      "bytes": 1348,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a216539.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a258173.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "346ca3537ae051a200614681cdf6e43cc86e4f8b54ed569b1179aa04bd54c976",
+      "bytes": 253,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a258173.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a279040.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "4d06d315c838abe84f516712d00daf13a0fdd1b60e6cffd3cadab253565dade5",
+      "bytes": 524,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a279040.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a307542.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "6721306194cadc65e9201b3d526014ea0a294738a2d9e5b83af005abf3cae911",
+      "bytes": 488,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a307542.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a362018.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "25117ed3fb5a7ddd5c83aeb2b5112a3863f1e915fc8519b78c5c3e83b6386336",
+      "bytes": 313,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a362018.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a369831.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "cf2a11d62297aae8374a2615277bc67af4c2c50f1ae731d4d29967cade79a8f3",
+      "bytes": 335,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a369831.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMAax_a389835.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "2ae36b92252d926c4365a78b12d79d73cbe1cade1c2f124858bd69941ab4b5d6",
+      "bytes": 491,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMAax_a389835.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_238568.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "513e91be39994a4a2390c509165ddb7fe7a8bc305638daa84114d47e68ccf0ab",
+      "bytes": 5543,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMASubmission_238568.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_2511_05603.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0d888c59d2d869b46e48f22f34f2872f86efd39210a5bc59cfe7f6e8a3acab9d",
+      "bytes": 25028,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/arxiv-2511.05603.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_2512_22413.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "610e49f49fa29cb2b7563392f7a8db2a1be1e2081c88267735384d87072b44d1",
+      "bytes": 111544,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/arxiv-2512.22413.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_2602_08286.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "da5199a078683178d6bcf355677dcc351d609a1b4158ed9455f763555c8ab39b",
+      "bytes": 8990,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/arxiv-2602.08286.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_382.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "74ca72b4839dd606210422d44f4b7528407c8e3b3dd8541cbf07fad0923c2efa",
+      "bytes": 2300,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMASubmission_382.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_83382.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "87972219bf1eb41743857accd3c0805e887ccf51537a0a2c34ccf53604e5f38b",
+      "bytes": 109618,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a083382.R1.H2.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_853.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+      "bytes": 2170,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a005843.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5bb60a5bd8905b6c289ff157e30449afc40a127bb8719a24c47099cea505fa6f",
+      "bytes": 4329,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a005843.R2.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a007491.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "83650e6835e4d0f5c376a46b82d1f6cd83bb1fc05f8094dbb0f25f3d350b1651",
+      "bytes": 6283,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a007491.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a059965.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "79ade4468339f7a567d707217e9bfe1db2a85cc895f8fbe65a1d25db0f642470",
+      "bytes": 19487,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a059965.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a062251.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "72608c179ac429435fc3da4abf6baab2d81ede879b825e6ff8c36b0f88d370f7",
+      "bytes": 6531,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a062251.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a063793.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e56ca088c7bd33d85bd8c0a702c1a9a37672046b285abae3c8afd01457aff3e5",
+      "bytes": 4185,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a063793.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a065382.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a4fc84ee9148a0e519061c988458d7c570b6e5ad60c8178fdb7c19ab3ea5cccd",
+      "bytes": 15573,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a065382.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a069160.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "ad927cbf885838bf8dadc917933a457f94b1c7ddb45c593bbf068be44dacae70",
+      "bytes": 18715,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a069160.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a073316.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "1770206bf61ddcf2362790405aec1e2cb090a21ccc61ca2856becf62047d2dbb",
+      "bytes": 23302,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a073316.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a077510.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a09b8a8a9b4f46cc581bd55828e93618fdb9c343bf4aa2e12dd0db8f0afb1610",
+      "bytes": 17329,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a077510.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a083414.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e115c8304607c9079d53e231e8e5aa94b1ba38321b0b00c8febe7a5fe9ed62cf",
+      "bytes": 21648,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a083414.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a087811.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "04969f6e12c820b6ca332b3826af8394672d4eb36ee76c0997b485378e6ef617",
+      "bytes": 23879,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a087811.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a087952.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "c581639c181b7c03328921d3b2ef40113181fac2fda3f943adcd1cf7b1d0bb8e",
+      "bytes": 18824,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a087952.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a092950.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "797c05247a2f27a3b064a9ca8332e98df4f2a45ef3ea4c9a2edaca43ac4e0b5f",
+      "bytes": 22138,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a092950.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a095017.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "39b84060be350d40c3e3a44331b966d2ab9ae7284154c8db2dec0f9ae0213fde",
+      "bytes": 2049,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a095017.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a099501.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8c100e8eee1044757b943139ce43c2a1d0295ce2a249dc2d6a05a8f455b11591",
+      "bytes": 5241,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a099501.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a101183.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "19535998db509d1430e48ddb733ce7540758a6e13d4fbc8feeb5f22c0c2671e9",
+      "bytes": 369,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMASubmission_a101183.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a103274.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "10fa1831febe23f160fe4c97849416a5e574d53d5b80335503f66106d9c1d211",
+      "bytes": 11314,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a103274.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a108068.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d24180319b26e7755d10f0eaa2cc00064373209e2a392f882af9c2a7a7a61452",
+      "bytes": 1714,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a108068.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a154257.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "c6178e2259a79049c73ceb000f926ca73c97430b28264bd791c0d18dd01db7d5",
+      "bytes": 30020,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a154257.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a154258.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "3029d345b15627c5e4a0905f19286bf5214ff36e618c39d93a2a0b37fff32262",
+      "bytes": 30009,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a154258.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a154285.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "6086d0424c84666a0a43a2725248e4877457e8eead1c4ee0062e737bc7fcf163",
+      "bytes": 22321,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a154285.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a154940.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5d88afbee4973e04f5e2f6980c06c18961ae29c686f7a1c8ade86adc2930f239",
+      "bytes": 29133,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a154940.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a155860.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b2c9aa920e0bdc5a735e89c9b8800ab5ce7c52960b014f1460dbc5fd98dda610",
+      "bytes": 13616,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a155860.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a168253.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "90462bbb68705f88819fed22f5ec55e26e6f224166d99f94add946ec0fccb054",
+      "bytes": 244,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMASubmission_a168253.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a182049.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "36efd63e395520cfcae9090a02f6b31ea4263983348308e06a1e4bebe531663b",
+      "bytes": 239,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/OMASubmission_a182049.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a188861.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "591ae8a4fafefe1915b9f0e80e03e9a844f9adfda540c3e5c902c2b243e9aab6",
+      "bytes": 263,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a188861.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a204844.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "fc0218439a88ee226fc489efe44bd41b93fcd3e5bd3f6a2176e56b8c74fdade1",
+      "bytes": 927,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a204844.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a205321.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "1217a4b8cb8608dadceaf7c6c9d680b716a3ca7adb100899532eeadc89ebbd9a",
+      "bytes": 802,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a205321.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a213883.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "009cfb52d50c757267a7a91d7d5687da8a439c23d1126be5701a3ed4262185c3",
+      "bytes": 610,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a213883.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a214498.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "eb209849248d483b8b41fb61302e8f3ba9be8d8d9e1f89b02f4bef7adea7eb32",
+      "bytes": 709,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a214498.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a216539.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0f1f3ced571fc5b6063cac8e77f761a9cf4a00d132ce9f921402528f163c5241",
+      "bytes": 1320,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a216539.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a228144.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e199b395b5e4df1e19cabbee3b72b1d9eb99e0a45fdba3bd36f757c2f5123626",
+      "bytes": 658,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a228144.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a232186.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "21975374d04169d3c90e4f9d7464dbde7590cdef7668eb5090f035d29695d53c",
+      "bytes": 7651,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a232186.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a234429h1.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8aadd9a5fc209fc0751f23b24b9cc4db87e9510cf28ee15d43ac7fbf50173452",
+      "bytes": 2603,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a234429.R1.H1.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a234429h2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "37522d1455a43308befc0d5d46cec4e1728868a7300df9db25508615fed4ac80",
+      "bytes": 2663,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a234429.R1.H2.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a234429h3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0cee285018d9c2c83464b2a30ae041e0d2d01f9bff82b69ee68345ce7cb8177f",
+      "bytes": 2726,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a234429.R1.H3.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a237710.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "bc78a340b309d9a168c5fb75e92528aa646e9a66f5647fe0f97dd63f39c92bd2",
+      "bytes": 6739,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a237710.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a258173.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b1360b4663f71e761578cdb88668a8c36637da390d01b4aa38aee8d976f924fc",
+      "bytes": 225,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a258173.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a261176.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8b68e05f14e573475656c47dd45bbe4b87dbcaafeaf6eed2aa4a0f351cf92fb5",
+      "bytes": 1593,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a261176.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a279040.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "e47f74a563c1424de85f5143ebf0f152318e93fd05c2a7a1f4c69c8c467f3984",
+      "bytes": 496,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a279040.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a307542.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f160a207f039628ae316b7fef22dd772e361f45bc2c70b1d60ace510bd3292c7",
+      "bytes": 460,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a307542.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a361930.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "9b079d10a4696768cdabf6ed38d3cc53f211410e94a2b486a523d54fc48f1641",
+      "bytes": 3658,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a361930.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a362018.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "33b8f841c7ef0a044220745e0eefa7cdfe013c21d8f3274049db2a72ce53c4fd",
+      "bytes": 241,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a362018.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a369831.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "dd6b53379aebdf3c733833a0c05b56590aafaee8117d3f36a29bf44c11c54f5c",
+      "bytes": 307,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a369831.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_a389835.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7e023bd62c5d2e57bde9942f1525b8e3fda53a987e3ff645e47081ba89180396",
+      "bytes": 463,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a389835.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_oeis_a212487.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a792e0a7a8edd4d30486fa6c4bbfc9d3c4ae140be8f3780a0ed9cd193bc5c3c4",
+      "bytes": 585,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a212487.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_oeis_a212488.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "2a7b0f882b95dfff2521182756f3d79cedf97ce56b7ef4918de9c167062b46e4",
+      "bytes": 525,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a212488.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_oeis_a214495.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "ca1c20029c2ec65ddb0ea58c165f03bb060a63421f547ba778bf9914ebce866e",
+      "bytes": 700,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a214495.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/OMASubmission_oeis_a214496.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "0f9b08684302ac9ebae011c419e25cdd6d960cfb4fef68327e8aa0d13fba94b3",
+      "bytes": 701,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/open-math-pending-proofs",
+        "path": "proofs/oeis-a214496.R1.H1.lean",
+        "ref": "25623731e597c7d622eaff002183413e59b8c097"
+      },
+      "publication": "identical-bytes-mapped-to-public-location"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_108068.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "45bfe9a9ffbf8d23f27d6b5bd09cba73b0636e26bd704f4972555cb34c172512",
+      "bytes": 1594,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_108068.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_154257.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "86cd8a0242a4e597ef790dfac10a284483a2b2e31d7208093f9da62eb8d72208",
+      "bytes": 286,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_154257.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_154940.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "8300c649175cc7bf0183354b822b149a18d04e7030131e1ba5c0dc239d908bfe",
+      "bytes": 238,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_154940.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_234429.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "27e682d8e62edfa0213cd942686c56a2c4946c54192e8799a28ceb0c07a61042",
+      "bytes": 168,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_234429.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_382c.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7b557de93136f2867ade52408866faa9584806da2406a95bdfce743fb3369d62",
+      "bytes": 949,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_382c.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_382d.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "64b2a35bb2fcfa9c2ed9060a41651d5b15867c3efdbb837d0b4e469c322c2ecf",
+      "bytes": 1033,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_382d.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_853.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "3d55ba4803f5bbc0b7d9d19a347b088bb7517fa2517b5444904cf3d91343970e",
+      "bytes": 280,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_853.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_92950.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "17495f3a875a409270654999da6180a09098551bab853773e574c001c84ef59e",
+      "bytes": 202,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_92950.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_99501.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "c1fb40762547254fd5bd65b57c389a03e78dd57653235eb81afb6f4b23de77fe",
+      "bytes": 384,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_99501.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_bigprime.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "05286992388b6adc3ce1bacb685f47394cb57866bc35458e0c488cdf1e6abb47",
+      "bytes": 191,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_bigprime.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "9a94afdef54ae9aa5689b9304303ebf444f6de0525dfc9137c83712af19c288d",
+      "bytes": 191,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5c6e9875526fba5df0f9638882cdee77818e7d45c71ebde73bc03d2fe6676a31",
+      "bytes": 46,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "4214d812e715fe671662f38f06f80e897cc285949e7338466694ee1b79670fc1",
+      "bytes": 199,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat4.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f2777ad363e289b2f054421dc0b5ad85933e6af8d2cc96799f9df28dcf8d53ca",
+      "bytes": 328,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat4.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat5.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "d33f22c150e77aee0bed4d7ce4e249768aac95ebcb5d401624e08be1c340a1c6",
+      "bytes": 198,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat5.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_cat6.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b06e772ad49f548d9264f06df0ae1d0ac2601db7f01a00ff40ec471fd3de6d02",
+      "bytes": 218,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_cat6.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_circ.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a5637b1f0b4f3d1e471732123fcfc23a0a47f0745f49066c3f376a161ae32921",
+      "bytes": 218,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_circ.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_comp.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "9ff411c0dc9e578e76cf856f849e3f1f11b12165fa97261a241e978493ab68cf",
+      "bytes": 58,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_comp.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_mpf.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "996043ac3e489a2859a52ad00f4c56f8d35384a0f7efae4a675a0b6470b35cd3",
+      "bytes": 395,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_mpf.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_mpf2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b58022a5f0a40e705852e9393b1d0d1a64143683c3ac931326b74392a3a8963e",
+      "bytes": 151,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_mpf2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_mpf3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a40685a263c61246c5d442a8d434894183a40e500a7bdce2a5887898563637b2",
+      "bytes": 196,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_mpf3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_mpf4.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "fd730e138c1186953803d7dd1166a29ffff24627685bfdd6e1c5a2786dc9e5e3",
+      "bytes": 350,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_mpf4.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_new3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "5d2850ad294aac3cbedeac24720d34c12a8eeba227c2af1d166d1ea157c175f4",
+      "bytes": 645,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_new3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_p2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f9a06839a140bf0b27f85c5edbc1ebf09ee3bd20493391a510a95dc7477bcbef",
+      "bytes": 162,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_p2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_p3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "194580136e5e066cfddce1276180f5ae96c9e61a7d16734e080ec39bd8f9856f",
+      "bytes": 102,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_p3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b1149a5f428d4a6c8847b037c38ccfdbc1a4b1d007e289c66bce0c4ffc306471",
+      "bytes": 115,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "2b226585df11d718cb50d2eef080ab413797c2d22304dbfd6f4637ffcacd1852",
+      "bytes": 98,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "ae85856dbf3f8fe4cdcf8c765b270a472c3a801f20ec61cdd36c83efca12b687",
+      "bytes": 185,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc_1000.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "1c944a6ec4eb079ed95864408fb85f9c9d4800e7ad42f0e554a758373f8c483c",
+      "bytes": 136,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc_1000.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc_2000.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "693f782345b2ee613207a53f5c3e42f250151af93c283ef17ec6fab34a1de656",
+      "bytes": 136,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc_2000.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_pc_500.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "166697f47cc929e4d53b2b050194dbfcef2cc3a09dbe8afee5d8cf388d47c6b2",
+      "bytes": 134,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_pc_500.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_perm.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "ec5adacdc89d42429a16025cb23d0f29355dee64a02a31f9bd0f29da67168ebe",
+      "bytes": 93,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_perm.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_prime.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "a8374c1b5004692cbce05e64b6c75c2e86c6caa86f5ea5123a375aefd056a376",
+      "bytes": 55,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_prime.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/T_prod.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "4216af9af0554ad905dd42c843c6543388505420edbecf8e2d2e1ea8b6f06fba",
+      "bytes": 330,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/T_prod.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/Test_22413_sub.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "85c2c463e5e821f7672ccdc321e69bd1febd5e253dba76631395e529ebfbcf95",
+      "bytes": 1554,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/Test_22413_sub.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/Test_2511_sub.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "9aa715c101723fdf9c5fad88ca75a3ce32fb12f60dcafe9b4a19699818612a18",
+      "bytes": 2674,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/Test_2511_sub.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/Test_261176.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "abad7c1e934bca33cac9642ac356b1f6d4861e65b46a78e1873c99ee8a87fb42",
+      "bytes": 373,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/Test_261176.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/Test_a188861.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "20f5b478a87b3ab9e4b5a76fa1cd50d2468921c578d3ac2a9e7898976bd62bf4",
+      "bytes": 190,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/Test_a188861.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/Test_a362018.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "c3a6b6c5ba767b94274d5a4029fa6b569216c17b23585c52176a9255f6abe5d7",
+      "bytes": 162,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/Test_a362018.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/TestA258173.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "7c7e0504d8faadc8458c40ea10f4ac724d6ff74559b24ecb370ba45ee67a62cc",
+      "bytes": 181,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/TestA258173.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/TestA389835.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "c849e75d92571c756f3754a0529df25fff7ae29db17742fb3c40c69ee9616180",
+      "bytes": 261,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/TestA389835.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/TestSquares.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "b2b067cb3c3d9261cac94219316bc4148f46f74d6e05ec5d0d586f750f2ff4eb",
+      "bytes": 250,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/TestSquares.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/TestSquares2.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "de778b12c6ba87f8afb9e8e811ff986ec5e78a0960d01fcb3f07e85234eea4ad",
+      "bytes": 8726,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/TestSquares2.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    },
+    {
+      "workspace_path": "lean/platform-check/formal-conjectures-9097e2f90e66d2f6244209cb1c07f7120d17ec53/TestSquares3.lean",
+      "category": "historical-experiment-not-reverified",
+      "sha256": "f56c379c2f302ca37705eb76122971dd42efa60ffbdda2594bbbe8eb93869990",
+      "bytes": 27862,
+      "public_location": {
+        "repository": "https://github.com/Atlas-did/lehmer-phi-lean",
+        "path": "archive/experiments/platform-check-4.33.1/TestSquares3.lean",
+        "ref": "main"
+      },
+      "publication": "added-to-public-archive"
+    }
+  ]
+}
