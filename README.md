@@ -1,7 +1,7 @@
 # Lehmer / phi(N) research — Lean sources, notes, results
 
-Archive of the Lehmer-type research line: `k * phi(n) = n - 1` has no solution,
-and the quantitative refinements around it. Every theorem below was compiled
+Archive of small-prime-factor exclusions and necessary conditions for solutions
+of `k * phi(n) = n - 1`. The full conjecture remains open. Every theorem below was compiled
 with Lean 4 and audited; axiom reports are limited to
 `propext`, `Classical.choice`, `Quot.sound`.
 
@@ -12,6 +12,9 @@ with Lean 4 and audited; axiom reports are limited to
   (omega >= 7 was the Lehmer 1932 bound, formalized in `OmegaSeven.lean`.)
 - **A037225 constraints** (`lean/A037225Constraints.lean`): restrictions on
   counterexamples, including the 2-adic constraint.
+- **Eight-factor consequences** ([A037225OmegaEight.lean](lean/A037225OmegaEight.lean)):
+  composite divisibility counterexamples have at least eight distinct prime factors;
+  positive quotient-two solutions satisfy `512 | n - 1`.
 - **OEIS A158110** (`lean/OEIS158110.lean` + audit): coefficients
   `a_0 .. a_13` of `exp(sum 2^{n^3} x^n / n)`, with `a_13` a 661-digit integer.
 - Supporting material: KPhi family, obstructions, extension examples,
