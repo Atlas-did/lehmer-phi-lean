@@ -12,7 +12,7 @@ are public. [Archive manifest and scope](archive/README.md) maps the remaining
 research notes, historical release package, arithmetic witnesses and Lean probes.
 Experiments are preserved as process records and are distinct from verified results.
 
-- [54 platform step proofs](https://github.com/Atlas-did/open-math-pending-proofs)
+- [55 locally verified platform step proofs](https://github.com/Atlas-did/open-math-pending-proofs)
 - [Complete finite mo-181683 proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof)
 - [Earlier paper and proof branches](https://github.com/Atlas-did/lean-lehmer-notes)
 
