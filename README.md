@@ -25,6 +25,9 @@ The owner is continuing mathematical research and platform submissions.
   at each prime divisor p, k times the remaining totient-factor product is 1 modulo p.
   Quotient-two solutions divisible by 5 must have another prime factor congruent to 3 or 4 modulo 5.
   [Derivation and research plan](notes/LEHMER-LOCAL-CONGRUENCES.md).
+- **Residue counts** ([Lean source](lean/LehmerResidueCounts.lean)): in that branch,
+  if a and b count the other prime factors congruent to 3 and 4 modulo 5,
+  then a + 3b is 3 modulo 4, and a + b is odd. No factor-count upper bound is assumed.
 
 - **omega >= 8** (`lean/OmegaEight.lean`): if `k * n.totient = n - 1` with
   `0 < n`, `2 <= k`, then `n` has at least 8 distinct prime factors.

@@ -24,10 +24,12 @@ declarations = [
     "LehmerLocalCongruences.rest_mod_five",
     "LehmerLocalCongruences.exists_prime_three_or_four_mod_five",
     "LehmerLocalCongruences.no_solution_of_five_and_all_two_mod_five",
+    "LehmerResidueCounts.count_product", "LehmerResidueCounts.count_congruence",
+    "LehmerResidueCounts.count_sum_odd",
 ]
 probe = project / ("LocalReleaseAudit_" + uuid.uuid4().hex + ".lean")
 probe.write_text("import KPhiSmallOmega\nimport OmegaEight\nimport A037225OmegaEight\n"
-                 "import OEIS158110Fourteen\nimport LehmerLocalCongruences\n" + "\n".join("#print axioms " + d for d in declarations) + "\n", encoding="utf-8")
+                 "import OEIS158110Fourteen\nimport LehmerLocalCongruences\nimport LehmerResidueCounts\n" + "\n".join("#print axioms " + d for d in declarations) + "\n", encoding="utf-8")
 try:
     result = subprocess.run(["lake", "env", "lean", probe.name], cwd=project,
                             capture_output=True, encoding="utf-8", errors="replace", timeout=600)
