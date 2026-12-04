@@ -12,7 +12,7 @@ name = "oma"
 
 [[lean_lib]]
 name = "LehmerResearch"
-roots = ["Lehmer2", "Lehmer3", "Lehmer4", "Lehmer5", "LehmerSmallOmega", "Structure", "KPhi", "LehmerObstructions", "OmegaSeven", "OmegaEight", "A037225Constraints", "A037225OmegaEight", "OEIS158110", "OEIS158110Recurrence", "OEIS158110Fourteen"]
+roots = ["Lehmer2", "Lehmer3", "Lehmer4", "Lehmer5", "LehmerSmallOmega", "Structure", "KPhi", "LehmerObstructions", "LehmerLocalCongruences", "OmegaSeven", "OmegaEight", "A037225Constraints", "A037225OmegaEight", "OEIS158110", "OEIS158110Recurrence", "OEIS158110Fourteen"]
 
 [[lean_lib]]
 name = "KPhiUniform"

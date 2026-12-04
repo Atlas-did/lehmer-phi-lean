@@ -16,10 +16,15 @@ Experiments are preserved as process records and are distinct from verified resu
 - [Complete finite mo-181683 proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof)
 - [Earlier paper and proof branches](https://github.com/Atlas-did/lean-lehmer-notes)
 
-The owner is publishing personal research now and deferring official platform
-submission until later. No platform acceptance is claimed.
+The owner is continuing mathematical research and platform submissions.
+[PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) is open; official acceptance is pending.
 
 ## Key results
+
+- **Local congruences without an omega bound** ([Lean source](lean/LehmerLocalCongruences.lean)):
+  at each prime divisor p, k times the remaining totient-factor product is 1 modulo p.
+  Quotient-two solutions divisible by 5 must have another prime factor congruent to 3 or 4 modulo 5.
+  [Derivation and research plan](notes/LEHMER-LOCAL-CONGRUENCES.md).
 
 - **omega >= 8** (`lean/OmegaEight.lean`): if `k * n.totient = n - 1` with
   `0 < n`, `2 <= k`, then `n` has at least 8 distinct prime factors.
