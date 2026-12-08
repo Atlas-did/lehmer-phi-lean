@@ -1,0 +1,11 @@
+Local re-verification, 2026-12-08 (thirteenth pass)
+
+Lehmer4.lean: exit 0 in 62s (warnings only)
+  lehmer_four_key, lehmer_four_ordered -> propext, Classical.choice, Quot.sound
+  two_mul_ne_sub_one_of_two_dvd -> propext, Quot.sound
+
+Lehmer2.lean: exit 0 in 32s
+  two_mul_totient_mul_ne_sub_one, totient_mul_ne_half_pred_odd
+  -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
