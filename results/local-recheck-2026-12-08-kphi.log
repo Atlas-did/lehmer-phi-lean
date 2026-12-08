@@ -1,0 +1,10 @@
+Local re-verification, 2026-12-08 (fifth pass)
+
+KPhi.lean
+  lake env lean: exit 0 in 185s (warnings only)
+  k_totient_two_ne -> propext, Classical.choice, Quot.sound
+  odd_of_k_totient_eq -> propext, Classical.choice, Quot.sound
+  squarefree_of_k_totient_eq -> propext, Classical.choice, Quot.sound
+  k_totient_four_ordered -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
