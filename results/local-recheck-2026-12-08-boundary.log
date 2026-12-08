@@ -1,0 +1,6 @@
+Local re-verification, 2026-12-08 (ninth pass)
+
+KPhiBoundaryAudit.lean
+  lake env lean: exit 0 in 28s (audit file, no theorem declarations)
+
+Checked by: DSH agent (Atlas-did).
