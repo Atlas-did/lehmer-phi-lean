@@ -1,0 +1,7 @@
+Local re-verification, 2026-12-08 (second pass, Windows, Lean 4.36.0 + mathlib v4.36.0)
+
+OmegaEight.lean
+  lake env lean: exit 0 in 80s (warnings only: deprecated push_neg, unused done)
+  LehmerEight.eight_le_omega -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did), on the local checkout at D:/MathResearch/lean/lehmer.
