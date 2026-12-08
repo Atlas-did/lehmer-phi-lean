@@ -1,0 +1,9 @@
+Local re-verification, 2026-12-08 (seventh pass)
+
+KPhiSmallOmega.lean
+  lake env lean: exit 0 in 82s
+  k_totient_ne_of_small_omega -> propext, Classical.choice, Quot.sound
+  quotient_le_two -> propext, Classical.choice, Quot.sound
+  totient_lower_bound -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
