@@ -65,7 +65,7 @@ archive/   historical releases, remaining notes, witnesses and unverified experi
 A full local recheck of 31 source files was run on 2026-12-08 (Lean 4.36.0 + Mathlib v4.36.0):
 every file compiled, and the main declarations were audited with `#print axioms`; all reports are
 limited to `propext`, `Classical.choice`, `Quot.sound` (Wieferich's `add_pow_modEq_sq` only needs
-`propext`). Per-file logs are in [results/](results/), named `local-recheck-2026-12-08-*.log`.
+`propext`). Per-file logs are indexed in [results/INDEX-2026-12-08.md](results/INDEX-2026-12-08.md).
 
 Highlights: `KPhi.lean`, `Lehmer5.lean`, `LehmerExtension.lean`, `KPhiSmallOmega.lean`,
 `LehmerSmallOmega.lean`, `OmegaSeven/OmegaEight`, `A037225Constraints`, `OEIS158110` family and the
