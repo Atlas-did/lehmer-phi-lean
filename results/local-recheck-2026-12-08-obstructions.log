@@ -1,0 +1,11 @@
+Local re-verification, 2026-12-08 (twelfth pass)
+
+LehmerObstructions.lean: exit 0 in 29s
+  quotient_mod_three, two_totient_ne_of_three_dvd, a037225_ne_of_three_dvd
+  -> propext, Classical.choice, Quot.sound
+
+LehmerResidueThree.lean: exit 0 (in-file axiom prints)
+  exists_prime_one_mod_three, solution_one_mod_three,
+  no_solution_when_all_primes_two_mod_three -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
