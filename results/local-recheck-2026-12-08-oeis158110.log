@@ -1,0 +1,10 @@
+Local re-verification, 2026-12-08 (tenth pass)
+
+OEIS158110.lean
+  lake env lean: exit 0 in 30s
+  OeisA158110.coeff_L_one -> propext, Classical.choice, Quot.sound
+  OeisA158110.coeff_L_two -> propext, Classical.choice, Quot.sound
+  OeisA158110.constantCoeff_L -> propext, Classical.choice, Quot.sound
+  OeisA158110.hasSubst_L -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
