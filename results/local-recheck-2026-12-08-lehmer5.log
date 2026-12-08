@@ -1,0 +1,10 @@
+Local re-verification, 2026-12-08 (eighth pass)
+
+Lehmer5.lean
+  lake env lean: exit 0 in 93s
+  lehmer_five_key -> propext, Classical.choice, Quot.sound
+  lehmer_five_positive_coefficient -> propext, Classical.choice, Quot.sound
+  lehmer_five_coefficient_bound -> propext, Classical.choice, Quot.sound
+  lehmer_five_smallest_prime_eq_three -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
