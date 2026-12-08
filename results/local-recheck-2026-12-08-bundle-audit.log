@@ -1,0 +1,7 @@
+Local re-verification, 2026-12-08 (sixteenth pass)
+
+KPhiSmallOmegaBundleAudit.lean: exit 0 in 78s (warnings only)
+LehmerLiteratureAudit.lean: exit 0 in 30s
+  lemma_2_1_counterexample -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
