@@ -1,0 +1,9 @@
+Local re-verification, 2026-12-08 (eleventh pass)
+
+LehmerSmallOmega.lean
+  lake env lean: exit 0 in 64s
+  totient_four_ordered_ne -> propext, Classical.choice, Quot.sound
+  totient_ne_of_squarefree_small_omega -> propext, Classical.choice, Quot.sound
+  a037225_small_omega -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
