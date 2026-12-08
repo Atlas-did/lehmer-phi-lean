@@ -1,0 +1,8 @@
+Local re-verification, 2026-12-08 (fourteenth pass)
+
+KPhiReviewAudit.lean: exit 0 in 106s (warnings only)
+Lehmer5Audit.lean: exit 0 in 47s
+  in-file prints: totient_five_prime_factors_ne, a037225_five_prime_factors
+  -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
