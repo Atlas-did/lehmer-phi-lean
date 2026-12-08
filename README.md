@@ -57,7 +57,7 @@ archive/   historical releases, remaining notes, witnesses and unverified experi
 ## Pull requests
 
 - `lean-lehmer-notes` PR #1 (small-omega) and #2 (omega >= 7): merged.
-- PR #3 (A037225 constraints) and #4 (omega >= 8): open, pending merge.
+- PR #3 (A037225 constraints) and #4 (omega >= 8): listed as open in the 2026-12-04 snapshot; this repository has no open pull requests as of 2026-12-08.
 
 
 ## Local re-verification, 2026-12-08
