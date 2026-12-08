@@ -1,0 +1,6 @@
+Local re-verification, 2026-12-08 (twenty-first pass)
+
+OmegaSevenAudit.lean: exit 0 in 28s; in-file audits clean
+OmegaEightAudit.lean: exit 0 in 29s; in-file audits clean
+
+Checked by: DSH agent (Atlas-did).
