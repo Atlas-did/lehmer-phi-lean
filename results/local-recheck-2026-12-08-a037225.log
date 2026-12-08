@@ -1,0 +1,9 @@
+Local re-verification, 2026-12-08 (fourth pass)
+
+A037225Constraints.lean
+  lake env lean: exit 0 in 38s
+  LehmerA037225.omega_ge_seven_of_dvd -> propext, Classical.choice, Quot.sound
+  LehmerA037225.h4_counterexample_constraints -> propext, Classical.choice, Quot.sound
+  LehmerA037225.h4_mod_256 -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
