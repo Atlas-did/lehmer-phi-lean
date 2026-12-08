@@ -1,0 +1,17 @@
+Local re-verification, 2026-12-08 (Windows, Lean 4.36.0 + mathlib v4.36.0)
+
+LehmerLocalCongruences.lean
+  lake env lean: exit 0 in 82s
+  inverse_at_prime                      -> propext, Classical.choice, Quot.sound
+  rest_mod_five                         -> propext, Classical.choice, Quot.sound
+  exists_prime_three_or_four_mod_five   -> propext, Classical.choice, Quot.sound
+  no_solution_of_five_and_all_two_mod_five -> propext, Classical.choice, Quot.sound
+
+LehmerResidueCounts.lean
+  lake env lean: exit 0 in 29s
+  count_product     -> propext, Classical.choice, Quot.sound
+  count_congruence  -> propext, Classical.choice, Quot.sound
+  count_sum_odd     -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did), on the local checkout at D:/MathResearch/lean/lehmer.
+No sorry, no extra axioms.
