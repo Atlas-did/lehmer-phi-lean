@@ -1,0 +1,7 @@
+Local re-verification, 2026-12-08 (third pass)
+
+OmegaSeven.lean
+  lake env lean: exit 0 in 63s
+  LehmerSeven.seven_le_omega -> propext, Classical.choice, Quot.sound
+
+Checked by: DSH agent (Atlas-did).
