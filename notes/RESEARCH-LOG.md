@@ -300,3 +300,14 @@ kernel accepted，公理仅 propext / Classical.choice / Quot.sound。文件在 
 - 追加 `arxiv-2511.05603.R1.H1`（30 分，n≤100 相邻平方数之间至少两个素数，显式见证 + Finset.mem_filter.mpr + norm_num），lint ok + kernel accepted。
 - 追加 6 条孪生素数见证类（a214498/a205321/a212487/a212488/a214495/a214496，共 99 分）：逐 n 给 k，form (base^n ± k)·base^n ± 1 孪生素数，norm_num 直接验。均 lint ok + kernel accepted。
 - 追加 `oeis-a213883.R1.H1` 与 `oeis-a228144.R1.H1`（各 14 分，10 的幂构造的素数见证，k=1 / k=n+1），lint ok + kernel accepted。
+
+## 2026-12-08 — local re-verification pass
+
+- Recompiled 31 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and audited the main declarations.
+- 20 log files in results/, named local-recheck-2026-12-08-*.log; index in
+  results/INDEX-2026-12-08.md; README links the index.
+- All axiom reports: propext, Classical.choice, Quot.sound (Wieferich: propext only).
+- Files covered: KPhi, KPhiSmallOmega, KPhi review/bundle audits, Lehmer2/4/5, LehmerSmallOmega,
+  LehmerExtension (+examples/probe), LehmerObstructions, LehmerResidueThree, OmegaSeven/OmegaEight
+  (+audits), A037225Constraints, A037225OmegaEight, OEIS158110 family, Tamarkin, Wieferich,
+  Mcriterion, Structure, Oma, PlatformAlgebraProbe, LehmerLiteratureAudit.
