@@ -311,3 +311,5 @@ kernel accepted，公理仅 propext / Classical.choice / Quot.sound。文件在 
   LehmerExtension (+examples/probe), LehmerObstructions, LehmerResidueThree, OmegaSeven/OmegaEight
   (+audits), A037225Constraints, A037225OmegaEight, OEIS158110 family, Tamarkin, Wieferich,
   Mcriterion, Structure, Oma, PlatformAlgebraProbe, LehmerLiteratureAudit.
+
+- 2026-12-08: full library build `lake build LehmerResearch KPhiUniform` completed successfully (18,287 jobs; warnings only).
