@@ -1,0 +1,7 @@
+Local re-verification, 2026-12-08 (twentieth pass)
+
+Oma.lean: exit 0 in 31s
+PlatformAlgebraProbe.lean: exit 0 in 29s; algebra_audit -> propext, Classical.choice, Quot.sound
+LehmerLiteratureProbe.lean: probe file (#check list); exits 1 because several names are not in this Mathlib, expected.
+
+Checked by: DSH agent (Atlas-did).
