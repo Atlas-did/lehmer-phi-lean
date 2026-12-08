@@ -1,0 +1,7 @@
+Local re-verification, 2026-12-08 (fifteenth pass)
+
+LehmerExtensionExamples.lean: exit 0 in 32s
+  no_extension_fifteen -> propext, Classical.choice, Quot.sound
+LehmerExtensionProbe.lean: exit 0 in 28s (probe/#check file)
+
+Checked by: DSH agent (Atlas-did).
