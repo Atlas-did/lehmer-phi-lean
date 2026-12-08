@@ -59,6 +59,19 @@ archive/   historical releases, remaining notes, witnesses and unverified experi
 - `lean-lehmer-notes` PR #1 (small-omega) and #2 (omega >= 7): merged.
 - PR #3 (A037225 constraints) and #4 (omega >= 8): open, pending merge.
 
+
+## Local re-verification, 2026-12-08
+
+A full local recheck of 31 source files was run on 2026-12-08 (Lean 4.36.0 + Mathlib v4.36.0):
+every file compiled, and the main declarations were audited with `#print axioms`; all reports are
+limited to `propext`, `Classical.choice`, `Quot.sound` (Wieferich's `add_pow_modEq_sq` only needs
+`propext`). Per-file logs are in [results/](results/), named `local-recheck-2026-12-08-*.log`.
+
+Highlights: `KPhi.lean`, `Lehmer5.lean`, `LehmerExtension.lean`, `KPhiSmallOmega.lean`,
+`LehmerSmallOmega.lean`, `OmegaSeven/OmegaEight`, `A037225Constraints`, `OEIS158110` family and the
+Tamarkin/Wieferich/Mcriterion support files all pass. A compact table is kept in the
+[platform-proofs repository](https://github.com/Atlas-did/open-math-pending-proofs/blob/main/docs/VERIFICATION-SUMMARY-2026-12-08.md).
+
 ## Status
 
 Written up for release; pending submission decisions. The repository is a
