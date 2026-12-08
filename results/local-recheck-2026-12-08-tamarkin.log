@@ -1,0 +1,8 @@
+Local re-verification, 2026-12-08 (seventeenth pass)
+
+Tamarkin.lean: exit 0 in 29s; in-line audit
+  averaging_polynomial_mod_prime, averaging_operator_identity -> propext, Classical.choice, Quot.sound
+Wieferich.lean: exit 0 in 28s; in-line audit
+  add_pow_modEq_sq -> propext
+
+Checked by: DSH agent (Atlas-did).
