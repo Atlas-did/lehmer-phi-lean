@@ -1,0 +1,9 @@
+Local re-verification, 2026-12-08 (sixth pass)
+
+LehmerExtension.lean
+  lake env lean: exit 0 in 62s
+  in-file #print axioms: last_prime_identity, last_prime_formula, last_prime_unique,
+  last_prime_le_base and the remaining extension lemmas all depend on
+  [propext, Classical.choice, Quot.sound] only.
+
+Checked by: DSH agent (Atlas-did).
